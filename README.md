@@ -5,7 +5,7 @@ A Vedic astrology app for desktop (Linux, Mac and Windows) and Android (phones a
 
 ## Features
 
-Everything you'd expect on a astrology program:
+Everything you'd expect in an astrology program:
 
 - Multiple Ayanamshas
 	+ Support for mixed tropical/sidereal calculations
