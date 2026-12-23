@@ -1,0 +1,751 @@
+Angela Merkel - Deities
+Body                   Division Index In whose amsa in D-9
+
+Lagna                  7        2     Manushya
+Sun                    1        1     Deva
+Moon                   7        1     Deva
+Mars (R)               2        1     Deva
+Mercury                5        1     Deva
+Jupiter                6        2     Manushya
+Venus                  4        2     Manushya
+Saturn                 3        3     Raakshasa
+Rahu                   7        3     Raakshasa
+Ketu                   7        3     Raakshasa
+Uranus                 1        1     Deva
+Neptune                1        1     Deva
+Pluto                  1        2     Manushya
+Bhava Lagna            8        2     Manushya
+Hora Lagna             6        1     Deva
+Ghati Lagna            1        2     Manushya
+Vighati Lagna          9        3     Raakshasa
+Pranapada Lagna        9        3     Raakshasa
+Sree Lagna             7        1     Deva
+Bhrigu Bindu           2        2     Manushya
+Dhooma                 5        3     Raakshasa
+Vyatipata              5        3     Raakshasa
+Parivesha              5        3     Raakshasa
+Indra Chapa            5        3     Raakshasa
+Upaketu                1        3     Raakshasa
+Kaala                  7        2     Manushya
+Mrityu                 2        2     Manushya
+Artha Prahara          8        2     Manushya
+Yama Ghantaka          6        1     Deva
+Maandi                 4        1     Deva
+Gulika                 1        1     Deva
+Prana Sphuta           7        3     Raakshasa
+Deha Sphuta            9        2     Manushya
+Mrityu Sphuta          3        3     Raakshasa
+Sookshma TriSphuta     8        1     Deva
+Tithi Sphuta           7        1     Deva
+Yoga Sphuta (Sun-Moon) 8        2     Manushya
+Rahu Tithi Sphuta      6        2     Manushya
+Kshetra Sphuta         5        1     Deva
+Beeja Sphuta           1        2     Manushya
+TriSphuta              5        1     Deva
+ChatusSphuta           5        1     Deva
+PanchaSphuta           3        2     Manushya
+Yoga Sphuta            9        3     Raakshasa
+Avayoga Sphuta         2        3     Raakshasa
+Varnada Lagna          7        1     Deva
+
+---
+Body                   Division Index In whose amsa in D-2 (CnL)
+
+Lagna                  2        1     Devas  -  Sun
+Sun                    1        2     Pitris  -  Moon
+Moon                   2        1     Devas  -  Sun
+Mars (R)               1        1     Devas  -  Sun
+Mercury                2        2     Pitris  -  Moon
+Jupiter                2        2     Pitris  -  Moon
+Venus                  1        1     Devas  -  Sun
+Saturn                 1        1     Devas  -  Sun
+Rahu                   2        2     Pitris  -  Moon
+Ketu                   2        2     Pitris  -  Moon
+Uranus                 1        2     Pitris  -  Moon
+Neptune                1        1     Devas  -  Sun
+Pluto                  1        1     Devas  -  Sun
+Bhava Lagna            2        1     Devas  -  Sun
+Hora Lagna             2        2     Pitris  -  Moon
+Ghati Lagna            1        2     Pitris  -  Moon
+Vighati Lagna          2        2     Pitris  -  Moon
+Pranapada Lagna        2        2     Pitris  -  Moon
+Sree Lagna             2        2     Pitris  -  Moon
+Bhrigu Bindu           1        2     Pitris  -  Moon
+Dhooma                 1        2     Pitris  -  Moon
+Vyatipata              2        2     Pitris  -  Moon
+Parivesha              2        2     Pitris  -  Moon
+Indra Chapa            1        2     Pitris  -  Moon
+Upaketu                1        1     Devas  -  Sun
+Kaala                  2        2     Pitris  -  Moon
+Mrityu                 1        1     Devas  -  Sun
+Artha Prahara          2        2     Pitris  -  Moon
+Yama Ghantaka          2        1     Devas  -  Sun
+Maandi                 1        2     Pitris  -  Moon
+Gulika                 1        2     Pitris  -  Moon
+Prana Sphuta           2        1     Devas  -  Sun
+Deha Sphuta            2        2     Pitris  -  Moon
+Mrityu Sphuta          1        1     Devas  -  Sun
+Sookshma TriSphuta     2        2     Pitris  -  Moon
+Tithi Sphuta           2        2     Pitris  -  Moon
+Yoga Sphuta (Sun-Moon) 2        2     Pitris  -  Moon
+Rahu Tithi Sphuta      2        1     Devas  -  Sun
+Kshetra Sphuta         1        1     Devas  -  Sun
+Beeja Sphuta           1        1     Devas  -  Sun
+TriSphuta              2        2     Pitris  -  Moon
+ChatusSphuta           2        1     Devas  -  Sun
+PanchaSphuta           1        1     Devas  -  Sun
+Yoga Sphuta            2        1     Devas  -  Sun
+Avayoga Sphuta         1        1     Devas  -  Sun
+Varnada Lagna          2        2     Pitris  -  Moon
+
+---
+Body                   Division Index In whose amsa in D-3 (Trd)
+
+Lagna                  3        1     Naarada
+Sun                    1        1     Naarada
+Moon                   3        3     Durvaasa
+Mars (R)               1        3     Durvaasa
+Mercury                2        1     Naarada
+Jupiter                2        1     Naarada
+Venus                  2        3     Durvaasa
+Saturn                 1        1     Naarada
+Rahu                   3        2     Agastya
+Ketu                   3        2     Agastya
+Uranus                 1        1     Naarada
+Neptune                1        1     Naarada
+Pluto                  1        2     Agastya
+Bhava Lagna            3        3     Durvaasa
+Hora Lagna             2        3     Durvaasa
+Ghati Lagna            1        2     Agastya
+Vighati Lagna          3        3     Durvaasa
+Pranapada Lagna        3        3     Durvaasa
+Sree Lagna             3        3     Durvaasa
+Bhrigu Bindu           1        1     Naarada
+Dhooma                 2        3     Durvaasa
+Vyatipata              2        3     Durvaasa
+Parivesha              2        3     Durvaasa
+Indra Chapa            2        3     Durvaasa
+Upaketu                1        3     Durvaasa
+Kaala                  3        1     Naarada
+Mrityu                 1        1     Naarada
+Artha Prahara          3        3     Durvaasa
+Yama Ghantaka          2        3     Durvaasa
+Maandi                 2        2     Agastya
+Gulika                 1        1     Naarada
+Prana Sphuta           3        2     Agastya
+Deha Sphuta            3        2     Agastya
+Mrityu Sphuta          1        1     Naarada
+Sookshma TriSphuta     3        2     Agastya
+Tithi Sphuta           3        3     Durvaasa
+Yoga Sphuta (Sun-Moon) 3        3     Durvaasa
+Rahu Tithi Sphuta      2        1     Naarada
+Kshetra Sphuta         2        1     Naarada
+Beeja Sphuta           1        2     Agastya
+TriSphuta              2        1     Naarada
+ChatusSphuta           2        1     Naarada
+PanchaSphuta           1        3     Durvaasa
+Yoga Sphuta            3        3     Durvaasa
+Avayoga Sphuta         1        2     Agastya
+Varnada Lagna          3        3     Durvaasa
+
+---
+Body                   Division Index In whose amsa in D-4
+
+Lagna                  3        3     Kumaara
+Sun                    1        1     Sanaka
+Moon                   3        3     Kumaara
+Mars (R)               1        1     Sanaka
+Mercury                3        3     Kumaara
+Jupiter                3        3     Kumaara
+Venus                  2        2     Sananda
+Saturn                 2        2     Sananda
+Rahu                   3        3     Kumaara
+Ketu                   3        3     Kumaara
+Uranus                 1        1     Sanaka
+Neptune                1        1     Sanaka
+Pluto                  1        1     Sanaka
+Bhava Lagna            4        4     Sanaatana
+Hora Lagna             3        3     Kumaara
+Ghati Lagna            1        1     Sanaka
+Vighati Lagna          4        4     Sanaatana
+Pranapada Lagna        4        4     Sanaatana
+Sree Lagna             3        3     Kumaara
+Bhrigu Bindu           1        1     Sanaka
+Dhooma                 2        2     Sananda
+Vyatipata              3        3     Kumaara
+Parivesha              3        3     Kumaara
+Indra Chapa            2        2     Sananda
+Upaketu                1        1     Sanaka
+Kaala                  4        4     Sanaatana
+Mrityu                 1        1     Sanaka
+Artha Prahara          4        4     Sanaatana
+Yama Ghantaka          3        3     Kumaara
+Maandi                 2        2     Sananda
+Gulika                 1        1     Sanaka
+Prana Sphuta           3        3     Kumaara
+Deha Sphuta            4        4     Sanaatana
+Mrityu Sphuta          1        1     Sanaka
+Sookshma TriSphuta     4        4     Sanaatana
+Tithi Sphuta           3        3     Kumaara
+Yoga Sphuta (Sun-Moon) 4        4     Sanaatana
+Rahu Tithi Sphuta      3        3     Kumaara
+Kshetra Sphuta         2        2     Sananda
+Beeja Sphuta           1        1     Sanaka
+TriSphuta              3        3     Kumaara
+ChatusSphuta           3        3     Kumaara
+PanchaSphuta           1        1     Sanaka
+Yoga Sphuta            4        4     Sanaatana
+Avayoga Sphuta         1        1     Sanaka
+Varnada Lagna          3        3     Kumaara
+
+---
+Body                   Division Index In whose amsa in D-7 (Trd)
+
+Lagna                  6        2     Ksheera
+Sun                    1        7     Suddha Jala
+Moon                   6        2     Ksheera
+Mars (R)               1        1     Kshaara
+Mercury                4        4     Ghrita
+Jupiter                5        5     Ikshu Rasa
+Venus                  3        3     Dadhi
+Saturn                 3        3     Dadhi
+Rahu                   5        5     Ikshu Rasa
+Ketu                   5        5     Ikshu Rasa
+Uranus                 1        7     Suddha Jala
+Neptune                1        1     Kshaara
+Pluto                  1        1     Kshaara
+Bhava Lagna            6        2     Ksheera
+Hora Lagna             5        5     Ikshu Rasa
+Ghati Lagna            1        7     Suddha Jala
+Vighati Lagna          7        7     Suddha Jala
+Pranapada Lagna        7        7     Suddha Jala
+Sree Lagna             5        5     Ikshu Rasa
+Bhrigu Bindu           2        6     Madya
+Dhooma                 4        4     Ghrita
+Vyatipata              4        4     Ghrita
+Parivesha              4        4     Ghrita
+Indra Chapa            4        4     Ghrita
+Upaketu                1        1     Kshaara
+Kaala                  6        6     Madya
+Mrityu                 2        2     Ksheera
+Artha Prahara          7        7     Suddha Jala
+Yama Ghantaka          5        3     Dadhi
+Maandi                 3        5     Ikshu Rasa
+Gulika                 1        7     Suddha Jala
+Prana Sphuta           6        2     Ksheera
+Deha Sphuta            7        7     Suddha Jala
+Mrityu Sphuta          2        2     Ksheera
+Sookshma TriSphuta     7        7     Suddha Jala
+Tithi Sphuta           5        5     Ikshu Rasa
+Yoga Sphuta (Sun-Moon) 6        6     Madya
+Rahu Tithi Sphuta      5        3     Dadhi
+Kshetra Sphuta         4        4     Ghrita
+Beeja Sphuta           1        1     Kshaara
+TriSphuta              4        4     Ghrita
+ChatusSphuta           4        4     Ghrita
+PanchaSphuta           2        2     Ksheera
+Yoga Sphuta            7        1     Kshaara
+Avayoga Sphuta         1        1     Kshaara
+Varnada Lagna          6        6     Madya
+
+---
+Body                   Division Index In whose amsa in D-10 (Trd)
+
+Lagna                  8        3     Yama
+Sun                    1        10    Ananta
+Moon                   8        3     Yama
+Mars (R)               2        2     Agni
+Mercury                6        6     Vaayu
+Jupiter                7        7     Kubera
+Venus                  4        4     Nirriti
+Saturn                 4        4     Nirriti
+Rahu                   8        8     Isaana
+Ketu                   8        8     Isaana
+Uranus                 1        10    Ananta
+Neptune                1        1     Indra
+Pluto                  1        1     Indra
+Bhava Lagna            9        2     Agni
+Hora Lagna             7        7     Kubera
+Ghati Lagna            1        10    Ananta
+Vighati Lagna          10       10    Ananta
+Pranapada Lagna        10       10    Ananta
+Sree Lagna             7        7     Kubera
+Bhrigu Bindu           3        8     Isaana
+Dhooma                 5        6     Vaayu
+Vyatipata              6        6     Vaayu
+Parivesha              6        6     Vaayu
+Indra Chapa            5        6     Vaayu
+Upaketu                1        1     Indra
+Kaala                  8        8     Isaana
+Mrityu                 2        2     Agni
+Artha Prahara          9        9     Brahma
+Yama Ghantaka          6        5     Varuna
+Maandi                 4        7     Kubera
+Gulika                 1        10    Ananta
+Prana Sphuta           8        3     Yama
+Deha Sphuta            10       10    Ananta
+Mrityu Sphuta          3        3     Yama
+Sookshma TriSphuta     9        9     Brahma
+Tithi Sphuta           7        7     Kubera
+Yoga Sphuta (Sun-Moon) 8        8     Isaana
+Rahu Tithi Sphuta      7        4     Nirriti
+Kshetra Sphuta         5        5     Varuna
+Beeja Sphuta           1        1     Indra
+TriSphuta              6        6     Vaayu
+ChatusSphuta           6        5     Varuna
+PanchaSphuta           3        3     Yama
+Yoga Sphuta            9        2     Agni
+Avayoga Sphuta         2        2     Agni
+Varnada Lagna          8        8     Isaana
+
+---
+Body                   Division Index In whose amsa in D-12 (Trd)
+
+Lagna                  9        1     Ganesa
+Sun                    1        1     Ganesa
+Moon                   9        1     Ganesa
+Mars (R)               2        2     Aswini Kumaras
+Mercury                7        3     Yama
+Jupiter                8        4     Ahi (Sarpa)
+Venus                  5        1     Ganesa
+Saturn                 4        4     Ahi (Sarpa)
+Rahu                   9        1     Ganesa
+Ketu                   9        1     Ganesa
+Uranus                 1        1     Ganesa
+Neptune                1        1     Ganesa
+Pluto                  1        1     Ganesa
+Bhava Lagna            10       2     Aswini Kumaras
+Hora Lagna             8        4     Ahi (Sarpa)
+Ghati Lagna            1        1     Ganesa
+Vighati Lagna          12       4     Ahi (Sarpa)
+Pranapada Lagna        12       4     Ahi (Sarpa)
+Sree Lagna             9        1     Ganesa
+Bhrigu Bindu           3        3     Yama
+Dhooma                 6        2     Aswini Kumaras
+Vyatipata              7        3     Yama
+Parivesha              7        3     Yama
+Indra Chapa            6        2     Aswini Kumaras
+Upaketu                1        1     Ganesa
+Kaala                  10       2     Aswini Kumaras
+Mrityu                 3        3     Yama
+Artha Prahara          11       3     Yama
+Yama Ghantaka          8        4     Ahi (Sarpa)
+Maandi                 5        1     Ganesa
+Gulika                 1        1     Ganesa
+Prana Sphuta           9        1     Ganesa
+Deha Sphuta            12       4     Ahi (Sarpa)
+Mrityu Sphuta          3        3     Yama
+Sookshma TriSphuta     11       3     Yama
+Tithi Sphuta           9        1     Ganesa
+Yoga Sphuta (Sun-Moon) 10       2     Aswini Kumaras
+Rahu Tithi Sphuta      8        4     Ahi (Sarpa)
+Kshetra Sphuta         6        2     Aswini Kumaras
+Beeja Sphuta           1        1     Ganesa
+TriSphuta              7        3     Yama
+ChatusSphuta           7        3     Yama
+PanchaSphuta           3        3     Yama
+Yoga Sphuta            11       3     Yama
+Avayoga Sphuta         2        2     Aswini Kumaras
+Varnada Lagna          9        1     Ganesa
+
+---
+Body                   Division Index In whose amsa in D-16 (Trd)
+
+Lagna                  12       1     Brahma
+Sun                    1        4     Surya
+Moon                   12       1     Brahma
+Mars (R)               2        2     Vishnu
+Mercury                9        1     Brahma
+Jupiter                11       3     Shiva
+Venus                  7        3     Shiva
+Saturn                 6        2     Vishnu
+Rahu                   12       4     Surya
+Ketu                   12       4     Surya
+Uranus                 1        4     Surya
+Neptune                1        1     Brahma
+Pluto                  1        1     Brahma
+Bhava Lagna            14       3     Shiva
+Hora Lagna             10       2     Vishnu
+Ghati Lagna            1        4     Surya
+Vighati Lagna          16       4     Surya
+Pranapada Lagna        16       4     Surya
+Sree Lagna             12       4     Surya
+Bhrigu Bindu           4        1     Brahma
+Dhooma                 8        1     Brahma
+Vyatipata              9        1     Brahma
+Parivesha              9        1     Brahma
+Indra Chapa            8        1     Brahma
+Upaketu                1        1     Brahma
+Kaala                  13       1     Brahma
+Mrityu                 3        3     Shiva
+Artha Prahara          14       2     Vishnu
+Yama Ghantaka          10       3     Shiva
+Maandi                 7        2     Vishnu
+Gulika                 1        4     Surya
+Prana Sphuta           12       1     Brahma
+Deha Sphuta            16       4     Surya
+Mrityu Sphuta          4        4     Surya
+Sookshma TriSphuta     15       3     Shiva
+Tithi Sphuta           12       4     Surya
+Yoga Sphuta (Sun-Moon) 13       1     Brahma
+Rahu Tithi Sphuta      11       2     Vishnu
+Kshetra Sphuta         8        4     Surya
+Beeja Sphuta           2        2     Vishnu
+TriSphuta              9        1     Brahma
+ChatusSphuta           9        4     Surya
+PanchaSphuta           4        4     Surya
+Yoga Sphuta            15       2     Vishnu
+Avayoga Sphuta         2        2     Vishnu
+Varnada Lagna          12       4     Surya
+
+---
+Body                   Division Index In whose amsa in D-20 (Trd)
+
+Lagna                  15       15    Vaishnavi
+Sun                    1        1     Dayaa
+Moon                   15       15    Vaishnavi
+Mars (R)               3        3     Jayaa
+Mercury                11       11    Lalitaa
+Jupiter                13       13    Pratyangiraa
+Venus                  8        8     Taaraa
+Saturn                 7        7     Sati
+Rahu                   15       15    Roudri
+Ketu                   15       15    Roudri
+Uranus                 1        1     Dayaa
+Neptune                1        1     Kaali
+Pluto                  1        1     Kaali
+Bhava Lagna            17       17    Bhuvaneswari
+Hora Lagna             13       13    Pratyangiraa
+Ghati Lagna            1        1     Dayaa
+Vighati Lagna          20       20    Sumukhi
+Pranapada Lagna        20       20    Sumukhi
+Sree Lagna             14       14    Sachi
+Bhrigu Bindu           5        5     Dhoomavati
+Dhooma                 10       10    Analaa
+Vyatipata              11       11    Lalitaa
+Parivesha              11       11    Lalitaa
+Indra Chapa            10       10    Analaa
+Upaketu                1        1     Kaali
+Kaala                  16       16    Bhavaani
+Mrityu                 4        4     Lakshmi
+Artha Prahara          18       18    Jayaa
+Yama Ghantaka          12       12    Chuchchukaa
+Maandi                 8        8     Bhadraa
+Gulika                 1        1     Dayaa
+Prana Sphuta           15       15    Vaishnavi
+Deha Sphuta            19       19    Tripuraa
+Mrityu Sphuta          5        5     Vijayaa
+Sookshma TriSphuta     18       18    Jayaa
+Tithi Sphuta           14       14    Sachi
+Yoga Sphuta (Sun-Moon) 16       16    Bhavaani
+Rahu Tithi Sphuta      14       14    Vaaraahi
+Kshetra Sphuta         10       10    Swethaa
+Beeja Sphuta           2        2     Gouri
+TriSphuta              11       11    Lalitaa
+ChatusSphuta           11       11    Pingalaa
+PanchaSphuta           5        5     Vijayaa
+Yoga Sphuta            18       18    Bhairavi
+Avayoga Sphuta         3        3     Jayaa
+Varnada Lagna          15       15    Roudri
+
+---
+Body                   Division Index In whose amsa in D-24 (Trd)
+
+Lagna                  18       7     Maya
+Sun                    2        11    Madana
+Moon                   18       7     Maya
+Mars (R)               3        3     Anala
+Mercury                13       1     Skanda
+Jupiter                16       4     Viswa-karmaa
+Venus                  10       10    Govinda
+Saturn                 8        8     Antaka
+Rahu                   17       5     Bhaga
+Ketu                   17       5     Bhaga
+Uranus                 1        12    Bheema
+Neptune                1        1     Skanda
+Pluto                  1        1     Skanda
+Bhava Lagna            20       5     Bhaga
+Hora Lagna             15       3     Anala
+Ghati Lagna            1        12    Bheema
+Vighati Lagna          23       11    Madana
+Pranapada Lagna        24       12    Bheema
+Sree Lagna             17       5     Bhaga
+Bhrigu Bindu           6        7     Maya
+Dhooma                 12       1     Skanda
+Vyatipata              13       1     Skanda
+Parivesha              13       1     Skanda
+Indra Chapa            12       1     Skanda
+Upaketu                2        2     Parasu Raama
+Kaala                  19       7     Maya
+Mrityu                 5        5     Bhaga
+Artha Prahara          21       9     Vrisha-dhwaja
+Yama Ghantaka          15       10    Govinda
+Maandi                 10       3     Anala
+Gulika                 1        12    Bheema
+Prana Sphuta           18       7     Maya
+Deha Sphuta            23       11    Madana
+Mrityu Sphuta          6        6     Mitra
+Sookshma TriSphuta     22       10    Govinda
+Tithi Sphuta           17       5     Bhaga
+Yoga Sphuta (Sun-Moon) 19       7     Maya
+Rahu Tithi Sphuta      16       9     Vrisha-dhwaja
+Kshetra Sphuta         12       12    Bheema
+Beeja Sphuta           2        2     Parasu Raama
+TriSphuta              13       1     Skanda
+ChatusSphuta           14       11    Madana
+PanchaSphuta           6        6     Mitra
+Yoga Sphuta            22       3     Anala
+Avayoga Sphuta         3        3     Anala
+Varnada Lagna          18       6     Mitra
+
+---
+Body                   Division Index In whose amsa in D-27 (Trd)
+
+Lagna                  20       20    Varuna
+Sun                    2        2     Yama
+Moon                   20       20    Varuna
+Mars (R)               4        4     Brahma
+Mercury                15       15    Vaayu
+Jupiter                18       18    Indra
+Venus                  11       11    Bhaga
+Saturn                 9        9     Ahi (Sarpa - Rahu)
+Rahu                   19       19    Nirriti
+Ketu                   19       19    Nirriti
+Uranus                 1        1     Aswini Kumaara
+Neptune                1        1     Aswini Kumaara
+Pluto                  1        1     Aswini Kumaara
+Bhava Lagna            23       23    Vasu
+Hora Lagna             17       17    Mitra
+Ghati Lagna            1        1     Aswini Kumaara
+Vighati Lagna          26       26    Ahirbudhanya
+Pranapada Lagna        27       27    Pooshan
+Sree Lagna             19       19    Nirriti
+Bhrigu Bindu           6        6     Shiva
+Dhooma                 14       14    Tvashta
+Vyatipata              14       14    Tvashta
+Parivesha              14       14    Tvashta
+Indra Chapa            14       14    Tvashta
+Upaketu                2        2     Yama
+Kaala                  21       21    Viswadeva
+Mrityu                 5        5     Chandra
+Artha Prahara          24       24    Varuna
+Yama Ghantaka          16       16    Shakragni
+Maandi                 11       11    Bhaga
+Gulika                 1        1     Aswini Kumaara
+Prana Sphuta           20       20    Varuna
+Deha Sphuta            26       26    Ahirbudhanya
+Mrityu Sphuta          7        7     Aditi
+Sookshma TriSphuta     24       24    Varuna
+Tithi Sphuta           19       19    Nirriti
+Yoga Sphuta (Sun-Moon) 22       22    Govinda
+Rahu Tithi Sphuta      18       18    Indra
+Kshetra Sphuta         14       14    Tvashta
+Beeja Sphuta           2        2     Yama
+TriSphuta              14       14    Tvashta
+ChatusSphuta           15       15    Vaayu
+PanchaSphuta           7        7     Aditi
+Yoga Sphuta            25       25    Ajapada
+Avayoga Sphuta         4        4     Brahma
+Varnada Lagna          20       20    Varuna
+
+---
+Body                   Division Index In whose amsa in D-30
+
+Lagna                  23       2     Vaayu
+Sun                    2        5     Varuna
+Moon                   23       2     Vaayu
+Mars (R)               4        1     Agni
+Mercury                17       3     Indra
+Jupiter                19       4     Kubera
+Venus                  12       3     Indra
+Saturn                 10       2     Vaayu
+Rahu                   22       4     Kubera
+Ketu                   22       4     Kubera
+Uranus                 1        5     Varuna
+Neptune                1        1     Agni
+Pluto                  1        1     Agni
+Bhava Lagna            25       2     Vaayu
+Hora Lagna             19       4     Kubera
+Ghati Lagna            1        5     Varuna
+Vighati Lagna          29       5     Varuna
+Pranapada Lagna        30       5     Varuna
+Sree Lagna             21       4     Kubera
+Bhrigu Bindu           7        4     Kubera
+Dhooma                 15       3     Indra
+Vyatipata              16       3     Indra
+Parivesha              16       3     Indra
+Indra Chapa            15       3     Indra
+Upaketu                2        1     Agni
+Kaala                  24       4     Kubera
+Mrityu                 6        2     Vaayu
+Artha Prahara          26       5     Varuna
+Yama Ghantaka          18       3     Indra
+Maandi                 12       4     Kubera
+Gulika                 1        5     Varuna
+Prana Sphuta           22       2     Vaayu
+Deha Sphuta            29       5     Varuna
+Mrityu Sphuta          7        2     Vaayu
+Sookshma TriSphuta     27       5     Varuna
+Tithi Sphuta           21       4     Kubera
+Yoga Sphuta (Sun-Moon) 24       4     Kubera
+Rahu Tithi Sphuta      20       3     Indra
+Kshetra Sphuta         15       3     Indra
+Beeja Sphuta           3        1     Agni
+TriSphuta              16       3     Indra
+ChatusSphuta           17       3     Indra
+PanchaSphuta           8        2     Vaayu
+Yoga Sphuta            27       1     Agni
+Avayoga Sphuta         4        1     Agni
+Varnada Lagna          23       4     Kubera
+
+---
+Body                   Division Index In whose amsa in D-40
+
+Lagna                  30       6     Shiva
+Sun                    2        2     Chandra
+Moon                   30       6     Shiva
+Mars (R)               5        5     Brahma
+Mercury                22       10    Gandharva
+Jupiter                26       2     Chandra
+Venus                  16       4     Tvashtaa
+Saturn                 13       1     Vishnu
+Rahu                   29       5     Brahma
+Ketu                   29       5     Brahma
+Uranus                 1        1     Vishnu
+Neptune                1        1     Vishnu
+Pluto                  1        1     Vishnu
+Bhava Lagna            33       9     Yaksha
+Hora Lagna             25       1     Vishnu
+Ghati Lagna            1        1     Vishnu
+Vighati Lagna          39       3     Marichi
+Pranapada Lagna        39       3     Marichi
+Sree Lagna             28       4     Tvashtaa
+Bhrigu Bindu           9        9     Yaksha
+Dhooma                 20       8     Yama
+Vyatipata              21       9     Yaksha
+Parivesha              21       9     Yaksha
+Indra Chapa            20       8     Yama
+Upaketu                2        2     Chandra
+Kaala                  32       8     Yama
+Mrityu                 7        7     Surya
+Artha Prahara          35       11    Kaala
+Yama Ghantaka          24       12    Varuna
+Maandi                 16       4     Tvashtaa
+Gulika                 2        2     Chandra
+Prana Sphuta           29       5     Brahma
+Deha Sphuta            38       2     Chandra
+Mrityu Sphuta          10       10    Gandharva
+Sookshma TriSphuta     36       12    Varuna
+Tithi Sphuta           28       4     Tvashtaa
+Yoga Sphuta (Sun-Moon) 32       8     Yama
+Rahu Tithi Sphuta      27       3     Marichi
+Kshetra Sphuta         20       8     Yama
+Beeja Sphuta           3        3     Marichi
+TriSphuta              21       9     Yaksha
+ChatusSphuta           22       10    Gandharva
+PanchaSphuta           10       10    Gandharva
+Yoga Sphuta            36       12    Varuna
+Avayoga Sphuta         5        5     Brahma
+Varnada Lagna          30       6     Shiva
+
+---
+Body                   Division Index In whose amsa in D-45
+
+Lagna                  34       1     Brahma
+Sun                    2        2     Shiva
+Moon                   34       3     Vishnu
+Mars (R)               6        2     Shiva
+Mercury                25       3     Vishnu
+Jupiter                29       1     Brahma
+Venus                  18       1     Brahma
+Saturn                 15       3     Vishnu
+Rahu                   32       1     Brahma
+Ketu                   32       1     Brahma
+Uranus                 1        3     Vishnu
+Neptune                1        1     Brahma
+Pluto                  1        2     Shiva
+Bhava Lagna            38       2     Shiva
+Hora Lagna             28       2     Shiva
+Ghati Lagna            1        1     Brahma
+Vighati Lagna          43       1     Brahma
+Pranapada Lagna        44       2     Shiva
+Sree Lagna             32       2     Shiva
+Bhrigu Bindu           10       3     Vishnu
+Dhooma                 22       1     Brahma
+Vyatipata              24       1     Brahma
+Parivesha              24       1     Brahma
+Indra Chapa            22       1     Brahma
+Upaketu                2        1     Brahma
+Kaala                  35       3     Vishnu
+Mrityu                 8        2     Shiva
+Artha Prahara          39       3     Vishnu
+Yama Ghantaka          27       2     Shiva
+Maandi                 18       1     Brahma
+Gulika                 2        2     Shiva
+Prana Sphuta           33       3     Vishnu
+Deha Sphuta            43       3     Vishnu
+Mrityu Sphuta          11       2     Shiva
+Sookshma TriSphuta     40       3     Vishnu
+Tithi Sphuta           32       2     Shiva
+Yoga Sphuta (Sun-Moon) 36       3     Vishnu
+Rahu Tithi Sphuta      30       3     Vishnu
+Kshetra Sphuta         22       3     Vishnu
+Beeja Sphuta           4        2     Shiva
+TriSphuta              23       1     Brahma
+ChatusSphuta           25       2     Shiva
+PanchaSphuta           12       2     Shiva
+Yoga Sphuta            41       2     Shiva
+Avayoga Sphuta         6        1     Brahma
+Varnada Lagna          34       1     Brahma
+
+---
+Body                   Division Index In whose amsa in D-60 (Trd)
+
+Lagna                  45       16    Sarpa
+Sun                    3        58    Payodhi
+Moon                   45       16    Sarpa
+Mars (R)               7        7     Bhrashta
+Mercury                33       33    Daavaagni
+Jupiter                38       38    Amrita
+Venus                  24       24    Maheswara
+Saturn                 20       20    Komala
+Rahu                   43       43    Utpaata
+Ketu                   43       43    Utpaata
+Uranus                 1        60    Chandra-rekha
+Neptune                1        1     Ghora
+Pluto                  1        1     Ghora
+Bhava Lagna            50       11    Maayaa
+Hora Lagna             38       38    Amrita
+Ghati Lagna            1        60    Chandra-rekha
+Vighati Lagna          58       58    Payodhi
+Pranapada Lagna        59       59    Bhramana
+Sree Lagna             42       42    Vamsa-kshaya
+Bhrigu Bindu           14       47    Seetala
+Dhooma                 30       31    Mrityu
+Vyatipata              31       31    Mrityu
+Parivesha              31       31    Mrityu
+Indra Chapa            30       31    Mrityu
+Upaketu                3        3     Deva
+Kaala                  47       47    Seetala
+Mrityu                 11       11    Maayaa
+Artha Prahara          52       52    Dandaayudha
+Yama Ghantaka          36       25    Deva
+Maandi                 24       37    Sudhaa
+Gulika                 2        59    Bhramana
+Prana Sphuta           43       18    Indu
+Deha Sphuta            57       57    Amrita
+Mrityu Sphuta          14       14    Marutvaan
+Sookshma TriSphuta     54       54    Saumya
+Tithi Sphuta           42       42    Vamsa-kshaya
+Yoga Sphuta (Sun-Moon) 48       48    Karala-danshtra
+Rahu Tithi Sphuta      40       21    Heramba
+Kshetra Sphuta         30       30    Gulika
+Beeja Sphuta           5        5     Yaksha
+TriSphuta              31       31    Mrityu
+ChatusSphuta           33       28    Kshiteesa
+PanchaSphuta           15       15    Kaala
+Yoga Sphuta            54       7     Bhrashta
+Avayoga Sphuta         8        8     Kulaghna
+Varnada Lagna          45       45    Saumya
+
+

@@ -1,0 +1,102 @@
+D2-SN Blair
+Body                    Longitude (in D-2 (SN)) Nakshatra Pada Rasi Navamsa
+
+Lagna                   23 Ta 19' 14.09"        Rohi      4    Ta   Cn
+Sun - MK                14 Li 19' 55.89"        Swat      3    Li   Aq
+Moon - AK                6 Cn 34' 13.59"        Push      1    Cn   Le
+Mars - PiK              20 Ta 29' 39.21"        Rohi      4    Ta   Cn
+Mercury - DK             6 Ar 21' 35.71"        Aswi      2    Ar   Ta
+Jupiter - BK            11 Ta 59' 08.75"        Rohi      1    Ta   Ar
+Venus - GK              13 Vi 37' 46.80"        Hast      2    Vi   Ta
+Saturn (R) - PK         28 Pi 16' 42.38"        Reva      4    Pi   Pi
+Rahu - AmK              28 Cp 28' 46.66"        Dhan      2    Cp   Vi
+Ketu                    28 Cn 28' 46.66"        Asre      4    Cn   Pi
+Uranus                  14 Sg 08' 51.80"        PSha      1    Sg   Le
+Neptune (R)             27 Pi 23' 04.86"        Reva      4    Pi   Pi
+Pluto                   25 Cp 10' 56.80"        Dhan      1    Cp   Le
+Maandi                  22 Cp 51' 34.29"        Srav      4    Cp   Cn
+Gulika                   3 Cp 41' 52.35"        USha      3    Cp   Aq
+Bhava Lagna              6 Ta 21' 57.40"        Krit      3    Ta   Aq
+Hora Lagna              28 Ta 27' 32.77"        Mrig      2    Ta   Vi
+Ghati Lagna              4 Sg 44' 18.91"        Mool      2    Sg   Ta
+Vighati Lagna            6 Sg 08' 09.57"        Mool      2    Sg   Ta
+Varnada Lagna           23 Ge 19' 14.09"        Puna      1    Ge   Ar
+Sree Lagna              20 Ge 43' 20.98"        Puna      1    Ge   Ar
+Pranapada Lagna          6 Sg 11' 43.44"        Mool      2    Sg   Ta
+Bhrigu Bindu             2 Cn 31' 30.13"        Puna      4    Cn   Cn
+Dhooma                  10 Vi 59' 55.89"        Hast      1    Vi   Ar
+Vyatipata               19 Ar 00' 04.11"        Bhar      2    Ar   Vi
+Parivesha               19 Li 00' 04.11"        Swat      4    Li   Pi
+Indra Chapa             10 Pi 59' 55.89"        UBha      3    Pi   Li
+Upaketu                 14 Vi 19' 55.89"        Hast      2    Vi   Ta
+Kaala                    9 Vi 35' 23.50"        UPha      4    Vi   Pi
+Mrityu                  26 Li 25' 01.45"        Visa      2    Li   Ta
+Artha Prahara            3 Sc 03' 08.49"        Visa      4    Sc   Cn
+Yama Ghantaka            1 Sg 41' 15.37"        Mool      1    Sg   Ar
+Prana Sphuta             0 Le 18' 02.81"        Magh      1    Le   Ar
+Deha Sphuta             26 Sg 15' 41.05"        PSha      4    Sg   Sc
+Mrityu Sphuta           10 Sc 13' 02.30"        Anu       3    Sc   Li
+Sookshma TriSphuta       6 Ge 46' 46.16"        Ardr      1    Ge   Sg
+Tithi Sphuta            22 Ge 14' 17.70"        Puna      1    Ge   Ar
+Yoga Sphuta (Sun-Moon)  20 Aq 54' 09.47"        PBha      1    Aq   Ar
+Rahu Tithi Sphuta       14 Ge 08' 50.78"        Ardr      3    Ge   Aq
+Kshetra Sphuta           9 Ar 03' 01.54"        Aswi      3    Ar   Ge
+Beeja Sphuta             9 Sc 56' 51.43"        Anu       2    Sc   Vi
+TriSphuta                3 Sg 35' 20.03"        Mool      2    Sg   Ta
+ChatusSphuta            17 Cn 55' 15.91"        Asre      1    Cn   Sg
+PanchaSphuta            16 Li 24' 02.58"        Swat      3    Li   Aq
+Yoga Sphuta             27 Ta 34' 09.47"        Mrig      2    Ta   Vi
+Avayoga Sphuta          10 Ta 54' 09.47"        Rohi      1    Ta   Ar
+
+---
+D2-SN Merkel
+Body                    Longitude (in D-2 (SN)) Nakshatra Pada Rasi Navamsa
+
+Lagna                   14 Ta 15' 27.32"        Rohi      2    Ta   Ta
+Sun - MK                 2 Cn 39' 44.91"        Puna      4    Cn   Cn
+Moon - AK               14 Cn 20' 43.75"        Push      4    Cn   Sc
+Mars (R) - PiK           6 Sg 41' 55.74"        Mool      3    Sg   Ge
+Mercury - DK             2 Sg 07' 51.00"        Mool      1    Sg   Ar
+Jupiter - BK             7 Sg 58' 03.36"        Mool      3    Sg   Ge
+Venus - GK              23 Le 30' 43.20"        PPha      4    Le   Sc
+Saturn - PK             19 Li 01' 58.08"        Swat      4    Li   Pi
+Rahu - AmK              12 Ge 06' 45.93"        Ardr      2    Ge   Cp
+Ketu                    12 Sg 06' 45.93"        Mool      4    Sg   Cn
+Uranus                   0 Cn 24' 57.81"        Puna      4    Cn   Cn
+Neptune                  0 Li 11' 59.86"        Chit      3    Li   Li
+Pluto                    0 Le 58' 09.34"        Magh      1    Le   Ar
+Maandi                  23 Cn 13' 51.86"        Asre      2    Cn   Cp
+Gulika                   1 Cn 35' 57.62"        Puna      4    Cn   Cn
+Bhava Lagna             19 Cn 21' 39.18"        Asre      1    Cn   Sg
+Hora Lagna               7 Aq 08' 22.64"        Sata      1    Aq   Sg
+Ghati Lagna              0 Ta 28' 33.01"        Krit      2    Ta   Cp
+Vighati Lagna           27 Ar 09' 24.90"        Krit      1    Ar   Sg
+Varnada Lagna           14 Ar 15' 27.32"        Bhar      1    Ar   Le
+Sree Lagna              11 Ar 35' 08.67"        Aswi      4    Ar   Cn
+Pranapada Lagna         28 Ar 14' 14.09"        Krit      1    Ar   Sg
+Bhrigu Bindu            13 Cp 13' 44.84"        Srav      1    Cp   Ar
+Dhooma                  29 Sc 19' 44.91"        Jye       4    Sc   Pi
+Vyatipata                0 Aq 40' 15.09"        Dhan      3    Aq   Li
+Parivesha                0 Le 40' 15.09"        Magh      1    Le   Ar
+Indra Chapa             29 Ta 19' 44.91"        Mrig      2    Ta   Vi
+Upaketu                  2 Ge 39' 44.91"        Mrig      3    Ge   Li
+Kaala                   16 Aq 35' 38.57"        Sata      3    Aq   Aq
+Mrityu                  10 Li 13' 01.17"        Swat      2    Li   Cp
+Artha Prahara           21 Ar 46' 48.34"        Bhar      3    Ar   Li
+Yama Ghantaka            5 Ta 05' 13.38"        Krit      3    Ta   Aq
+Prana Sphuta            12 Pi 53' 14.21"        UBha      3    Pi   Li
+Deha Sphuta             26 Ge 21' 47.65"        Puna      2    Ge   Ta
+Mrityu Sphuta           13 Ar 51' 28.26"        Bhar      1    Ar   Le
+Sookshma TriSphuta      23 Sg 06' 30.12"        PSha      3    Sg   Li
+Tithi Sphuta            11 Ar 40' 58.85"        Aswi      4    Ar   Cn
+Yoga Sphuta (Sun-Moon)  17 Li 00' 28.66"        Swat      4    Li   Pi
+Rahu Tithi Sphuta        9 Pi 27' 01.02"        UBha      2    Pi   Vi
+Kshetra Sphuta          29 Sg 00' 42.85"        USha      1    Sg   Sg
+Beeja Sphuta             4 Aq 08' 31.47"        Dhan      4    Aq   Sc
+TriSphuta                0 Ge 12' 08.69"        Mrig      3    Ge   Li
+ChatusSphuta             2 Vi 51' 53.60"        UPha      2    Vi   Cp
+PanchaSphuta            14 Sg 58' 39.53"        PSha      1    Sg   Le
+Yoga Sphuta             23 Cp 40' 28.66"        Dhan      1    Cp   Le
+Avayoga Sphuta           7 Aq 00' 28.66"        Sata      1    Aq   Sg
+
+

@@ -1,0 +1,37 @@
+# Builds the Windows zip (x86_64: NewAstro/newastro.exe) with
+# scripts/build-windows.sh, which cross-compiles with MinGW-w64: a Linux
+# runner is enough, and uses fewer Actions minutes than a Windows one. Runs by
+# hand only: from the Actions tab or
+# `gh workflow run windows.yml --ref <branch or tag>`.
+name: Windows build
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust target, MinGW-w64 and ImageMagick
+        run: |
+          rustup target add x86_64-pc-windows-gnu
+          sudo apt-get update
+          sudo apt-get install -y mingw-w64 imagemagick zip
+
+      - name: Test calculations
+        run: cargo test --release -p jyotish -p places
+
+      - name: Build
+        run: scripts/build-windows.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NewAstro-windows
+          path: target/windows/NewAstro-windows-*.zip
+          if-no-files-found: error
+          retention-days: 30

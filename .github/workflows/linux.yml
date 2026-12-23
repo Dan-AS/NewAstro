@@ -1,0 +1,71 @@
+# Builds the Linux packages (x86_64 .deb and .rpm) with scripts/build-linux.sh,
+# then installs them on Debian and Fedora to check their dependencies. The
+# build runs in an Ubuntu 22.04 container, for its older glibc (2.35): the
+# packages install on systems with that one or later. Runs by hand only: from
+# the Actions tab or `gh workflow run linux.yml --ref <branch or tag>`.
+name: Linux packages
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    container: ubuntu:22.04
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Compiler and package tools
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends build-essential ca-certificates curl git pkg-config rpm
+
+      - uses: actions/checkout@v4
+
+      - name: Rust
+        env:
+          # The container's $HOME is not root's own.
+          RUSTUP_INIT_SKIP_SUDO_CHECK: "yes"
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal
+          echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+
+      - name: Test calculations
+        run: cargo test --release -p jyotish -p places
+
+      - name: Build
+        run: scripts/build-linux.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NewAstro-linux
+          path: |
+            target/linux/*.deb
+            target/linux/*.rpm
+          if-no-files-found: error
+          retention-days: 30
+
+  install:
+    needs: linux
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: NewAstro-linux
+
+      - name: Install the .deb on Debian 12
+        run: |
+          docker run --rm -v "$PWD:/pkg:ro" debian:12 sh -ec '
+            apt-get update -q
+            apt-get install -y -q --no-install-recommends /pkg/*.deb
+            ldd /usr/bin/newastro'
+
+      - name: Install the .rpm on Fedora
+        run: |
+          docker run --rm -v "$PWD:/pkg:ro" fedora:latest sh -ec '
+            dnf install -y --setopt=install_weak_deps=False /pkg/*.rpm
+            ldd /usr/bin/newastro'

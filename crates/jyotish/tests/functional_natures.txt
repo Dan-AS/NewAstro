@@ -1,0 +1,22 @@
+FUNCTIONAL NATURE OF THE PLANETS BY ASCENDANT (LAGNA)
+Vedic astrology, mostly following Brihat Parashara Hora Shastra
+Numbers in brackets are the houses ruled, counted from the lagna.
+
+LAGNA       | BENEFIC                                   | MALEFIC                                             | NEUTRAL / MIXED                                       | YOGAKARAKA
+------------+-------------------------------------------+-----------------------------------------------------+-------------------------------------------------------+-----------
+Aries       | Sun (5), Jupiter (9,12), Mars (1,8)       | Mercury (3,6), Saturn (10,11), Venus (2,7)          | Moon (4)                                              | None
+Taurus      | Saturn (9,10), Sun (4), Mercury (2,5)     | Jupiter (8,11), Moon (3)                            | Venus (1,6), Mars (7,12)                              | Saturn
+Gemini      | Venus (5,12), Mercury (1,4)               | Mars (6,11), Sun (3), Jupiter (7,10)                | Saturn (8,9), Moon (2)                                | None
+Cancer      | Mars (5,10), Moon (1), Jupiter (6,9)      | Mercury (3,12), Venus (4,11)                        | Sun (2), Saturn (7,8)                                 | Mars
+Leo         | Mars (4,9), Sun (1), Jupiter (5,8)        | Mercury (2,11), Venus (3,10), Saturn (6,7)          | Moon (12)                                             | Mars
+Virgo       | Mercury (1,10), Venus (2,9)               | Mars (3,8), Moon (11), Jupiter (4,7)                | Saturn (5,6), Sun (12)                                | None
+Libra       | Saturn (4,5), Mercury (9,12)              | Jupiter (3,6), Sun (11), Mars (2,7)                 | Venus (1,8), Moon (10)                                | Saturn
+Scorpio     | Jupiter (2,5), Moon (9), Sun (10)         | Mercury (8,11), Venus (7,12), Saturn (3,4)          | Mars (1,6)                                            | None
+Sagittarius | Sun (9), Mars (5,12)                      | Venus (6,11)                                        | Jupiter (1,4), Mercury (7,10), Saturn (2,3), Moon (8) | None
+Capricorn   | Venus (5,10), Mercury (6,9), Saturn (1,2) | Mars (4,11), Jupiter (3,12), Moon (7)               | Sun (8)                                               | Venus
+Aquarius    | Venus (4,9), Saturn (1,12)                | Jupiter (2,11), Moon (6), Mars (3,10)               | Mercury (5,8), Sun (7)                                | Venus
+Pisces      | Moon (5), Mars (2,9), Jupiter (1,10)      | Saturn (11,12), Venus (3,8), Sun (6), Mercury (4,7) | None                                                  | None
+
+RAHU AND KETU
+No fixed functional nature. They act like the lord of the sign they occupy
+and any planets joined with them.

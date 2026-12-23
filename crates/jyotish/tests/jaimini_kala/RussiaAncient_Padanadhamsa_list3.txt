@@ -1,0 +1,58 @@
+Russia Ancient                                                                        Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Sco-Sag        Sun 25 Mar 998 19:27           Gem-Cap         Sat 24 Nov 1038 23:50
+Lib-Lib        Mon 24 Sep 998 10:22           Gem-Sag         Wed 25 Sep 1039 08:40
+Lib-Vir        Tue 24 Sep 999 16:10           Gem-Sco         Sat 25 Jul 1040 17:31
+Lib-Leo        Wed 24 Sep 1000 21:59          Gem-Lib         Wed 26 May 1041 02:22
+Lib-Can        Fri 25 Sep 1001 03:48          Gem-Vir         Sat 26 Mar 1042 11:12
+Lib-Gem        Sat 25 Sep 1002 09:37          Gem-Leo         Tue 24 Jan 1043 20:03
+Lib-Tau        Sun 25 Sep 1003 15:25          Gem-Can         Sat 25 Nov 1043 04:53
+Lib-Ari        Mon 24 Sep 1004 21:14          Tau-Tau         Tue 24 Sep 1044 13:44
+Lib-Pis        Wed 25 Sep 1005 03:03          Tau-Ari         Wed 25 Jun 1045 12:06
+Lib-Aqu        Thu 25 Sep 1006 08:52          Tau-Pis         Thu 26 Mar 1046 10:27
+Lib-Cap        Fri 25 Sep 1007 14:40          Tau-Aqu         Fri 25 Dec 1046 08:49
+Lib-Sag        Sat 24 Sep 1008 20:29          Tau-Cap         Sat 25 Sep 1047 07:10
+Lib-Sco        Mon 25 Sep 1009 02:18          Tau-Sag         Sun 25 Jun 1048 05:32
+Vir-Vir        Tue 25 Sep 1010 08:07          Tau-Sco         Mon 26 Mar 1049 03:53
+Vir-Leo        Fri 26 Jul 1011 16:57          Tau-Lib         Tue 25 Dec 1049 02:15
+Vir-Can        Tue 26 May 1012 01:48          Tau-Vir         Wed 25 Sep 1050 00:37
+Vir-Gem        Fri 26 Mar 1013 10:38          Tau-Leo         Wed 25 Jun 1051 22:58
+Vir-Tau        Mon 24 Jan 1014 19:29          Tau-Can         Thu 25 Mar 1052 21:20
+Vir-Ari        Fri 25 Nov 1014 04:20          Tau-Gem         Fri 24 Dec 1052 19:41
+Vir-Pis        Mon 25 Sep 1015 13:10          Ari-Ari         Sat 24 Sep 1053 18:03
+Vir-Aqu        Thu 25 Jul 1016 22:01          Ari-Pis         Sun 25 Dec 1053 01:30
+Vir-Cap        Mon 26 May 1017 06:52          Ari-Aqu         Sun 26 Mar 1054 08:57
+Vir-Sag        Thu 26 Mar 1018 15:42          Ari-Cap         Sun 25 Jun 1054 16:24
+Vir-Sco        Mon 25 Jan 1019 00:33          Ari-Sag         Sun 24 Sep 1054 23:52
+Vir-Lib        Thu 25 Nov 1019 09:23          Ari-Sco         Mon 25 Dec 1054 07:19
+Leo-Leo        Sun 24 Sep 1020 18:14          Ari-Lib         Mon 26 Mar 1055 14:46
+Leo-Can        Tue 25 Sep 1021 00:03          Ari-Vir         Mon 25 Jun 1055 22:13
+Leo-Gem        Wed 25 Sep 1022 05:52          Ari-Leo         Tue 25 Sep 1055 05:40
+Leo-Tau        Thu 25 Sep 1023 11:40          Ari-Can         Tue 25 Dec 1055 13:07
+Leo-Ari        Fri 24 Sep 1024 17:29          Ari-Gem         Tue 25 Mar 1056 20:35
+Leo-Pis        Sat 24 Sep 1025 23:18          Ari-Tau         Wed 25 Jun 1056 04:02
+Leo-Aqu        Mon 25 Sep 1026 05:07          Pis-Pis         Wed 24 Sep 1056 11:29
+Leo-Cap        Tue 25 Sep 1027 10:55          Pis-Aqu         Wed 24 Dec 1056 18:56
+Leo-Sag        Wed 24 Sep 1028 16:44          Pis-Cap         Thu 26 Mar 1057 02:23
+Leo-Sco        Thu 24 Sep 1029 22:33          Pis-Sag         Thu 25 Jun 1057 09:51
+Leo-Lib        Sat 25 Sep 1030 04:22          Pis-Sco         Thu 24 Sep 1057 17:18
+Leo-Vir        Sun 25 Sep 1031 10:10          Pis-Lib         Fri 25 Dec 1057 00:45
+Can-Can        Mon 24 Sep 1032 15:59          Pis-Vir         Fri 26 Mar 1058 08:12
+Can-Gem        Sat 24 Nov 1032 12:57          Pis-Leo         Fri 25 Jun 1058 15:39
+Can-Tau        Thu 24 Jan 1033 09:55          Pis-Can         Fri 24 Sep 1058 23:07
+Can-Ari        Tue 26 Mar 1033 06:53          Pis-Gem         Sat 25 Dec 1058 06:34
+Can-Pis        Sun 26 May 1033 03:52          Pis-Tau         Sat 26 Mar 1059 14:01
+Can-Aqu        Fri 26 Jul 1033 00:50          Pis-Ari         Sat 25 Jun 1059 21:28
+Can-Cap        Tue 24 Sep 1033 21:48          Aqu-Aqu         Sun 25 Sep 1059 04:55
+Can-Sag        Sun 24 Nov 1033 18:46          Aqu-Cap         Sun 25 Mar 1060 19:50
+Can-Sco        Fri 24 Jan 1034 15:44          Aqu-Sag         Mon 24 Sep 1060 10:44
+Can-Lib        Wed 26 Mar 1034 12:42          Aqu-Sco         Tue 26 Mar 1061 01:38
+Can-Vir        Mon 26 May 1034 09:40          Aqu-Lib         Tue 24 Sep 1061 16:33
+Can-Leo        Sat 26 Jul 1034 06:38          Aqu-Vir         Wed 26 Mar 1062 07:27
+Gem-Gem        Thu 25 Sep 1034 03:37          Aqu-Leo         Wed 24 Sep 1062 22:22
+Gem-Tau        Sun 26 Jul 1035 12:27          Aqu-Can         Thu 26 Mar 1063 13:16
+Gem-Ari        Wed 25 May 1036 21:18          Aqu-Gem         Fri 25 Sep 1063 04:10
+Gem-Pis        Sun 26 Mar 1037 06:08          Aqu-Tau         Fri 25 Mar 1064 19:05
+Gem-Aqu        Wed 24 Jan 1038 14:59          Aqu-Ari         Sat 24 Sep 1064 09:59
+

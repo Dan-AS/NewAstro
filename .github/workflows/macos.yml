@@ -1,0 +1,71 @@
+# Builds NewAstro.app for macOS (Apple Silicon + Intel). Run by hand from the
+# Actions tab or `gh workflow run macos.yml`; it never runs on push, to save
+# macOS minutes.
+name: macOS build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  macos:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rust targets
+        run: rustup target add aarch64-apple-darwin x86_64-apple-darwin
+
+      - name: Test calculations
+        run: cargo test --release -p jyotish -p places
+
+      - name: Build
+        run: |
+          cargo build --release -p newastro --target aarch64-apple-darwin
+          cargo build --release -p newastro --target x86_64-apple-darwin
+
+      - name: Package NewAstro.app
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          app=NewAstro.app
+          mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
+          lipo -create -output "$app/Contents/MacOS/newastro" \
+            target/aarch64-apple-darwin/release/newastro \
+            target/x86_64-apple-darwin/release/newastro
+          # App icon from the 1024 px logo.
+          iconset=AppIcon.iconset
+          mkdir -p "$iconset"
+          for s in 16 32 128 256 512; do
+            sips -z $s $s assets/icon/NewAstro_1024.png --out "$iconset/icon_${s}x${s}.png" >/dev/null
+            sips -z $((s*2)) $((s*2)) assets/icon/NewAstro_1024.png --out "$iconset/icon_${s}x${s}@2x.png" >/dev/null
+          done
+          iconutil -c icns "$iconset" -o "$app/Contents/Resources/AppIcon.icns"
+          cat > "$app/Contents/Info.plist" <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>CFBundleName</key><string>NewAstro</string>
+            <key>CFBundleDisplayName</key><string>NewAstro</string>
+            <key>CFBundleIdentifier</key><string>com.github.dan-as.newastro</string>
+            <key>CFBundleExecutable</key><string>newastro</string>
+            <key>CFBundleIconFile</key><string>AppIcon</string>
+            <key>CFBundlePackageType</key><string>APPL</string>
+            <key>CFBundleShortVersionString</key><string>${version}</string>
+            <key>CFBundleVersion</key><string>${version}</string>
+            <key>LSMinimumSystemVersion</key><string>11.0</string>
+            <key>NSHighResolutionCapable</key><true/>
+          </dict>
+          </plist>
+          EOF
+          plutil -lint "$app/Contents/Info.plist"
+          # Ad-hoc signature (no Apple Developer certificate): Apple Silicon
+          # refuses to run unsigned code.
+          codesign --force --deep --sign - "$app"
+          # Zip with ditto so the executable bit and signature survive the download.
+          ditto -c -k --keepParent "$app" NewAstro-macos.zip
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NewAstro-macos
+          path: NewAstro-macos.zip
+          retention-days: 30

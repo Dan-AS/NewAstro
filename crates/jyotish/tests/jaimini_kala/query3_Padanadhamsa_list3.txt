@@ -1,0 +1,58 @@
+query3                                                                                Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Gem-Leo        Sun 13 May 2131 07:05          Can-Pis         Sun 12 Jul 2178 13:15
+Gem-Cap        Fri 12 Oct 2131 11:30          Can-Leo         Wed 11 Nov 2178 07:11
+Sco-Sco        Wed 12 Mar 2132 15:56          Can-Cap         Sat 13 Mar 2179 01:07
+Sco-Ari        Tue 10 Feb 2133 11:15          Can-Gem         Mon 12 Jul 2179 19:03
+Sco-Vir        Mon 11 Jan 2134 06:35          Can-Sco         Thu 11 Nov 2179 13:00
+Sco-Aqu        Sun 12 Dec 2134 01:55          Can-Ari         Sun 12 Mar 2180 06:56
+Sco-Can        Fri 11 Nov 2135 21:15          Can-Vir         Wed 12 Jul 2180 00:52
+Sco-Sag        Thu 11 Oct 2136 16:34          Can-Aqu         Fri 10 Nov 2180 18:48
+Sco-Tau        Wed 11 Sep 2137 11:54          Sag-Sag         Mon 12 Mar 2181 12:45
+Sco-Lib        Tue 12 Aug 2138 07:14          Sag-Tau         Mon 11 Jun 2181 20:12
+Sco-Pis        Mon 13 Jul 2139 02:33          Sag-Lib         Tue 11 Sep 2181 03:39
+Sco-Leo        Sat 11 Jun 2140 21:53          Sag-Pis         Tue 11 Dec 2181 11:06
+Sco-Cap        Fri 12 May 2141 17:13          Sag-Leo         Tue 12 Mar 2182 18:33
+Sco-Gem        Thu 12 Apr 2142 12:32          Sag-Cap         Wed 12 Jun 2182 02:00
+Ari-Ari        Wed 13 Mar 2143 07:52          Sag-Gem         Wed 11 Sep 2182 09:28
+Ari-Vir        Sat 11 Jan 2144 16:43          Sag-Sco         Wed 11 Dec 2182 16:55
+Ari-Aqu        Wed 11 Nov 2144 01:33          Sag-Ari         Thu 13 Mar 2183 00:22
+Ari-Can        Sat 11 Sep 2145 10:24          Sag-Vir         Thu 12 Jun 2183 07:49
+Ari-Sag        Tue 12 Jul 2146 19:15          Sag-Aqu         Thu 11 Sep 2183 15:16
+Ari-Tau        Sat 13 May 2147 04:05          Sag-Can         Thu 11 Dec 2183 22:44
+Ari-Lib        Tue 12 Mar 2148 12:56          Tau-Tau         Fri 12 Mar 2184 06:11
+Ari-Pis        Fri 10 Jan 2149 21:46          Tau-Lib         Sat 12 Mar 2185 12:00
+Ari-Leo        Tue 11 Nov 2149 06:37          Tau-Pis         Sun 12 Mar 2186 17:48
+Ari-Cap        Fri 11 Sep 2150 15:28          Tau-Leo         Mon 12 Mar 2187 23:37
+Ari-Gem        Tue 13 Jul 2151 00:18          Tau-Cap         Wed 12 Mar 2188 05:26
+Ari-Sco        Fri 12 May 2152 09:09          Tau-Gem         Thu 12 Mar 2189 11:15
+Vir-Vir        Mon 12 Mar 2153 18:00          Tau-Sco         Fri 12 Mar 2190 17:03
+Vir-Aqu        Tue 12 Mar 2154 23:48          Tau-Ari         Sat 12 Mar 2191 22:52
+Vir-Can        Thu 13 Mar 2155 05:37          Tau-Vir         Mon 12 Mar 2192 04:41
+Vir-Sag        Fri 12 Mar 2156 11:26          Tau-Aqu         Tue 12 Mar 2193 10:30
+Vir-Tau        Sat 12 Mar 2157 17:15          Tau-Can         Wed 12 Mar 2194 16:18
+Vir-Lib        Sun 12 Mar 2158 23:03          Tau-Sag         Thu 12 Mar 2195 22:07
+Vir-Pis        Tue 13 Mar 2159 04:52          Lib-Lib         Sat 12 Mar 2196 03:56
+Vir-Leo        Wed 12 Mar 2160 10:41          Lib-Pis         Thu 10 Nov 2196 15:48
+Vir-Cap        Thu 12 Mar 2161 16:30          Lib-Leo         Wed 12 Jul 2197 03:41
+Vir-Gem        Fri 12 Mar 2162 22:18          Lib-Cap         Mon 12 Mar 2198 15:33
+Vir-Sco        Sun 13 Mar 2163 04:07          Lib-Gem         Sun 11 Nov 2198 03:26
+Vir-Ari        Mon 12 Mar 2164 09:56          Lib-Sco         Fri 12 Jul 2199 15:18
+Aqu-Aqu        Tue 12 Mar 2165 15:45          Lib-Ari         Thu 13 Mar 2200 03:11
+Aqu-Can        Wed 12 Mar 2166 21:33          Lib-Vir         Tue 11 Nov 2200 15:03
+Aqu-Sag        Fri 13 Mar 2167 03:22          Lib-Aqu         Mon 13 Jul 2201 02:56
+Aqu-Tau        Sat 12 Mar 2168 09:11          Lib-Can         Sat 13 Mar 2202 14:48
+Aqu-Lib        Sun 12 Mar 2169 15:00          Lib-Sag         Fri 12 Nov 2202 02:41
+Aqu-Pis        Mon 12 Mar 2170 20:48          Lib-Tau         Wed 13 Jul 2203 14:33
+Aqu-Leo        Wed 13 Mar 2171 02:37          Pis-Pis         Tue 13 Mar 2204 02:26
+Aqu-Cap        Thu 12 Mar 2172 08:26          Pis-Leo         Sat 12 May 2204 23:24
+Aqu-Gem        Fri 12 Mar 2173 14:15          Pis-Cap         Thu 12 Jul 2204 20:22
+Aqu-Sco        Sat 12 Mar 2174 20:03          Pis-Gem         Tue 11 Sep 2204 17:20
+Aqu-Ari        Mon 13 Mar 2175 01:52          Pis-Sco         Sun 11 Nov 2204 14:18
+Aqu-Vir        Tue 12 Mar 2176 07:41          Pis-Ari         Fri 11 Jan 2205 11:16
+Can-Can        Wed 12 Mar 2177 13:30          Pis-Vir         Wed 13 Mar 2205 08:15
+Can-Sag        Sat 12 Jul 2177 07:26          Pis-Aqu         Mon 13 May 2205 05:13
+Can-Tau        Tue 11 Nov 2177 01:22          Pis-Can         Sat 13 Jul 2205 02:11
+Can-Lib        Thu 12 Mar 2178 19:18          Pis-Sag         Wed 11 Sep 2205 23:09
+

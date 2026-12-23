@@ -1,0 +1,58 @@
+Russia Ancient                                                                        Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Sco-Tau        Sat 24 Sep 1250 11:07          Gem-Gem         Fri 23 Sep 1289 21:48
+Sco-Ari        Sun 26 Mar 1251 02:01          Gem-Tau         Tue 25 Jul 1290 06:38
+Sco-Pis        Sun 24 Sep 1251 16:55          Gem-Ari         Fri 25 May 1291 15:29
+Sco-Aqu        Mon 25 Mar 1252 07:50          Gem-Pis         Tue 25 Mar 1292 00:20
+Sco-Cap        Mon 23 Sep 1252 22:44          Gem-Aqu         Fri 23 Jan 1293 09:10
+Sco-Sag        Tue 25 Mar 1253 13:38          Gem-Cap         Mon 23 Nov 1293 18:01
+Lib-Lib        Wed 24 Sep 1253 04:33          Gem-Sag         Fri 24 Sep 1294 02:52
+Lib-Vir        Thu 24 Sep 1254 10:22          Gem-Sco         Mon 25 Jul 1295 11:42
+Lib-Leo        Fri 24 Sep 1255 16:10          Gem-Lib         Thu 24 May 1296 20:33
+Lib-Can        Sat 23 Sep 1256 21:59          Gem-Vir         Mon 25 Mar 1297 05:23
+Lib-Gem        Mon 24 Sep 1257 03:48          Gem-Leo         Thu 23 Jan 1298 14:14
+Lib-Tau        Tue 24 Sep 1258 09:37          Gem-Can         Sun 23 Nov 1298 23:05
+Lib-Ari        Wed 24 Sep 1259 15:25          Tau-Tau         Thu 24 Sep 1299 07:55
+Lib-Pis        Thu 23 Sep 1260 21:14          Tau-Ari         Fri 25 Jun 1300 06:17
+Lib-Aqu        Sat 24 Sep 1261 03:03          Tau-Pis         Sat 26 Mar 1301 04:38
+Lib-Cap        Sun 24 Sep 1262 08:52          Tau-Aqu         Sun 25 Dec 1301 03:00
+Lib-Sag        Mon 24 Sep 1263 14:40          Tau-Cap         Mon 25 Sep 1302 01:22
+Lib-Sco        Tue 23 Sep 1264 20:29          Tau-Sag         Mon 25 Jun 1303 23:43
+Vir-Vir        Thu 24 Sep 1265 02:18          Tau-Sco         Tue 25 Mar 1304 22:05
+Vir-Leo        Sun 25 Jul 1266 11:08          Tau-Lib         Wed 24 Dec 1304 20:26
+Vir-Can        Wed 25 May 1267 19:59          Tau-Vir         Thu 24 Sep 1305 18:48
+Vir-Gem        Sun 25 Mar 1268 04:50          Tau-Leo         Fri 25 Jun 1306 17:09
+Vir-Tau        Wed 23 Jan 1269 13:40          Tau-Can         Sat 26 Mar 1307 15:31
+Vir-Ari        Sat 23 Nov 1269 22:31          Tau-Gem         Sun 25 Dec 1307 13:52
+Vir-Pis        Wed 24 Sep 1270 07:22          Ari-Ari         Mon 24 Sep 1308 12:14
+Vir-Aqu        Sat 25 Jul 1271 16:12          Ari-Pis         Mon 24 Dec 1308 19:41
+Vir-Cap        Wed 25 May 1272 01:03          Ari-Aqu         Tue 26 Mar 1309 03:08
+Vir-Sag        Sat 25 Mar 1273 09:53          Ari-Cap         Tue 25 Jun 1309 10:36
+Vir-Sco        Tue 23 Jan 1274 18:44          Ari-Sag         Tue 24 Sep 1309 18:03
+Vir-Lib        Sat 24 Nov 1274 03:35          Ari-Sco         Wed 25 Dec 1309 01:30
+Leo-Leo        Tue 24 Sep 1275 12:25          Ari-Lib         Wed 26 Mar 1310 08:57
+Leo-Can        Wed 23 Sep 1276 18:14          Ari-Vir         Wed 25 Jun 1310 16:24
+Leo-Gem        Fri 24 Sep 1277 00:03          Ari-Leo         Wed 24 Sep 1310 23:52
+Leo-Tau        Sat 24 Sep 1278 05:52          Ari-Can         Thu 25 Dec 1310 07:19
+Leo-Ari        Sun 24 Sep 1279 11:40          Ari-Gem         Thu 26 Mar 1311 14:46
+Leo-Pis        Mon 23 Sep 1280 17:29          Ari-Tau         Thu 25 Jun 1311 22:13
+Leo-Aqu        Tue 23 Sep 1281 23:18          Pis-Pis         Fri 25 Sep 1311 05:40
+Leo-Cap        Thu 24 Sep 1282 05:07          Pis-Aqu         Fri 25 Dec 1311 13:07
+Leo-Sag        Fri 24 Sep 1283 10:55          Pis-Cap         Fri 25 Mar 1312 20:35
+Leo-Sco        Sat 23 Sep 1284 16:44          Pis-Sag         Sat 25 Jun 1312 04:02
+Leo-Lib        Sun 23 Sep 1285 22:33          Pis-Sco         Sat 24 Sep 1312 11:29
+Leo-Vir        Tue 24 Sep 1286 04:22          Pis-Lib         Sat 24 Dec 1312 18:56
+Can-Can        Wed 24 Sep 1287 10:10          Pis-Vir         Sun 26 Mar 1313 02:23
+Can-Gem        Mon 24 Nov 1287 07:08          Pis-Leo         Sun 25 Jun 1313 09:51
+Can-Tau        Sat 24 Jan 1288 04:07          Pis-Can         Sun 24 Sep 1313 17:18
+Can-Ari        Thu 25 Mar 1288 01:05          Pis-Gem         Mon 25 Dec 1313 00:45
+Can-Pis        Mon 24 May 1288 22:03          Pis-Tau         Mon 26 Mar 1314 08:12
+Can-Aqu        Sat 24 Jul 1288 19:01          Pis-Ari         Mon 25 Jun 1314 15:39
+Can-Cap        Thu 23 Sep 1288 15:59          Aqu-Aqu         Mon 24 Sep 1314 23:07
+Can-Sag        Tue 23 Nov 1288 12:57          Aqu-Cap         Tue 26 Mar 1315 14:01
+Can-Sco        Sun 23 Jan 1289 09:55          Aqu-Sag         Wed 25 Sep 1315 04:55
+Can-Lib        Fri 25 Mar 1289 06:53          Aqu-Sco         Wed 25 Mar 1316 19:50
+Can-Vir        Wed 25 May 1289 03:52          Aqu-Lib         Thu 24 Sep 1316 10:44
+Can-Leo        Mon 25 Jul 1289 00:50          Aqu-Vir         Fri 26 Mar 1317 01:38
+

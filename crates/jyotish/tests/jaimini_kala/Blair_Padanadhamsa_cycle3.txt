@@ -1,0 +1,58 @@
+Tony Blair                                                                           Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Can-Sag        Wed 4 Jan 2068 08:40           Vir-Ari         Mon 5 May 2098 08:58
+Can-Leo        Mon 5 Mar 2068 05:38           Vir-Sag         Mon 3 Nov 2098 23:53
+Aqu-Aqu        Sat 5 May 2068 02:36           Vir-Can         Tue 5 May 2099 14:47
+Aqu-Lib        Thu 3 Jan 2069 14:28           Vir-Pis         Wed 4 Nov 2099 05:41
+Aqu-Gem        Wed 4 Sep 2069 02:21           Vir-Sco         Wed 5 May 2100 20:36
+Aqu-Cap        Mon 5 May 2070 14:13           Vir-Gem         Thu 4 Nov 2100 11:30
+Aqu-Vir        Sun 4 Jan 2071 02:06           Vir-Aqu         Fri 6 May 2101 02:25
+Aqu-Tau        Fri 4 Sep 2071 13:58           Vir-Lib         Fri 4 Nov 2101 17:19
+Aqu-Sag        Thu 5 May 2072 01:51           Tau-Tau         Sat 6 May 2102 08:13
+Aqu-Leo        Tue 3 Jan 2073 13:43           Tau-Cap         Thu 5 Oct 2102 12:39
+Aqu-Ari        Mon 4 Sep 2073 01:36           Tau-Vir         Tue 6 Mar 2103 17:04
+Aqu-Sco        Sat 5 May 2074 13:28           Tau-Ari         Sun 5 Aug 2103 21:29
+Aqu-Can        Fri 4 Jan 2075 01:21           Tau-Sag         Sat 5 Jan 2104 01:55
+Aqu-Pis        Wed 4 Sep 2075 13:13           Tau-Leo         Thu 5 Jun 2104 06:20
+Lib-Lib        Tue 5 May 2076 01:06           Tau-Pis         Tue 4 Nov 2104 10:45
+Lib-Gem        Thu 3 Sep 2076 19:02           Tau-Sco         Sun 5 Apr 2105 15:10
+Lib-Aqu        Sun 3 Jan 2077 12:58           Tau-Can         Fri 4 Sep 2105 19:36
+Lib-Vir        Wed 5 May 2077 06:55           Tau-Aqu         Thu 4 Feb 2106 00:01
+Lib-Tau        Sat 4 Sep 2077 00:51           Tau-Lib         Tue 6 Jul 2106 04:26
+Lib-Cap        Mon 3 Jan 2078 18:47           Tau-Gem         Sun 5 Dec 2106 08:52
+Lib-Leo        Thu 5 May 2078 12:43           Sag-Sag         Fri 6 May 2107 13:17
+Lib-Ari        Sun 4 Sep 2078 06:40           Sag-Leo         Fri 5 Aug 2107 20:44
+Lib-Sag        Wed 4 Jan 2079 00:36           Sag-Ari         Sat 5 Nov 2107 04:11
+Lib-Can        Fri 5 May 2079 18:32           Sag-Sco         Sat 4 Feb 2108 11:39
+Lib-Pis        Mon 4 Sep 2079 12:28           Sag-Can         Sat 5 May 2108 19:06
+Lib-Sco        Thu 4 Jan 2080 06:25           Sag-Pis         Sun 5 Aug 2108 02:33
+Gem-Gem        Sun 5 May 2080 00:21           Sag-Lib         Sun 4 Nov 2108 10:00
+Gem-Aqu        Fri 4 Apr 2081 19:40           Sag-Gem         Sun 3 Feb 2109 17:27
+Gem-Lib        Thu 5 Mar 2082 15:00           Sag-Aqu         Mon 6 May 2109 00:55
+Gem-Tau        Wed 3 Feb 2083 10:20           Sag-Vir         Mon 5 Aug 2109 08:22
+Gem-Cap        Tue 4 Jan 2084 05:40           Sag-Tau         Mon 4 Nov 2109 15:49
+Gem-Vir        Mon 4 Dec 2084 00:59           Sag-Cap         Mon 3 Feb 2110 23:16
+Gem-Ari        Sat 3 Nov 2085 20:19           Leo-Leo         Tue 6 May 2110 06:43
+Gem-Sag        Fri 4 Oct 2086 15:39           Leo-Ari         Tue 5 Aug 2110 14:10
+Gem-Leo        Thu 4 Sep 2087 10:58           Leo-Sag         Tue 4 Nov 2110 21:38
+Gem-Pis        Wed 4 Aug 2088 06:18           Leo-Can         Wed 4 Feb 2111 05:05
+Gem-Sco        Tue 5 Jul 2089 01:38           Leo-Pis         Wed 6 May 2111 12:32
+Gem-Can        Sun 4 Jun 2090 20:57           Leo-Sco         Wed 5 Aug 2111 19:59
+Cap-Cap        Sat 5 May 2091 16:17           Leo-Gem         Thu 5 Nov 2111 03:26
+Cap-Vir        Thu 4 Oct 2091 20:42           Leo-Aqu         Thu 4 Feb 2112 10:54
+Cap-Tau        Wed 5 Mar 2092 01:08           Leo-Lib         Thu 5 May 2112 18:21
+Cap-Sag        Mon 4 Aug 2092 05:33           Leo-Tau         Fri 5 Aug 2112 01:48
+Cap-Leo        Sat 3 Jan 2093 09:58           Leo-Cap         Fri 4 Nov 2112 09:15
+Cap-Ari        Thu 4 Jun 2093 14:24           Leo-Vir         Fri 3 Feb 2113 16:42
+Cap-Sco        Tue 3 Nov 2093 18:49           Ari-Ari         Sat 6 May 2113 00:10
+Cap-Can        Sun 4 Apr 2094 23:14           Ari-Sag         Sun 6 May 2114 05:58
+Cap-Pis        Sat 4 Sep 2094 03:40           Ari-Leo         Mon 6 May 2115 11:47
+Cap-Lib        Thu 3 Feb 2095 08:05           Ari-Pis         Tue 5 May 2116 17:36
+Cap-Gem        Tue 5 Jul 2095 12:30           Ari-Sco         Wed 5 May 2117 23:25
+Cap-Aqu        Sun 4 Dec 2095 16:55           Ari-Can         Fri 6 May 2118 05:13
+Vir-Vir        Fri 4 May 2096 21:21           Ari-Aqu         Sat 6 May 2119 11:02
+Vir-Tau        Sat 3 Nov 2096 12:15           Ari-Lib         Sun 5 May 2120 16:51
+Vir-Cap        Sun 5 May 2097 03:10           Ari-Gem         Mon 5 May 2121 22:40
+Vir-Leo        Sun 3 Nov 2097 18:04           Ari-Cap         Wed 6 May 2122 04:28
+

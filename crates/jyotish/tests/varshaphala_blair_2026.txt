@@ -1,0 +1,298 @@
+Tajaka Blair 2026
+
+Tajaka annual
+
+Date:          May 6, 2026
+Time:          23:19:43
+Time Zone:     1:00:00 (East of GMT)
+Place:         3 W 12' 00", 55 N 57' 00"
+               Edinburgh, United Kingdom
+Altitude:      0.00 meters
+
+Lunar Yr-Mo:   Parabhava - Vaisakha
+Tithi:         Krishna Panchami (Ju) (24.36% left)
+Vedic Weekday: Wednesday (Me)
+Nakshatra:     Poorvashadha (Ve) (55.67% left)
+Yoga:          Sadhya (Ve) (89.43% left)
+Karana:        Taitula (Me) (48.71% left)
+Hora Lord:     Jupiter (5 min sign: Sc)
+Mahakala Hora: Saturn (5 min sign: Aq)
+Kaala Lord:    Mars (Mahakala: Jupiter)
+
+Sunrise:       5:25:14
+Sunset:        20:54:51
+Janma Ghatis:  44.7705
+
+Ayanamsa:      24-13-30.30
+Sidereal Time: 13:06:04
+
+TonyBlair
+
+Natal Chart
+
+Date:          May 6, 1953
+Time:          6:10:00
+Time Zone:     1:00:00 (East of GMT)
+Place:         3 W 12' 00", 55 N 57' 00"
+               Edinburgh, United Kingdom
+Altitude:      0.00 meters
+
+Lunar Yr-Mo:   Vijaya - Adhika Vaisakha
+Tithi:         Krishna Ashtami (Ra) (82.34% left)
+Vedic Weekday: Wednesday (Me)
+Nakshatra:     Sravanam (Mo) (37.86% left)
+Yoga:          Sukla (Mo) (71.62% left)
+Karana:        Balava (Mo) (64.68% left)
+Hora Lord:     Mercury (5 min sign: Ta)
+Mahakala Hora: Sun (5 min sign: Ge)
+Kaala Lord:    Mercury (Mahakala: Mercury)
+
+Sunrise:       5:25:49
+Sunset:        20:54:10
+Janma Ghatis:  1.8411
+
+Ayanamsa:      23-12-19.37
+Sidereal Time: 19:52:16
+
+---
+Body                    Longitude        Nakshatra Pada Rasi Navamsa
+
+Lagna                   16 Sc 54' 02.56" Jye       1    Sc   Sg
+Sun - BK                22 Ar 09' 57.94" Bhar      3    Ar   Li
+Moon - PiK              19 Sg 14' 36.15" PSha      2    Sg   Vi
+Mars - AK               26 Pi 40' 43.38" Reva      4    Pi   Pi
+Mercury - DK            13 Ar 19' 13.34" Aswi      4    Ar   Cn
+Jupiter - AmK           25 Ge 32' 55.15" Puna      2    Ge   Ta
+Venus - MK              21 Ta 13' 37.12" Rohi      4    Ta   Cn
+Saturn - GK             15 Pi 34' 34.95" UBha      4    Pi   Sc
+Rahu - PK               11 Aq 16' 32.30" Sata      2    Aq   Cp
+Ketu                    11 Le 16' 32.30" Magh      4    Le   Cn
+Uranus                   6 Ta 22' 52.65" Krit      3    Ta   Aq
+Neptune                  9 Pi 12' 51.30" UBha      2    Pi   Vi
+Pluto (R)               11 Cp 16' 58.00" Srav      1    Cp   Ar
+Maandi                  17 Aq 07' 16.21" Sata      4    Aq   Pi
+Gulika                  26 Cp 30' 34.44" Dhan      1    Cp   Le
+Bhava Lagna             20 Cp 03' 59.01" Srav      4    Cp   Cn
+Hora Lagna              18 Li 41' 20.74" Swat      4    Li   Pi
+Ghati Lagna             14 Cp 33' 25.94" Srav      2    Cp   Ta
+Vighati Lagna           23 Pi 53' 51.90" Reva      3    Pi   Aq
+Varnada Lagna           16 Aq 54' 02.56" Sata      4    Aq   Sc
+Sree Lagna              26 Ar 28' 18.52" Bhar      4    Ar   Sc
+Pranapada Lagna         24 Pi 37' 12.57" Reva      3    Pi   Aq
+Bhrigu Bindu            15 Cn 15' 34.22" Push      4    Cn   Sc
+Dhooma                   5 Vi 29' 57.94" UPha      3    Vi   Aq
+Vyatipata               24 Li 30' 02.06" Visa      2    Li   Ta
+Parivesha               24 Ar 30' 02.06" Bhar      4    Ar   Sc
+Indra Chapa              5 Pi 29' 57.94" UBha      1    Pi   Le
+Upaketu                 22 Pi 09' 57.94" Reva      2    Pi   Cp
+Kaala                   27 Li 20' 15.36" Visa      3    Li   Ge
+Mrityu                  19 Sc 29' 22.35" Jye       1    Sc   Sg
+Artha Prahara            2 Sg 14' 31.92" Mool      1    Sg   Ar
+Yama Ghantaka           17 Sg 56' 53.01" PSha      2    Sg   Vi
+Prana Sphuta            21 Pi 00' 47.26" Reva      2    Pi   Cp
+Deha Sphuta              0 Sc 27' 23.61" Visa      4    Sc   Cn
+Mrityu Sphuta           27 Cp 43' 59.02" Dhan      2    Cp   Vi
+Sookshma TriSphuta      19 Le 12' 09.88" PPha      2    Le   Vi
+Tithi Sphuta            27 Sc 04' 38.20" Jye       4    Sc   Pi
+Yoga Sphuta (Sun-Moon)  11 Cp 24' 34.09" Srav      1    Cp   Ar
+Rahu Tithi Sphuta       19 Cp 06' 34.35" Srav      3    Cp   Ge
+Kshetra Sphuta          11 Pi 28' 14.68" UBha      3    Pi   Li
+Beeja Sphuta             8 Vi 56' 30.22" UPha      4    Vi   Pi
+TriSphuta                2 Ge 39' 13.15" Mrig      3    Ge   Li
+ChatusSphuta            24 Ge 49' 11.09" Puna      2    Ge   Ta
+PanchaSphuta             6 Ta 05' 43.39" Krit      3    Ta   Aq
+Yoga Sphuta             14 Ar 44' 34.09" Bhar      1    Ar   Le
+Avayoga Sphuta          21 Li 24' 34.09" Visa      1    Li   Ar
+Muntha                  11 Ge 39' 37.05" Ardr      2    Ge   Cp
+
+---
+Sahama name        Position         Nakshatra Meaning of sahama
+
+Punya Sahama       19 Ar 49' 24.36" Bhar      Fortune, good deeds
+Vidya Sahama       13 Cn 58' 40.76" Push      Learning
+Yasas Sahama       11 Vi 10' 31.77" Hast      Fame
+Mitra Sahama       15 Pi 30' 06.33" UBha      Friend
+Mahatmya Sahama    23 Li 45' 21.58" Visa      Greatness
+Asha Sahama        28 Sg 00' 11.00" USha      Hopes, desires
+Samartha Sahama    18 Le 01' 50.79" PPha      Enterprise
+Bhratru Sahama     26 Pi 52' 22.77" Reva      Brother
+Gaurava Sahama     15 Li 51' 38.94" Swat      Respect
+Pitru Sahama       23 Cp 29' 25.56" Dhan      Father
+Rajya Sahama       23 Cp 29' 25.56" Dhan      Kingdom
+Matru Sahama       18 Ta 53' 03.54" Rohi      Mother
+Putra Sahama       10 Ta 35' 43.56" Rohi      Children
+Jeeva Sahama       26 Pi 52' 22.77" Reva      Life
+Karma Sahama        3 Cp 32' 32.52" USha      Activities (profession)
+Roga Sahama        14 Li 33' 28.98" Swat      Diseases
+Kali Sahama        18 Le 01' 50.79" PPha      Misfortune
+Sastra Sahama       3 Cp 20' 53.13" USha      Sciences
+Bandhu Sahama      22 Cn 49' 25.37" Asre      Relatives
+Mrityu Sahama      14 Ge 33' 28.98" Ardr      Death
+Paradesa Sahama    14 Cn 33' 28.98" Push      Foreign countries
+Artha Sahama        8 Ta 15' 09.98" Krit      Wealth
+Paradara Sahama    17 Li 50' 23.39" Swat      Adultery
+Vanik Sahama       10 Ar 58' 39.75" Aswi      Trade
+Karyasiddhi Sahama 21 Li 52' 53.95" Visa      Fructification of projects
+Vivaha Sahama      11 Vi 15' 00.39" Hast      Marriage
+Santapa Sahama     20 Cp 34' 03.76" Srav      Sadness
+Sraddha Sahama     22 Vi 21' 08.82" Hast      Dedication
+Preeti Sahama       3 Ar 22' 33.79" Aswi      Love, affection
+Jadya Sahama        2 Ar 13' 04.90" Aswi      Sluggishness
+Vyapara Sahama     28 Sg 00' 11.00" USha      Business
+Satru Sahama        5 Sc 47' 54.13" Anu       Enemies
+Jalapatana Sahama  17 Cn 28' 37.51" Asre      Crossing ocean
+Bandhana Sahama    12 Li 39' 13.15" Swat      Imprisonment
+Apamrityu Sahama   26 Le 40' 43.38" UPha      Untimely death (bad death)
+Labha Sahama       20 Ta 28' 51.79" Rohi      Gains
+
+-----
+Patyayini Dasa (useful in Tajaka charts):
+
+ Maha Dasas:
+
+ Merc: 2026-05-06 (23:19:43) - 2026-11-08 (14:13:05)
+ Sat: 2026-11-08 (14:13:05) - 2026-12-08 (17:23:32)
+ Asc: 2026-12-08 (17:23:32) - 2026-12-26 (6:56:46)
+ Moon: 2026-12-26 (6:56:46) - 2027-01-26 (7:48:45)
+ Ven: 2027-01-26 (7:48:45) - 2027-02-21 (18:11:47)
+ Sun: 2027-02-21 (18:11:47) - 2027-03-06 (8:56:55)
+ Jup: 2027-03-06 (8:56:55) - 2027-04-21 (12:46:41)
+ Mars: 2027-04-21 (12:46:41) - 2027-05-07 (5:17:30)
+ Merc: 2027-05-07 (5:17:30) - 2027-11-08 (20:22:07)
+
+Patyayini Dasa (useful in Tajaka charts):
+
+ Moon MD: 2026-12-26 (6:56:46) - 2027-01-26 (7:48:45)
+
+  Antardasas in this MD:
+
+  Moon: 2026-12-26 (6:56:46) - 2026-12-29 (0:20:50)
+  Ven: 2026-12-29 (0:20:50) - 2026-12-31 (7:42:16)
+  Sun: 2026-12-31 (7:42:16) - 2027-01-01 (9:54:27)
+  Jup: 2027-01-01 (9:54:27) - 2027-01-05 (8:15:59)
+  Mars: 2027-01-05 (8:15:59) - 2027-01-06 (15:47:13)
+  Merc: 2027-01-06 (15:47:13) - 2027-01-22 (3:40:17)
+  Sat: 2027-01-22 (3:40:17) - 2027-01-24 (18:45:47)
+  Asc: 2027-01-24 (18:45:47) - 2027-01-26 (7:48:45)
+
+---
+Mudda/Vimsottari Dasa:
+
+ Maha Dasas:
+
+ Mars: 2026-04-23 (12:51:22) - 2026-05-15 (4:46:11)
+ Rah: 2026-05-15 (4:46:11) - 2026-07-10 (15:10:14)
+ Jup: 2026-07-10 (15:10:14) - 2026-08-29 (17:16:06)
+ Sat: 2026-08-29 (17:16:06) - 2026-10-26 (19:22:17)
+ Merc: 2026-10-26 (19:22:17) - 2026-12-16 (8:40:12)
+ Ket: 2026-12-16 (8:40:12) - 2027-01-05 (23:30:11)
+ Ven: 2027-01-05 (23:30:11) - 2027-03-06 (5:12:11)
+ Sun: 2027-03-06 (5:12:11) - 2027-03-24 (6:36:18)
+ Moon: 2027-03-24 (6:36:18) - 2027-04-23 (18:55:24)
+
+Mudda/Vimsottari Dasa:
+
+ Merc MD: 2026-10-26 (19:22:17) - 2026-12-16 (8:40:12)
+
+  Antardasas in this MD:
+
+  Merc: 2026-10-26 (19:22:17) - 2026-11-03 (0:57:01)
+  Ket: 2026-11-03 (0:57:01) - 2026-11-06 (0:12:23)
+  Ven: 2026-11-06 (0:12:23) - 2026-11-14 (11:11:54)
+  Sun: 2026-11-14 (11:11:54) - 2026-11-16 (23:57:11)
+  Moon: 2026-11-16 (23:57:11) - 2026-11-21 (5:05:19)
+  Mars: 2026-11-21 (5:05:19) - 2026-11-24 (3:47:42)
+  Rah: 2026-11-24 (3:47:42) - 2026-12-01 (17:14:09)
+  Jup: 2026-12-01 (17:14:09) - 2026-12-08 (10:03:42)
+  Sat: 2026-12-08 (10:03:42) - 2026-12-16 (8:40:12)
+
+---
+Narayana Dasa of D-1 chart (a versatile phalita rasi dasa):
+
+ Maha Dasas:
+
+ Sg: 2026-05-06 (23:19:43) - 2026-05-25 (15:16:37)
+ Le: 2026-05-25 (15:16:37) - 2026-06-10 (7:01:54)
+ Ar: 2026-06-10 (7:01:54) - 2026-07-14 (21:01:54)
+ Pi: 2026-07-14 (21:01:54) - 2026-08-12 (2:43:48)
+ Sc: 2026-08-12 (2:43:48) - 2026-08-24 (14:07:37)
+ Cn: 2026-08-24 (14:07:37) - 2026-09-15 (6:14:03)
+ Ge: 2026-09-15 (6:14:03) - 2026-10-15 (18:58:47)
+ Aq: 2026-10-15 (18:58:47) - 2026-11-17 (18:59:00)
+ Li: 2026-11-17 (18:59:00) - 2026-12-08 (12:59:47)
+ Vi: 2026-12-08 (12:59:47) - 2026-12-23 (6:54:08)
+ Ta: 2026-12-23 (6:54:08) - 2027-01-27 (15:15:49)
+ Cp: 2027-01-27 (15:15:49) - 2027-02-26 (7:04:59)
+ Sg: 2027-02-26 (7:04:59) - 2027-03-16 (6:34:49)
+ Le: 2027-03-16 (6:34:49) - 2027-04-06 (11:33:58)
+ Ar: 2027-04-06 (11:33:58) - 2027-04-09 (12:45:05)
+ Pi: 2027-04-09 (12:45:05) - 2027-04-18 (17:09:21)
+ Sc: 2027-04-18 (17:09:21) - 2027-05-13 (10:12:34)
+ Cn: 2027-05-13 (10:12:34) - 2027-05-29 (0:23:34)
+ Ge: 2027-05-29 (0:23:34) - 2027-06-04 (6:34:28)
+ Aq: 2027-06-04 (6:34:28) - 2027-06-07 (9:45:28)
+ Li: 2027-06-07 (9:45:28) - 2027-06-23 (2:39:45)
+ Vi: 2027-06-23 (2:39:45) - 2027-07-15 (3:09:10)
+ Ta: 2027-07-15 (3:09:10) - 2027-07-15 (3:09:10)
+ Cp: 2027-07-15 (3:09:10) - 2027-07-21 (10:08:05)
+
+Narayana Dasa of D-1 chart (a versatile phalita rasi dasa):
+
+ Li MD: 2026-11-17 (18:59:00) - 2026-12-08 (12:59:47)
+
+  Antardasas in this MD:
+
+  Pi: 2026-11-17 (18:59:00) - 2026-11-19 (12:38:01)
+  Aq: 2026-11-19 (12:38:01) - 2026-11-21 (6:15:32)
+  Cp: 2026-11-21 (6:15:32) - 2026-11-22 (23:51:33)
+  Sg: 2026-11-22 (23:51:33) - 2026-11-24 (17:26:01)
+  Sc: 2026-11-24 (17:26:01) - 2026-11-26 (10:58:49)
+  Li: 2026-11-26 (10:58:49) - 2026-11-28 (4:29:52)
+  Vi: 2026-11-28 (4:29:52) - 2026-11-29 (21:59:05)
+  Le: 2026-11-29 (21:59:05) - 2026-12-01 (15:26:29)
+  Cn: 2026-12-01 (15:26:29) - 2026-12-03 (8:52:07)
+  Ge: 2026-12-03 (8:52:07) - 2026-12-05 (2:16:07)
+  Ta: 2026-12-05 (2:16:07) - 2026-12-06 (19:38:37)
+  Ar: 2026-12-06 (19:38:37) - 2026-12-08 (12:59:47)
+
+----
+Sahama name        NATAL Position   Nakshatra Meaning of sahama
+
+Punya Sahama        7 Aq 46' 45.90" Sata      Fortune, good deeds
+Vidya Sahama       15 Vi 32' 28.20" Hast      Learning
+Yasas Sahama        9 Vi 52' 25.52" UPha      Fame
+Mitra Sahama       20 Cn 01' 41.88" Asre      Friend
+Mahatmya Sahama     9 Aq 11' 33.34" Sata      Greatness
+Asha Sahama         0 Li 33' 08.63" Chit      Hopes, desires
+Samartha Sahama     0 Le 05' 33.25" Magh      Enterprise
+Bhratru Sahama     18 Cp 30' 50.23" Srav      Brother
+Gaurava Sahama      9 Vi 52' 25.52" UPha      Respect
+Pitru Sahama       18 Li 38' 00.29" Swat      Father
+Rajya Sahama       18 Li 38' 00.29" Swat      Kingdom
+Matru Sahama        8 Pi 07' 50.44" UBha      Mother
+Putra Sahama       29 Vi 22' 04.63" Chit      Children
+Jeeva Sahama        4 Li 48' 23.86" Chit      Life
+Karma Sahama       18 Cn 43' 38.79" Asre      Activities (profession)
+Roga Sahama         5 Vi 02' 07.30" UPha      Diseases
+Kali Sahama         7 Ta 24' 21.82" Krit      Misfortune
+Sastra Sahama      10 Sg 02' 01.04" Mool      Sciences
+Bandhu Sahama      26 Le 33' 18.11" PPha      Relatives
+Mrityu Sahama       5 Ar 02' 07.30" Aswi      Death
+Paradesa Sahama    24 Vi 10' 52.90" Chit      Foreign countries
+Artha Sahama       20 Cn 08' 26.24" Asre      Wealth
+Paradara Sahama    11 Ar 18' 32.50" Aswi      Adultery
+Vanik Sahama       26 Aq 45' 55.99" PBha      Trade
+Karyasiddhi Sahama 17 Li 13' 12.85" Swat      Fructification of projects
+Vivaha Sahama       4 Sg 20' 09.26" Mool      Marriage
+Santapa Sahama     22 Ge 30' 51.44" Puna      Sadness
+Sraddha Sahama     23 Pi 13' 40.84" Reva      Dedication
+Preeti Sahama      13 Pi 54' 52.19" UBha      Love, affection
+Jadya Sahama       14 Sg 17' 16.27" PSha      Sluggishness
+Vyapara Sahama     22 Cp 46' 05.46" Srav      Business
+Satru Sahama       22 Cp 46' 05.46" Srav      Enemies
+Jalapatana Sahama  27 Aq 31' 15.86" PBha      Crossing ocean
+Bandhana Sahama    20 Li 18' 01.75" Visa      Imprisonment
+Apamrityu Sahama   13 Sg 04' 24.49" Mool      Untimely death (bad death)
+Labha Sahama       17 Pi 19' 39.72" Reva      Gains
+
+

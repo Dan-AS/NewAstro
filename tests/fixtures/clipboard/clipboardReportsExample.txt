@@ -1,0 +1,28 @@
+Steve Jobs
+Thu 24-02-1955
+19:15:00
+San Francisco
+USA
+Timezone: -8 DST: 0
+Latitude: 37N46'30
+Longitude: 122W25'10
+Ayan. -23:14:08
+Lahiri
+
+NameSteve Jobs
+DateThu 24-02-1955
+Time19:15:00
+Time zone-8 (DST 0)
+PlaceSan Francisco,USA
+Latitude37N46'30
+Longitude122W25'10
+Ayanamsa23:14:08 (Lahiri)
+
+Steve Jobs
+Natal
+Thu 24-02-1955
+19:15:00 (UTC -8)
+San Francisco,USA
+37N46'30, 122W25'10
+Lahiri
+Placidus

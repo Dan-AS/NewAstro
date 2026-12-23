@@ -1,0 +1,48 @@
+Name 	
+Aldrich, Henry Carl 	Gender: M
+born on 	17 February 1941 at 06:14 (= 06:14 AM )
+Place 	Beaumont, Texas, 30n05, 94w06
+Timezone 	CST h6w (is standard time)
+Data source 	
+News report 	
+Rodden Rating A
+Collector: Scholfield
+Astrology data 	s_su.18.svg s_aqucol.18.svg 28°27' s_mo.18.svg s_scocol.18.svg 12°08 Asc.s_aqucol.18.svg 14°04'
+
+---
+Name 	
+Hebert, Bud 	Gender: M
+Birthname 	Daryl Ray Hebert
+born on 	12 October 1956 at 19:59 (= 7:59 PM )
+Place 	Beaumont, Texas, 30n05, 94w06
+Timezone 	CST h6w (is standard time)
+Data source 	
+News report 	
+Rodden Rating A
+Collector: Scholfield
+Astrology data 	s_su.18.svg s_libcol.18.svg 19°43' s_mo.18.svg s_aqucol.18.svg 03°52 Asc.s_gemcol.18.svg 01°54'
+
+---
+Name 	
+Claudius, Matthias 	Gender: M
+born on 	15 August 1740 at 22:30 (= 10:30 PM )
+Place 	Reinfeld, Germany, 53n49, 10e28
+Timezone 	LMT m10e28 (is local mean time)
+Data source 	
+Quoted BC/BR 	
+Rodden Rating AA
+Collector: Ring
+Astrology data 	s_su.18.svg s_leocol.18.svg 23°12' s_mo.18.svg s_gemcol.18.svg 11°57 Asc.s_gemcol.18.svg 06°20'
+
+---
+Name 	
+Eilish, Billie 	Gender: F
+Birthname 	Billie Eilish O'Connell
+born on 	18 December 2001 at 12:17 (= 12:17 PM )
+Place 	Los Angeles, California, 34n03, 118w15
+Timezone 	PST h8w (is standard time)
+Data source 	
+BC/BR in hand 	
+Rodden Rating AA
+Collector: Craft
+Astrology data 	s_su.18.svg s_sagcol.18.svg 26°59' s_mo.18.svg s_aqucol.18.svg 13°02 Asc.s_aricol.18.svg 05°24'

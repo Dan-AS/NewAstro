@@ -1,0 +1,5524 @@
+# The texts of NewAstro, for a new translation. See README.md.
+msgid ""
+msgstr ""
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Language-Name: \n"
+
+#: app/src/app/panels.rs
+msgid "Double-click to clear the aspect highlight"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Highlights the signs this planet aspects (graha drishti)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Highlights the signs this sign aspects (rashi drishti)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Highlights planet aspects received"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Blue: argala signs (2nd, 4th, 11th; 5th secondary). Red: virodhaargala signs (12th, 10th, 3rd, 9th)"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/planet_info.rs jyotish/src/transits.rs
+msgid "{planet} in {sign}"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/print.rs app/src/app/western.rs app/src/planet_info.rs
+msgid "Planet Info"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "{planet} in this chart ({chart}): sign, nakshatra, dignity, strengths and significations"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Results of {planet} in its house and sign"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "No descriptions for {planet}"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/descriptions.rs
+msgid "Descriptions"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "{planet}'s nakshatra in this chart ({chart}): attributes and meaning"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Uranus, Neptune and Pluto have no graha drishti"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Planet Aspects"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Sign Aspects ({sign})"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Received Aspects"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/app.rs app/src/tools.rs
+msgid "Sign Change"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs
+msgid "When {planet} entered {sign} and when it leaves"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/app.rs app/src/tools.rs
+msgid "Planet Return"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs
+msgid "{planet} returns"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Rotate Chart to {planet}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Count houses from this planet"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "{node} in {sign}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "When the {node} entered its sign and when it leaves"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "When the {node} last returned to its natal degree and when it next will"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/planet_info.rs
+msgid "Lagna in {sign}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Next Ascendant"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Move the time to when the next sign rises"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Previous Ascendant"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Move the time back to when the previous sign rose"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "; the birth time changes to fit"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "{tip} in this chart ({chart}){whose}; not saved until you save ({keys} undoes)"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/planet_info.rs
+msgid "Lagna Info"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The lagna in this chart ({chart}): sign, nakshatra, its ruler's strengths and the special lagnas"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The ascendant in {sign} keywords"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The ascendant's nakshatra in this chart ({chart}): attributes and meaning"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "{house} house ({sign})"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Keywords of this house, and of its sign"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "House Description"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Where this house's lord is and results"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/descriptions.rs
+msgid "Lordship"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Sign Aspects"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Sign Description"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Keywords of this sign, and of the house it is"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The upagrahas in this chart ({chart}): position, nakshatra and house"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The varnadas of the twelve houses in this chart ({chart}) and the hora lagna"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Right-click a planet or sign glyph for options"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Search Yogas"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The yogas present in this chart ({chart})"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs
+msgid "Clear highlight"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Or double-click the chart"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Reset rotation (houses from Lagna)"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs
+msgid "Copy chart as image"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Copy this chart to clipboard"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Chart: {chart}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show the annual TP chart"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show the Solar Return chart"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Planets in the houses of a house system whose cusps are the houses' middles; a planet moved out of its sign has the sign after its degree"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "For the birth chart (D1) only"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Chalit houses: {system}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Degrees"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Symbols only"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Style: {style}"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs
+msgid "Points"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/phone.rs
+msgid "Uranus, Neptune, Pluto"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Special lagnas (BL, HL, GL, ViL, VL, SL, PP)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The varnada of each house, counted from it as for the varnada lagna"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Rahu ({other}) (NN)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show the alternate node calculation as an extra point"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The midpoint from Rahu forward to the Moon"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Labels"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Birth data in the center"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "South Indian charts only"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Chara karaka labels"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Hora lord (HL)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Yogi, duplicate yogi, avayogi (Yg, 2Yg, Av)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The signs get marked in red"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/phone.rs
+msgid "{dasa} (in {years} y)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Go to date…"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Move the list to the period running on a date"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Compute on the annual TP chart and compress the dasa into that year"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Compute on the Tajaka annual chart and compress the dasa into the Sun's year (Vimshottari: Mudda dasa; Narayana: from the muntha)"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/phone.rs app/src/app/print.rs app/src/tools.rs
+msgid "Age"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/phone.rs
+msgid "The native's age at the start of each period"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Go to current period"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "TP {tp_year} chart. Right-click to copy or choose columns"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Varshaphala {varsha_year} chart. Right-click to copy or choose columns"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Right-click to copy or choose columns"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/app/western.rs app/src/dasa_view.rs app/src/descriptions.rs app/src/planet_info.rs app/src/tools.rs
+msgid "Copy"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/dasa_view.rs
+msgid "Copy as image"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "This table as a PNG"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Copy basic"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Degree to p#,lrd/sb/ssb (without Nama), as text"
+msgstr ""
+
+#: app/src/app/panels.rs app/src/transit_tool.rs
+msgid "Copy all"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Every column shown, as text"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show the annual chart of the TP year (Time ▸ TP Year)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show the Tajaka annual chart of the year (Time ▸ Varshaphala Year)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "No chart open — File ▸ New chart ({new_keys}) or Open ({open_keys})"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Timezone: {zone} DST: {dst}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Latitude: {latitude}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Longitude: {longitude}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Change D{base}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The default: D{base} in the chart list opens it"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Click again to make it the default for D{base}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Show this chart (click again to make it the default)"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Rotate Chart to {from_lagna}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Count houses from the {from_lagna} house ({sign})"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Conditional {n}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Applies"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Does not apply"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Other"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The chart the tithi is found in: now {t}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "The chart the tithi is found in: a divisional chart instead of the rasi chart"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Where the dasa starts: now {t}"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Where the dasa starts: another body, divisional chart or star than the Moon's own"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "Option…"
+msgstr ""
+
+#: app/src/app/panels.rs
+msgid "For the nakshatra dasas (Vimshottari, Ashtottari, Yogini and the conditional dasas) and Tithi Ashtottari"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Birth"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs
+msgid "Vargas"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Dasas"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "No chart open — use ☰ ▸ New chart."
+msgstr ""
+
+#: app/src/app/phone.rs app/src/tools.rs
+msgid "Outer · {outer}"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "{chart} Panchanga"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Tap the title to change the dasa or copy it; tap a period for its sub-periods."
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Zone {zone} DST {dst} · {latitude} {longitude}"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Edit"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/windows.rs app/src/dialogs.rs
+msgid "New chart"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "New (clipboard)"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/print.rs app/src/app/windows.rs app/src/app.rs
+msgid "Save"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs
+msgid "Notes"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/windows.rs
+msgid "Open"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/windows.rs
+msgid "Chart Browser"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs
+msgid "Set default place"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Recents"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Recent charts"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Open charts"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Dark mode"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "North Indian charts"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Arudha padas (all charts)"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/windows.rs app/src/transit_tool.rs
+msgid "Transit List"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/print.rs app/src/app/western.rs app/src/app/windows.rs app/src/app.rs app/src/descriptions.rs
+msgid "Western"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "{chart} (on)"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/tools.rs
+msgid "Dasha Compression"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/print.rs app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Chart Deities"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/print.rs app/src/app.rs app/src/tools.rs
+msgid "Nakshatra Table"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs
+msgid "Undo Time Change"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs
+msgid "Revert to Saved Time"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/windows.rs app/src/app.rs app/src/dialogs.rs
+msgid "Settings"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Export settings"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Import settings"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app/print.rs
+msgid "Print"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Close"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "Show the annual chart (and compressed dasas) of the year:"
+msgstr ""
+
+#: app/src/app/phone.rs
+msgid "OK"
+msgstr ""
+
+#: app/src/app/phone.rs app/src/app.rs app/src/transit_tool.rs
+msgid "Cancel"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Main page"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Birth Info"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Variants"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{dasa} Dasa"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Western chart"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Western readings"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "House Lords"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Planet Descriptions"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Main"
+msgstr ""
+
+#: app/src/app/print.rs app/src/descriptions.rs
+msgid "Strengths"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs
+msgid "Charts"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Dashas"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/windows.rs app/src/app.rs
+msgid "Tools"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Birth Chart and Navamsha, the planet table and the running Vimshottari dasas"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Birth data and the birth panchanga"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The Shadbala table, on a page of its own"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The strength of the twelve houses"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The bhinna and sarva ashtakavarga charts and bindus"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Vimsopaka bala in the four groups of vargas"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The 16 standard divisional charts, 8 to a page"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Every variant divisional chart (Iyer, Somanatha, Jagannatha…)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Mahadasas with their antardasas, a box each"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The Western wheel (as on the Western page), its aspect table and positions"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The readings of the Western chart's aspects (with a bi-wheel: the transits and the transiting planets' houses)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The yogas present in the rasi chart"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Planetary states (age, alertness, mood, activity)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The upagrahas' positions in the rasi chart"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The deities ruling each point: in the Chart Deities tool's varga, or in all of them"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The Tajaka sahams"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Navatara and nadi nakshatras from two charts (Moon and Lagna), two to a page"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Lagna Info and every planet's Planet Info in the rasi chart"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The Lordship texts of the twelve house lords, in the rasi chart or the vargas chosen"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The Descriptions of the ascendant and each planet in its house and sign, in the rasi chart or the vargas chosen"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Chart:"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/tools.rs
+msgid "Natal"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Print the TP chart of the TP year (Time ▸ TP Year)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Print the Varshaphala chart of the year (Time ▸ Varshaphala Year)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Color"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Black & white"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Letter"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Pages, in print order:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Earlier"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Later"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Take this dasha off the list"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Add"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Add this dasha to the pages"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "All"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Tick every page"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "None"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Tick Shadbala, Bhava Bala, Ashtakavarga and Vimsopaka Bala"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app.rs app/src/dasa_view.rs app/src/dialogs.rs app/src/transit_tool.rs
+msgid "Reset"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The default pages and order"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Preset:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "None saved"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Load…"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Preset name"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Save the ticked pages, in this order, under this name"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/windows.rs app/src/app.rs
+msgid "Delete"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Nakshatra Table from:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "House Lords in:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Planet Descriptions in:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Chart Deities:"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{current} (the tool's chart)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "All divisional charts"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Save PDF"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Print to PDF…"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Open when saved"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The {chart} chart could not be computed."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Saved {path}"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app.rs
+msgid "Could not save {path}: {e}"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Vimshottari dasa"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{caption} · now running {dasa} (until {date})"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{dasa} · mahadasas and antardasas from their start, local time of birth (UTC {zone})"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs
+msgid "Western · {system}"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{wheel_title} · bi-wheel"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Outer wheel (in the inner wheel's houses)"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/app.rs
+msgid "Birth data"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Western aspects"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Aspects (inner × outer), with orbs"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Aspects, with orbs"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/tools.rs
+msgid "Point"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Position"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/tools.rs
+msgid "Sign"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/tools.rs
+msgid "House"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Western positions"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The outer chart's planets in aspect to the inner chart, tightest orb first, then the transiting planets in the natal houses."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The chart's aspects, tightest orb first."
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs
+msgid "Keywords: {k}"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Without a reading"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs
+msgid "Transiting planets in the natal houses"
+msgstr ""
+
+#: app/src/app/print.rs app/src/dialogs.rs
+msgid "Name"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Date"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Time"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Time zone"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{zone} (DST {dst})"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Place"
+msgstr ""
+
+#: app/src/app/print.rs app/src/dialogs.rs
+msgid "Latitude"
+msgstr ""
+
+#: app/src/app/print.rs app/src/dialogs.rs
+msgid "Longitude"
+msgstr ""
+
+#: app/src/app/print.rs app/src/app/western.rs app/src/dasa_view.rs
+msgid "Chart"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Birth panchanga"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{name} Mahadasa ({age})"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{name} Mahadasa"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Bhinna ashtakavarga (BAV) with reference to {sign}; positions highlighted, totals in the centre."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Total"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Planet"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Strength out of 20 from the planet's dignity in each group of divisional charts."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Own sign 20; otherwise by compound relationship with the sign lord within each varga (18/15/10/7/5)."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "No yogas in this chart."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{count} yogas in the rasi chart (D-1)."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Givers"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Results ascribed to yoga"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Brief definition"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Activity"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Intensity {i}"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Planetary states in the rasi chart (D-1)."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Alertness"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Mood"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Activity (Sayanaadi)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Intensity 1-5: for a name whose first sound is in group {groups}."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Positions in the rasi chart (D-1); houses from its lagna."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The deity ruling each point's part of its sign in every divisional chart (D-30: the degree in the sign); D-5, D-6, D-8 and D-11 have none."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Planets"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{first} to {last}"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "The deity ruling each point's part (the degree in the sign) in {dn}."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "The deity ruling each point's part of the sign in {dn}."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Part"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Deity"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "From {body}"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Navatara and nadi nakshatras; nadi nakshatras in green."
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "Nakshatra type"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "1st Paryay"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "2nd Paryay"
+msgstr ""
+
+#: app/src/app/print.rs app/src/tools.rs
+msgid "3rd Paryay"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "D-1 (rasi chart)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The ascendant and each planet in its house and sign, in {name}; houses from its lagna."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "{intro} How to read it: {note}"
+msgstr ""
+
+#: app/src/app/print.rs app/src/dasa_view.rs app/src/descriptions.rs app/src/tools.rs
+msgid "D1 (rasi chart)"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Rasi only"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "The lord of each house in the house it occupies, in {name}; houses from its lagna."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "A day chart."
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "A night chart (most formulas reversed)."
+msgstr ""
+
+#: app/src/app/print.rs app/src/descriptions.rs app/src/tools.rs
+msgid "Meaning"
+msgstr ""
+
+#: app/src/app/print.rs
+msgid "Page {page} of {total}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Every transit aspect, tightest first, and the transiting planets' houses, with readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Every aspect of the chart, tightest first, with their readings"
+msgstr ""
+
+#: app/src/app/western.rs app/src/western_view.rs
+msgid "applying"
+msgstr ""
+
+#: app/src/app/western.rs app/src/western_view.rs
+msgid "separating"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Progressed {date}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transits"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return {year}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return {year}: {e}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return {year} not available"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Houses: {system}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Asteroids"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Available for 1800–2400 only"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Unavailable: {file} not found"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Descendant (Ds)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Imum Coeli (Ic)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Part of Fortune (⊗)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Pars Fortunae: Ascendant + Moon − Sun by day, Ascendant + Sun − Moon by night"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "North node ({other}) (NN)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The other node method's north node, on the wheel only (no aspects)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Bi-wheel: transits"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Bi-wheel: {name}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Bi-wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transits now (update)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transits now"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The sky now, at the birth place"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Open chart"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "From file…"
+msgstr ""
+
+#: app/src/app/western.rs app/src/app.rs
+msgid "New chart…"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Enter the outer chart's data (starts at now)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Time steps (◀ ▶, Shift+←/→, Time Change) move the outer chart instead of the inner one"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Time change moves outer chart"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Single wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "today"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Special"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return {year} ✔"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The chart of the Sun's return to its natal longitude (the Varshaphala chart), at the birthplace"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Natal chart inside, the solar return outside"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Solar Return {year} around natal"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Year…"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The Varshaphala year (Shift+V)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Natal chart"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Back to the natal wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Secondary Progressions ✔"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Secondary Progressions"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "A day after birth for each year of life: the planets of that day, the angles and houses by solar arc"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Progressed chart ({prog_date})"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Natal chart inside with its houses, the progressions outside, and their aspects to the natal points within 1°"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Progressed around natal"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Date…"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The date the progressions are for"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Progression Date"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Date of the secondary progressions for this tab:"
+msgstr ""
+
+#: app/src/app/western.rs jyotish/src/time.rs
+msgid "Day"
+msgstr ""
+
+#: app/src/app/western.rs jyotish/src/time.rs
+msgid "Month"
+msgstr ""
+
+#: app/src/app/western.rs jyotish/src/time.rs
+msgid "Year"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Today"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Previous month"
+msgstr ""
+
+#: app/src/app/western.rs app/src/tools.rs
+msgid "Previous year"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Next month"
+msgstr ""
+
+#: app/src/app/western.rs app/src/tools.rs
+msgid "Next year"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Age {age} years · the sky of {date} {time}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Time steps move this date when the progressions are the outer wheel."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{title} ({system} not possible here)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Bi-wheel with transits"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Natal with {name}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Bi-wheel with {name}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{title} · no asteroids outside 1800–2400"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{title} · no asteroids: {file} not found"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Copy the wheel to the clipboard"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Click the title for the house system, the bi-wheel and copying"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transit readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Chart readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Or double-click the wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{name} in its Western house and sign: strengths and challenges"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Outer {what}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{point} aspects"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Highlight its aspect lines and the points it aspects (double-tap the wheel to clear)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Highlight its aspect lines and the points it aspects (or double-click it; double-click the wheel to clear)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Its transit aspects, tightest first, with their readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Its aspects, tightest first, with their readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{point} readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Sign, nakshatra, dignity, strengths"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Sign, nakshatra and the special lagnas"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{house} house · {sign}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Not for the progressed chart"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "The lord of its cusp's sign, in its Western house: strengths and challenges"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transits · outer wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{name} · outer wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Outer wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{inner_kind} · inner wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Each point's degree, sign and house, with a copy as text"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Info table"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Aspects (inner × outer)"
+msgstr ""
+
+#: app/src/app/western.rs app/src/transit_tool.rs
+msgid "Aspects"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Expand"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "A bigger table in a window, with the orbs"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Copy aspect table as image"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Copy the grid to the clipboard"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "\nDouble-click for its reading"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Click to highlight the {planet} aspects (again to clear)"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "◀ Wheel"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Orbs: a = applying, s = separating. Tap a planet's symbol to highlight its aspects."
+msgstr ""
+
+#: app/src/app/western.rs app/src/transit_tool.rs
+msgid "◀ Back"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Options ▾"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Drag to move around; double-tap to zoom out."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Pinch the wheel to zoom in."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Pinch out on the table for a bigger one with the orbs."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transiting {transiting} {asp} natal {natal} · {orb}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transits to natal {planet}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transiting {planet} readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transiting {planet} in the natal {house}"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Aspect reading"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Readings"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Orbs in degrees and minutes; a = applying, s = separating. Click a symbol to highlight its aspects."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "{name} · Outer wheel (inner wheel houses)"
+msgstr ""
+
+#: app/src/app/western.rs app/src/table.rs
+msgid "Degree"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "R retrograde, S stationary."
+msgstr ""
+
+#: app/src/app/western.rs app/src/tools.rs
+msgid "Copy the table as text"
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Transit readings: the outer chart's planets to the inner chart. Tightest orb first."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "Tightest orb first. Aspects with a reading open to show it."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "No aspects."
+msgstr ""
+
+#: app/src/app/western.rs
+msgid "No reading for this aspect."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Where to keep charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "NewAstro can keep saved charts in Documents/NewAstro, where file managers and your computer can see them, they survive uninstalling the app, and .jhd or .xml files copied there can be opened."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "This needs \"All files access\": switch it on in the page that opens, then come back."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Allow…"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Not now"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "You can change this later in Open (Saved charts)."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Saved charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Listing the charts…"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Indexing the charts… {done} / {total}"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Browse a folder of charts (.jhd and .xml, subfolders included) and filter them by where the planets are."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Choose folder…"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "In Documents/NewAstro"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Kept inside the app (removed if NewAstro is uninstalled)."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Keep charts in Documents/NewAstro…"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Change…"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Browse another folder"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "No charts saved yet. Use Save to keep a chart here."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "No charts (.jhd or .xml) in this folder."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Search {count} charts…"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/tools.rs
+msgid "Clear the search"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Filter"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Filter ({n})"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Find charts by a planet's house, sign, nakshatra or aspects"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Clear the filter"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Look for new or removed charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "{count} of {total} charts match the filter"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Looking for new or changed charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "No chart matches."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "No saved chart matches."
+msgstr ""
+
+#: app/src/app/windows.rs jyotish/src/western.rs
+msgid "Chiron"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Lord of {house}"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "planet"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "planets"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "at least"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "exactly"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "at most"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "sign"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "aspect"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "western asp"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "house"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Moksha houses"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "conjunction"
+msgstr ""
+
+#: app/src/app/windows.rs jyotish/src/transits.rs
+msgid "opposition"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "sign aspect"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "In the same sign"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "In the 7th sign from each other"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Graha drishti: every planet aspects the 7th sign from it, Mars also the 4th and 8th, Jupiter, Rahu and Ketu the 5th and 9th, Saturn the 3rd and 10th (none from the lagna, Uranus, Neptune, Pluto or Chiron)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Rasi drishti: movable signs aspect the fixed signs but the one next to them, fixed signs the movable but the one next to them, dual signs each other"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Number of planets"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The Western chart: the same signs, houses by the cusps of its house system (Western page), and as their lords the rulers of the signs on the cusps"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Chart Filter"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Find the charts with a planet (or the lagna), a house lord, a chara karaka or a number of planets in a house, sign or nakshatra of the rasi chart (D1), the navamsa (D9) or another varga, or with an aspect to another (\"Jupiter drishti Moon\")."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Charts with:"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Charts with"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "any"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "all"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "of these:"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "\"Planets\" counts the nine grahas, Sun to Ketu (not Uranus, Neptune, Pluto or Chiron)."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "not"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "in"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "not in"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Orb: how far from the exact aspect, either side"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The rasi chart, houses from the lagna"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The navamsa, houses from the navamsa lagna"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The rasi chart, houses from the Moon"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The navamsa, houses from the Moon's navamsa sign"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "{chart}, houses from its lagna"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Remove this condition"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "+ Add condition"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Clear"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "1 chart found"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "{n} charts found"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Files that are not birth data, or whose date, time or place could not be read."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "{unreadable} files could not be read and are left out."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Western: {system} houses, as on the Western page; the lord of a house is the traditional ruler of the sign on its cusp."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Chiron's positions are known from 1800 to 2400 only: a chart outside those years never meets its conditions."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "tropical signs"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "sidereal signs"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Houses are whole signs from the lagna (in a varga, its lagna), or with -Mo from the Moon's sign; lords of houses too. Moksha houses: 4th, 8th, 12th. Scorpio's lord is Mars, Aquarius' Saturn. Aspects by sign (western aspects by degrees, in D1): conjunction the same sign, opposition the 7th, drishti graha drishti (Mars 4th, 7th, 8th; Jupiter, Rahu, Ketu 5th, 7th, 9th; Saturn 3rd, 7th, 10th; others the 7th), sign aspect rasi drishti. Chara karakas: {karakas}, from the rasi chart. Positions by the current settings: {ayanamsa}, {zodiac}."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "The charts are indexed again when these settings change."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Import Settings"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "No .txt files in Documents/NewAstro. Export settings writes one there."
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Settings files (.txt) in Documents/NewAstro, newest first:"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Import"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Saved {w} UT"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Charts and files"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "New chart from the clipboard (Astro-Databank)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Create / update the chart (in the birth data form)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Edit birth data"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Reopen the latest recent chart not open"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Chart Browser (find charts by planet positions)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Notes (.xml charts)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Print (PDF report)"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs
+msgid "Close tab"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Next tab"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Previous tab"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs
+msgid "Pages"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Next / previous page"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "First / last page"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Time Change"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Undo the last time change"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Back to the time saved in the file"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Step the chart forward / back (unit set in Time Change)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "TP Year (Tithi Pravesha)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Varshaphala Year (Tajaka annual chart)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Menus"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs
+msgid "File"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs
+msgid "View"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs
+msgid "Help"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Shadbala"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Yogas"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Ashtakavarga"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Vimsopaka Bala"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Sahams (natal or Varshaphala)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Avasthas (planetary states)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Upagrahas (any divisional chart)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Nakshatra Table (navatara and nadi nakshatras)"
+msgstr ""
+
+#: app/src/app/windows.rs app/src/app.rs app/src/tools.rs
+msgid "Birth Panchanga"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Bhava Bala (strength of the houses)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Western Aspects (the Western page's aspect table, expanded)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Display"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "South / North Indian charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Light / dark mode"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Tropical / sidereal signs"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Uranus, Neptune and Pluto on all charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Arudha padas on all charts"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "General"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "This list"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Full screen (desktop)"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Close the topmost window"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Mouse"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Click a chart title"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Divisional chart, style, overlays, TP"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Right-click a planet or sign"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Aspects, descriptions, Sign Change, Planet Return, rotation, copy as image"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Double-click a chart"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Clear the aspect highlight"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Click a dasa title"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Dasa system, TP; double-click Narayana for D1"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Mouse wheel on a dasa list"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Scroll"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Click a Time Change unit"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Make it the Shift+← / Shift+→ unit"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Right-click the table"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Columns, TP"
+msgstr ""
+
+#: app/src/app/windows.rs
+msgid "Keyboard Shortcuts"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Untitled"
+msgstr ""
+
+#: app/src/app.rs jyotish/src/varga.rs
+msgid "Birth Chart"
+msgstr ""
+
+#: app/src/app.rs app/src/tools.rs
+msgid "Sahams"
+msgstr ""
+
+#: app/src/app.rs app/src/tools.rs
+msgid "Avasthas"
+msgstr ""
+
+#: app/src/app.rs app/src/tools.rs
+msgid "Upagrahas"
+msgstr ""
+
+#: app/src/app.rs app/src/tools.rs
+msgid "Bhava Bala"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Western Aspects"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Home"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Vargas 2"
+msgstr ""
+
+#: app/src/app.rs app/src/tools.rs
+msgid "Varshaphala"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Tithi Pravesha"
+msgstr ""
+
+#: app/src/app.rs
+msgid "This is not a NewAstro settings file."
+msgstr ""
+
+#: app/src/app.rs
+msgid "{path} no longer exists."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Only .xml charts keep notes."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Saved with the chart ({keys})."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Could not read the clipboard: {e}"
+msgstr ""
+
+#: app/src/app.rs
+msgid "The clipboard has no birth data. Copy an Astro-Databank entry and try again."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Astro-Databank's tropical positions differ: {positions}. Check the time and time zone."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Charts from the clipboard"
+msgstr ""
+
+#: app/src/app.rs
+msgid "The clipboard has {n} Transit List events. Cast a chart for each, at {place}?"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Cast {n} charts"
+msgstr ""
+
+#: app/src/app.rs
+msgid "New (clipboard)…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Autofill a chart with clipboard data"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Open…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Open Recent"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Clear list"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Chart Browser…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Browse a folder of charts and find those with a planet in a house, sign or nakshatra"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save as .jhd…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save as .xml…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "XML birth data; saved from an .xml, its events and notes are kept"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Notes…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Read and edit the chart's notes"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Only .xml charts keep notes (Save as .xml…, or Settings ▸ Save new charts as .xml)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Print…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "A PDF report: charts, strengths, dashas and more"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Edit birth data…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Use this chart's place for the Transit chart NewAstro opens with (now: {place})"
+msgstr ""
+
+#: app/src/app.rs
+msgid "New window"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Open another NewAstro window"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Could not open a new window: {error}"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save every setting and preference to a file (to keep, or for another computer)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Export settings…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Load settings and preferences from a file saved by Export settings"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Import settings…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Quit"
+msgstr ""
+
+#: app/src/app.rs app/src/dialogs.rs
+msgid "Appearance"
+msgstr ""
+
+#: app/src/app.rs app/src/dialogs.rs
+msgid "Chart style"
+msgstr ""
+
+#: app/src/app.rs app/src/dialogs.rs
+msgid "South Indian"
+msgstr ""
+
+#: app/src/app.rs app/src/dialogs.rs
+msgid "North Indian"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Outer Planets"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Arudhas"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Full screen"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Hints"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Show a hint when the cursor rests on a chart, a button or a menu item"
+msgstr ""
+
+#: app/src/app.rs
+msgid "TP Year…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Varshaphala Year…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Dasha Compression…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Transit List…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Planet entering or leaving sign"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Last and next planetary returns"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Edit pages…"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Reorder, delete, add back or reset pages"
+msgstr ""
+
+#: app/src/app.rs
+msgid "PgUp/PgDown or Home/End"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Keyboard shortcuts"
+msgstr ""
+
+#: app/src/app.rs
+msgid "About NewAstro"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Edit Pages"
+msgstr ""
+
+#: app/src/app.rs
+msgid "The order of the Pages menu and of PgUp/PgDown."
+msgstr ""
+
+#: app/src/app.rs
+msgid "▲ Up"
+msgstr ""
+
+#: app/src/app.rs
+msgid "▼ Down"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Add ▾"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Add a deleted page back (at the end)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "No page has been deleted"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Remove the selected page (Add brings it back)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "The last page cannot be deleted"
+msgstr ""
+
+#: app/src/app.rs
+msgid "The selected page's settings back to their defaults (in every open chart)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "All the pages back, in the default order (their settings are kept)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Default order"
+msgstr ""
+
+#: app/src/app.rs
+msgid "{count} more ▾"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Close tab ({keys})"
+msgstr ""
+
+#: app/src/app.rs
+msgid "{hidden} more ▾"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Every open chart (or turn the wheel over the tabs to move along them)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "New chart ({keys})"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Pages (PgUp/PgDown or Home/End)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Folder of charts to browse"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Version {version}"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Astrology for the new age."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Fast, Simple, Modern."
+msgstr ""
+
+#: app/src/app.rs
+msgid "\nEphemeris: Swiss Ephemeris {version}"
+msgstr ""
+
+#: app/src/app.rs
+msgid "City data: GeoNames (geonames.org), CC BY 4.0."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Time zones: IANA time zone database (chrono-tz)."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Settings File"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Error"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Folder for the batch save"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Could not create {path}: {e}"
+msgstr ""
+
+#: app/src/app.rs
+msgid "{count} charts saved to {path}."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Unsaved changes"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save the changes to \"{name}\" before closing?"
+msgstr ""
+
+#: app/src/app.rs
+msgid "{count} charts have unsaved changes:"
+msgstr ""
+
+#: app/src/app.rs
+msgid "  (never saved)"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save all"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save the {count} never-saved charts, named after each chart, into a BatchSave_DD_MM_YY folder of the Chart Browser folder; then ask about each chart that has a file"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Batch save"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Don't save"
+msgstr ""
+
+#: app/src/app.rs
+msgid "Save the changes to \"{name}\" over its file?"
+msgstr ""
+
+#: app/src/app.rs
+msgid "{count} more after this one."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Settings saved to {path}."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Settings loaded from {path}."
+msgstr ""
+
+#: app/src/app.rs
+msgid "Could not load {path}: {e}"
+msgstr ""
+
+#: app/src/chart_view.rs app/src/descriptions.rs
+msgid "{house} house"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "1st"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "2nd"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "3rd"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "4th"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "5th"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "6th"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "7th"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "8th"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "9th"
+msgstr ""
+
+#: app/src/chart_view.rs jyotish/src/transits.rs
+msgid "10th"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "11th"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "12th"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "Mean Node"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "True Node"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "mean node"
+msgstr ""
+
+#: app/src/chart_view.rs
+msgid "true node"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Applies to this chart"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Does not apply to this chart"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "One year from the chart's moment (a Tajaka annual dasa)"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Paramayush {years} years (the nine dasas from the one at birth)\nDeha rasi {deha}, Jeeva rasi {jeeva}"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Stronger {first}, {second}"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "{years}y {months}m"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "from {planet}"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "from Ascendant"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "{star} star"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "{dasa} — level {level} ({name})\n−/+ change level, ⇧/⇩ or wheel to scroll, click title for options, right-click to copy"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "This dasa panel as a PNG"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Copy main periods"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "The mahadasas, as text"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Copy current"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "The running period at each level down to the one shown, as text"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Copy all periods"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Every period down to the level shown, from birth to 120 years, as text"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "  before birth"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "  age {a}"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "{below}s in this {this}:"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Dasha Options"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "These options are for the nakshatra dasas (Vimshottari, Ashtottari, Yogini and the conditional dasas) and Tithi Ashtottari. Choose one of them for this panel to use them."
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "The tithi is found from the Moon-Sun angle in this chart:"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "The first dasa is counted from the nakshatra of:"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Body"
+msgstr ""
+
+#: app/src/dasa_view.rs app/src/descriptions.rs app/src/transit_tool.rs jyotish/src/western.rs
+msgid "Ascendant"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Star"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Back to the usual calculation: the tithi of the rasi chart"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Back to the usual calculation: the Moon's own star in the rasi chart"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Go to Date"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "The dasa list moves to the period running on this date."
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Date:"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Go"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Enter a date as dd/mm/yyyy."
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Sign & House Description"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Challenges"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "the lagna"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{dn} · houses from {from}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{sign} · {house} house"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Western · {system} houses"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid " (co-lord)"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{house} lord {planet}{co} in the {in_house}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{house} house lord ({sign})"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{name}: no position (only 1800–2400 AD)"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{name}: no position ({file} not found)"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{name} in the {house}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{name} in {sign}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{name} in the {house}, {sign}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Ascendant in {sign}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Nakshatra Description"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "{who} in {name}, pada {pada}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Copy the description as text"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "How to read it: {footer}"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Copy this page as text"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Copy the descriptions as text"
+msgstr ""
+
+#: app/src/descriptions.rs
+msgid "Signs as on the Western wheel, houses by the cusps of its house system"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Filled from the clipboard: check the data, then Create chart."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{julian} (Julian calendar) is {gregorian} (Gregorian)."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "No birth time found: set to 12:00."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "\"{city}\" is not in the place list: time zone of {place} (nearest place)."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "\"{city}\" was not found in the place list: check the time zone."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "No place name: {place}, {country} is the nearest place."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "No coordinates found: enter latitude and longitude."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Local mean time, from the longitude"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Time zone from the clipboard"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "No time zone found: enter it."
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "daylight saving in effect"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "no daylight saving"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{id}: this time occurred twice (clocks went back); using the first, {dst}"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{id}: this time did not exist (clocks went forward); check it"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{id}: no time zone data for this date"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Edit chart"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Bi-wheel chart"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Gender"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Not given"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Optional (— not given). .xml files have no \"not given\": it is saved as male"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Date (d / m / y)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Time (h : m : s)"
+msgstr ""
+
+#: app/src/dialogs.rs app/src/tools.rs app/src/transit_tool.rs
+msgid "Now"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Country"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Optional filter"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "City"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Type to search…"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Time zone (hours east of UT)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "DST "
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Entered manually"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Rodden rating"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "How reliable the birth time is (kept in .xml files)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Update chart"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Show in bi-wheel"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Create chart"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "City data: GeoNames (CC BY 4.0) · time zones: IANA tz database"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Tropical (365.2422 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Tropical (365.2421875 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Gregorian (365.2425 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Julian (365.25 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Sidereal (365.2564 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Savana (360 d)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Custom"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Tropical signs"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Signs, houses, divisional charts and what follows from them in the tropical zodiac; nakshatras, and the dasas, tables and transits that come from them, stay sidereal by the ayanamsa. {keys} toggles it"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Use Dhruva equatorial longitude"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Nakshatras, and the dasas and tables that come from them, from the Dhruva equatorial longitude, as in Ernst Wilhelm's Kala: right ascension, with the galactic centre's in the middle of Mula. Signs and degrees stay as they are"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "JH parity"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Match Jagannatha Hora"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Imitate the older Swiss Ephemeris that Jagannatha Hora is built on: its Delta T and astro models, its ayanamsa without the precession-model offset (and a 0.007\" Lahiri trim), and the lagna from the mean ayanamsa. Off: the current Swiss Ephemeris as it is (positions move by fractions of an arcsecond, dasa dates by seconds to minutes)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Rahu / Ketu"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Mean node"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "True node"
+msgstr ""
+
+#: app/src/dialogs.rs app/src/tools.rs
+msgid "Sunrise"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Upper limb"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Disc centre"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Disc centre, no refraction"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Gulika at start"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Gulika at the start of Saturn's part, Maandi at its middle"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Maandi at start"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Gulika at the middle of Saturn's part, Maandi at its start"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Year for nakshatra dasas"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Vimshottari and others"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Year for rasi dasas"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Narayana and others"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Method 2"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Method 1"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "As Jagannatha Hora, after B.V. Raman"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Dig bala from the real MC, the whole aspects of Mercury and Jupiter in drik bala, chesta bala by the path travelled between conjunction and opposition, and the Sun's and Moon's chesta counted"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "How the six-fold strength of the planets is computed"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Padanadhamsa years"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "12 years with the sign's lord in the sign, 10 with it in the 7th"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "The plain count, 1 year with the lord in the sign, 7 with it in the 7th"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Jaimini ▸ Padanadhamsa: the years of a sign whose lord (in the navamsa) is in it or in the 7th from it"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Padanadhamsa arudha lagna"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Stronger lord"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Mars / Saturn"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Scorpio's lord is Mars and Aquarius' Saturn"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "The stronger of Mars and Ketu for Scorpio, of Saturn and Rahu for Aquarius"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Jaimini ▸ Padanadhamsa starts from the navamsa sign of the arudha lagna's lord: the lord used to find the arudha lagna of a Scorpio or Aquarius lagna"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Use Rahu/Ketu when stronger"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Arudhas of Aquarius and Scorpio from the stronger of Saturn/Rahu and Mars/Ketu; off: always Saturn and Mars"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Use exceptions in Arudhas"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "A pada falling in the 1st or 7th from its house moves to the 10th"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "8 karakas (with Rahu)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Save new charts as"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Jagannatha Hora's format (no notes)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "XML birth data, which keeps notes: File ▸ Notes works before the first save"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Language"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "What a language does not translate stays in English"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{keys} toggles light/dark"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "{keys} toggles South/North"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Text size"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Text size of menus and lists"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Interface scale"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "You can adjust with: Ctrl + and Ctrl − (Ctrl 0 resets)"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Restore default settings"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Exalted"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Own sign"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Great friend's sign (AdhiMitra)"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Friend's sign"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Neutral sign"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Enemy's sign"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Great enemy's sign (AdhiSatru)"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Debilitated"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Self, physical constitution, soul, health, vitality. Leaders, rulers and politicians. Power, fame and glory. Creativity, specially musicians. Red, orange or gold."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Mother, mind, emotions. Nurturing, taking care. Cooking, garment production, usage of herbal medicine. Water. The masses, the general public and popularity. White or silver."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Younger siblings, courage. Passion and vitality. Muscles, athletes and strength. Accidents, injuries and troubles. Property and real-estate. Engineering and problem solving. Strategy and logic. Guns, weapons, army, police and criminals. Conflict. Inflammation, surgeries and blood. Fire. Red."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Intelligence and communication. Sales and commerce. Ideas and thoughts. Adaptability. Sense of humor and trickery. Joker. Finicky or mercurial behavior. Televisions, phones, computers, etc. Aunts, uncles, neighbors and twins. Analytical or rational mind. Green."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Wealth/sustenance, family, husband, guru. Faith, religion, ideology and beliefs. Long distance travel. Education, specially higher education like college. Optimism, generosity, benevolence and donations. Law, courts and judges. Luck. Yellow."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Wealth/luxury. Beauty, charm, enjoyment. Love nature. Romance and desires. Wife. Luxury and wealth. Cars and vehicles. Art, music, theater. Pleasures. Sugar and sweets. Flowers. Sensual pleasures. Gourmet food, haute couture and sophistication. Agreements, contracts and deals. Diplomacy. Peace and harmony. White as a main color, pink as a secondary."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Work and Karma. Decay, obstruction and delay. Bad luck and troubles. Poverty. Pessimism. Phobias or fears. Degenerative disease. Solitude. Paralysis. Dark blue or black."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Strange rises and highs. Technology. Foreigners and outsiders. Shady characters, mafia or criminals. Obsessive behavior or addictions. Occultism. Politicians. Collective trends. Poison. Healing techniques, vaccines, drugs and alcohol. Cancer and tumors. Wordly desires and life's great obsessions."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Innate talents. Hidden or reduced things. Self-doubt. Indecision. Fire and injuries. Radicalism or extremism. Intuition or perception. Past life. Downward trends. Liberation and soul ascension."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Change and rebellion. Earthquakes, lightning and shocks. Electricity and computers. Aviation and space travel. Astrology. Eccentric behavior. Innovation. High technology."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Illusions, deception and confusion. Drugs, alcohol and poisons. Oil, petrol or fuel. Water supplies. Spirituality. Romance and love. Higher octave of Venus. The ocean. Sensitivity. Psychic trends or intuition."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Power, control, manipulation and dominant behavior. Power grabs. Dictators. Mafia and secrecy. Backdoor deals and corruption. Revenge. Obsession. Big money. Sex. Atomic energy. Life and death. Transformation."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "East"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Northwest"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "South"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "North"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Northeast"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Southeast"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "West"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Southwest"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Pitta"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Vata and Kapha"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Vata, Pitta and Kapha"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Atma Karaka: the self and soul."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Amatya Karaka: those that help or provide; profession and sustenance. Minister."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Bhratri Karaka: siblings, friends and 3rd house matters. Can be related to creativity."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Matri Karaka: mother."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Pitri/Putra Karaka: father or boss; children, subordinates and followers."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Pitri Karaka: father or boss."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Putra Karaka: children, subordinates and followers."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Gnaati Karaka: rivals, relatives and 6th house meanings."
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Dara Karaka: spouse."
+msgstr ""
+
+#: app/src/planet_info.rs app/src/tools.rs
+msgid "Hora Lord"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Duplicate Yogi"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "{planet} in {sign} ({roles})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "{rank} of 7"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Degree ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Sign ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "{nakshatra} (pada {pada}), lord {lord}"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Dignity ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Functional nature ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Nature"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Natural {nature}"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Shadbala Rank"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Stronger Lord {sign} ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Maturity age"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Direction"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Ayurveda dosha"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "  Natural"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "  as {abbr}"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "{text} ({rank} chara karaka)"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Copy the planet info as text"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "{lord} (co-lord {co_lord})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Ruler ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Stronger ({dn})"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Ruler's Shadbala (%)"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Ruler's Shadbala Rank"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Ruler's Vimsopaka (16)"
+msgstr ""
+
+#: app/src/planet_info.rs app/src/tools.rs
+msgid "Special lagnas"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Copy the lagna info as text"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Dignity"
+msgstr ""
+
+#: app/src/table.rs app/src/tools.rs
+msgid "Rank"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Func."
+msgstr ""
+
+#: app/src/table.rs
+msgid "Degree in rasi"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Retrograde / combust"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Nama (name syllable)"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Pada and star / sub / sub-sub lords"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Shadbala, % of required strength"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Shadbala in rupas"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Shadbala rank (1 = strongest by % of required strength)"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Vimsopaka bala (out of 20)"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Ashtakavarga bindus (own BAV)"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Age avastha"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Functional nature"
+msgstr ""
+
+#: app/src/table.rs
+msgid "House from lagna / Moon / Sun"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Show columns"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Vimsopaka bala from"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Show all"
+msgstr ""
+
+#: app/src/table.rs
+msgid "Reset to default"
+msgstr ""
+
+#: app/src/theme.rs
+msgid "Light"
+msgstr ""
+
+#: app/src/theme.rs
+msgid "Dark"
+msgstr ""
+
+#: app/src/theme.rs
+msgid "Follow system"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Divisional chart"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Bhinna ashtakavarga (BAV) with reference to {sign}. Positions in {chart} are highlighted; totals in the center."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Uchcha (exaltation)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Saptavargaja"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Ojayugma (odd/even)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Nathonnatha (day/night)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Abda (year)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Masa (month)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Vara (weekday)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Yuddha (war)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Total (virupas)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Total (rupas)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Required (rupas)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "% Strength"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Ratio"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas (60 virupas = 1 rupa), method 2 (Settings), following BPHS. Yuddha bala is added to the totals."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas (60 virupas = 1 rupa), method 2 (Settings), following BPHS. Yuddha bala is shown but not added."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas (60 virupas = 1 rupa), method 2 (Settings), following BPHS."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas (60 virupas = 1 rupa), following BPHS / B.V. Raman's Graha and Bhava Balas."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Consider Yuddha"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Add the planetary war's gain and loss to Kala bala and the totals"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "From lord"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Planets in"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Day-Night"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Bhava Bala Total"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas, houses counted from the lagna's sign. \"From lord\" is its total Shadbala (method 2, Settings). Rank 1 is the strongest house."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Virupas, houses counted from the lagna's sign. \"From lord\" is its total Shadbala (method 1, Settings). Rank 1 is the strongest house."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "second"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "seconds"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "minute"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "minutes"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "hour"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "hours"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "day"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "days"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "month"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "months"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "year"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "years"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Shift+← / Shift+→ step by {n} {unit}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Change:"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Inner · {inner}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Alter birth time by steps."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "No chart open"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Click to use this unit for stepping the time"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Back {n} {unit}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Forward {n} {unit}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{shortcut} (click any unit to change)."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "◀ ▶ in the header step by {n} {unit} (tap a unit to change)."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Entered"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "more than 40 years earlier"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Leaves"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "more than 40 years later"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Time in sign"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Time in nakshatra"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "From / to"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Times in the chart's time zone ({zone}), to the nearest second."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Natal position"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Previous return"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "none since birth"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Next return"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "beyond the ephemeris (2399)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Time between returns"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Since previous return"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Until next return"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "A retrograde planet can cross its natal degree up to three times in a row; each counts."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "y"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "mo"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "d"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "h"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "m"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "January"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "February"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "March"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "April"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "May"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "June"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "July"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "August"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "September"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "October"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "November"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "December"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{name} ({lord}) ({left}% left)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{month} {day}, {year}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Time Zone"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "West of GMT"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "East of GMT"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "none"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Lunar Yr-Mo"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Vedic Weekday"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "    Yogi Point"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "    Yogi/Duplicate Yogi"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "22nd Drekkana As/Mo"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "64th Navamsha As/Mo"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Sunset"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Sidereal Time"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Copy the panchanga as text"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Varshaphala Year"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Varshaphala (Tajaka annual) chart"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "TP Year"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Tithi Pravesha (annual) chart"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "TP"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Year of the {what} for this tab:"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Running now"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "The year running today"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Year {year} of life · Muntha {sign} {degree}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Birthplace and birth time zone. Charts, dasas and the table with {short} ticked follow it."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "day chart"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "night chart (most formulas reversed)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Copy the list as text"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Sahams (natal)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "({book}, Ch {chapter})"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Source:"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Search by yoga or planet…"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{count} yogas in {dn}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{count} of {total} yogas in {dn}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "No yoga matches the search."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Yoga givers"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Brief definition of yoga"
+msgstr ""
+
+#: app/src/tools.rs app/src/transit_tool.rs
+msgid "From:"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Navatara and Nadi Nakshatras from {body}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Positions in {dn}; houses from its lagna"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{position} · house {house}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Varnadas"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "From the lagna and hora lagna of {dn}; houses from its lagna"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "No hora lagna: sunrise could not be found here."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "{pos} · part {part}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Planetary states in the rasi chart (D-1)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Baladi: the degree in the sign (reversed in even signs)"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Jagradadi: exalted or own sign, friend's or neutral's, enemy's or debilitated"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Deeptadi states, with Lajjita and Garvita"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Sayanaadi: the most important of the states"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "For a name whose first sound is one of: {sounds}"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Copy the tables as text"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "This tool compresses dashas for shorter life-spans, useful for mundane charts or inaugurations."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Years:"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Apply"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Off"
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Enter a number of years greater than 0."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "This chart's dasas now run a full cycle in {years} years from birth (TP and Varshaphala panels unchanged)."
+msgstr ""
+
+#: app/src/tools.rs
+msgid "Off: dasas run at their normal length."
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Asc"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Mc"
+msgstr ""
+
+#: app/src/transit_tool.rs jyotish/src/western.rs
+msgid "Midheaven"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Select All"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Clear All"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "From 1800 to 2400. It casts no graha drishti"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "{count} events · times in {zone} (chart place)"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Searching…"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Clear search"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Select text"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Copy selection"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "The natal {point}"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "From"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Until"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Search"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Set As Default"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Transiting"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Eclipse"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Orb (optional):"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "To Natal"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "To Transiting"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Ingresses and events"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Rasi ingress"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Nakshatra ingress"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Retrograde/Direct"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Stationary"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Lunations (New and Full Moons)"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Until:"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Remember these choices (not the dates)"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Back to the default choices"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Solar and lunar eclipses. With natal targets and aspects ticked, only the eclipses aspecting them within the orb (1° if empty)"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Orb:"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Optional: also list when aspects come within and leave this orb (degrees)"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Graha drishti at exact angles, with the special aspects of Mars, Jupiter, Saturn and the nodes"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Ingresses"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Speed at or below Astrodienst's limits: Mercury 5′/day, Venus 3′, Mars 90″, Jupiter and Saturn 60″, Uranus 20″, Neptune and Pluto 10″; Chiron, not among them, 20″"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Lunations"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "New Moons and Full Moons"
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Dates must be dd/mm/yyyy."
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "\"Until\" must be after \"From\"."
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Orb must be a number of degrees (or empty)."
+msgstr ""
+
+#: app/src/transit_tool.rs
+msgid "Chiron is left out where its position is not known (before 1800 or after 2400)."
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "House {house}  cusp {position}"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "\nHouse {house}"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "orb {d}°{m}′ {phase}"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "Inner {inner} {aspect} outer {outer}\n{orb}"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "Columns: the outer chart. Rows: the inner chart."
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "Tropical"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "Sky of {date}"
+msgstr ""
+
+#: app/src/western_view.rs
+msgid "Angles by solar arc"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Infant"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Youth."
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Adoles."
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Old"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Dead"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Baala (infant)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Kumara (adolescent)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Yuva (young)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Vriddha (old)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Mrita (dead)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Jaagrita (awake)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Swapna (dreaming)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Sushupta (asleep)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Deepta (glowing)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Swastha (comfortable)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Mudita (delighted)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Saanta (peaceful)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Deena (sad)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Duhkhita (distressed)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Khala (mischievous)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Kopita (angry)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Lajjita (ashamed)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Garvita (proud)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Sayana (lying down)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Upavesana (sitting)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Netrapaani (eyes and hands)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Prakasana (glowing)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Gamana (on the move)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Aagamana (coming)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Sabha (assembly)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Aagama (returning)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Bhojana (eating)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Nritya lipsa (longing to dance)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Kautuka (eager)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Nidra (sleeping)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Drishti (medium)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Cheshta (full)"
+msgstr ""
+
+#: jyotish/src/avastha.rs
+msgid "Vicheshta (little)"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "Male"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "Female"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "No rating"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "From a birth certificate or birth record"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "From memory: the person, family or friends"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "From a biography or autobiography"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "Caution: no source, or one of uncertain origin"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "Dirty data: conflicting sources"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "Date known, with no time"
+msgstr ""
+
+#: jyotish/src/birth.rs
+msgid "The date is questionable"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Lagna in the Sun's hora in Sukla paksha, or in the Moon's hora in Krishna paksha"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Lagna in the sign Venus occupies in the navamsa, or navamsa lagna in Taurus or Libra"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Lagna in Cancer in both rasi and dwadasamsa"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Lagna vargottama (same sign in rasi and navamsa)"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "10th lord in the 10th house"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Lagna lord in the 7th house, or 7th lord in the lagna"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Sun in the lagna"
+msgstr ""
+
+#: jyotish/src/dasa/conditional.rs
+msgid "Day birth with lagna in the Sun's hora, or night birth in the Moon's hora"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "From the navamsa lagna (its mirror if even), forward"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "In the order of the lagna's pair of signs, from the stronger sign of the pair (or its 12th)"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "From the stronger of the lagna's two odd kendras (lagna and 7th, or 4th and 10th): its kendras, then the next four, then the last four"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "From the lagna (its mirror if even): the odd signs, then the even ones"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "From the 7th house, forward if odd, backward if even"
+msgstr ""
+
+#: jyotish/src/dasa/jaimini.rs
+msgid "In the navamsa, from the sign of the arudha lagna's lord: movable signs in order, fixed every 6th, dual by trines; forward from an odd sign, backward from an even one"
+msgstr ""
+
+#: jyotish/src/dasa/mod.rs
+msgid "Janma (its own star)"
+msgstr ""
+
+#: jyotish/src/dasa/mod.rs
+msgid "Kshema (4th star)"
+msgstr ""
+
+#: jyotish/src/dasa/mod.rs
+msgid "Utpanna (5th star)"
+msgstr ""
+
+#: jyotish/src/dasa/mod.rs
+msgid "Adhana (8th star)"
+msgstr ""
+
+#: jyotish/src/deities.rs
+msgid "Devas (Sun)"
+msgstr ""
+
+#: jyotish/src/deities.rs
+msgid "Pitris (Moon)"
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Exalt."
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Moolatr."
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Own"
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "GrFrnd."
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Frnd."
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Neutr."
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Enemy"
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "GrEnemy"
+msgstr ""
+
+#: jyotish/src/dignity.rs
+msgid "Debil."
+msgstr ""
+
+#: jyotish/src/functional.rs
+msgid "Benefic"
+msgstr ""
+
+#: jyotish/src/functional.rs
+msgid "Neutral"
+msgstr ""
+
+#: jyotish/src/functional.rs
+msgid "Malefic"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "birth"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "wealth"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "danger"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "happiness"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "obstacles"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "attainment"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "poverty"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "friend"
+msgstr ""
+
+#: jyotish/src/navatara.rs
+msgid "great friend"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Sunday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Monday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Tuesday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Wednesday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Thursday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Friday"
+msgstr ""
+
+#: jyotish/src/panchanga.rs
+msgid "Saturday"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Fortune, good deeds"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Learning"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Fame"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Friend"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Greatness"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Hopes, desires"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Enterprise"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Brother"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Respect"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Father"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Kingdom"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Mother"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Children"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Life"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Activities (profession)"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Diseases"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Misfortune"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Sciences"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Relatives"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Death"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Foreign countries"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Wealth"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Adultery"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Trade"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Fructification of projects"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Marriage"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Sadness"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Dedication"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Love, affection"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Sluggishness"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Business"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Enemies"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Crossing ocean"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Imprisonment"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Untimely death (bad death)"
+msgstr ""
+
+#: jyotish/src/tajaka.rs
+msgid "Gains"
+msgstr ""
+
+#: jyotish/src/time.rs
+msgid "Second"
+msgstr ""
+
+#: jyotish/src/time.rs
+msgid "Minute"
+msgstr ""
+
+#: jyotish/src/time.rs
+msgid "Hour"
+msgstr ""
+
+#: jyotish/src/time.rs
+msgid "Sun Mon Tue Wed Thu Fri Sat"
+msgstr ""
+
+#: jyotish/src/time.rs
+msgid "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Full Drishti"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Conjunct"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Opposition (180°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Trine (120°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Square (90°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Sextile (60°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Semi Square (45°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Semi Sextile (30°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Inconjunct (150°)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "full drishti"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "conjunct"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "trine"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "square"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "sextile"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "semi square"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "semi sextile"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "inconjunct"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "{planet} {aspect} {target} exact {positions}"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "{planet} {aspect} {target} begins ({orb} orb)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "{planet} {aspect} {target} ends ({orb} orb)"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "natal {point}"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "direct"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "retro"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "stationary ends"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "stationary begins"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "New Moon"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Full Moon"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "{event} in {nakshatra} {position}"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Solar Eclipse"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "Lunar Eclipse"
+msgstr ""
+
+#: jyotish/src/transits.rs
+msgid "{event} {aspect} natal {point} (orb {orb}) {position}"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Aries"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Taurus"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Gemini"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Cancer"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Leo"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Virgo"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Libra"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Scorpio"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Sagittarius"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Capricorn"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Aquarius"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Pisces"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Sun"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Moon"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Mars"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Mercury"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Jupiter"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Venus"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Saturn"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Rahu"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Ketu"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Uranus"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Neptune"
+msgstr ""
+
+#: jyotish/src/types.rs
+msgid "Pluto"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Main chart, physical matters"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Wealth and money"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Siblings, competition and the 3rd house"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Home, real estate, travel, properties and fortune"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Fame, authority and power"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Health troubles and accidents"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Everything related to kids (and grandkids)"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Sudden and unexpected troubles, litigation etc"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Dharma, fruits of the tree, marriage, partner, later life, inner self"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Karma, career, prestige and achievements in society"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Death and destruction"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Parents and grandparents, ancestry"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Vehicles, pleasures, comforts and discomforts"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Religious activities, faith and spirituality"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Learning, knowledge and higher education"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Strengths and weaknesses, inherent nature"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Evils and punishment, sub-conscious self, diseases"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Auspicious and inauspicious events"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "All matters"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "Karmas of the past life, inner force of planets, all matters"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D3 (Somanatha) variant, focused on sexual matters"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D3 (Jagannatha) variant, related to karma and life focus"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D2 (cyclical) variant: areas of success or failure in the world"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D3 (Parivritti, cyclical) variant"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D4 (cyclical) variant: materialistic happiness"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D30 (cyclical, Varanasi) variant; the Sun's lord shows the quality of the soul"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D24 variant (even signs reversed): learning, knowledge and education"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D2 (Uma-Shambhu) variant: wealth"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D2 (Kashinatha) variant: the flow of wealth"
+msgstr ""
+
+#: jyotish/src/varga.rs
+msgid "D2 (Samasaptaka) variant: wealth"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Placidus"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Koch"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Porphyry"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Regiomontanus"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Campanus"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Equal"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Whole sign"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Ceres"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Pallas"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Juno"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Vesta"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "North Node"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "South Node"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "North Node (other method)"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Descendant"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Imum Coeli"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Part of Fortune"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Conjunction"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Opposition"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Trine"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Square"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Sextile"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Quincunx"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Sesquisquare"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Semisquare"
+msgstr ""
+
+#: jyotish/src/western.rs
+msgid "Semisextile"
+msgstr ""
+
+#: jyotish/src/yogas/mod.rs
+msgid "Main Yogas"
+msgstr ""
+
+#: jyotish/src/yogas/mod.rs
+msgid "Saravali"
+msgstr ""
+
+#: jyotish/src/yogas/mod.rs
+msgid "Garga Hora"
+msgstr ""

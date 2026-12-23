@@ -1,0 +1,58 @@
+Russia Ancient                                                                       Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Can-Can        Mon 25 Sep 947 01:55           Pis-Vir         Thu 25 Mar 973 18:08
+Can-Gem        Fri 24 Nov 947 22:53           Pis-Leo         Fri 25 Jun 973 01:36
+Can-Tau        Wed 24 Jan 948 19:52           Pis-Can         Fri 24 Sep 973 09:03
+Can-Ari        Mon 25 Mar 948 16:50           Pis-Gem         Fri 24 Dec 973 16:30
+Can-Pis        Sat 25 May 948 13:48           Pis-Tau         Fri 25 Mar 974 23:57
+Can-Aqu        Thu 25 Jul 948 10:46           Pis-Ari         Sat 25 Jun 974 07:24
+Can-Cap        Tue 24 Sep 948 07:44           Aqu-Aqu         Sat 24 Sep 974 14:52
+Can-Sag        Sun 24 Nov 948 04:42           Aqu-Cap         Sun 26 Mar 975 05:46
+Can-Sco        Fri 24 Jan 949 01:40           Aqu-Sag         Sun 24 Sep 975 20:40
+Can-Lib        Tue 25 Mar 949 22:38           Aqu-Sco         Mon 25 Mar 976 11:35
+Can-Vir        Sun 25 May 949 19:37           Aqu-Lib         Tue 24 Sep 976 02:29
+Can-Leo        Fri 25 Jul 949 16:35           Aqu-Vir         Tue 25 Mar 977 17:23
+Gem-Gem        Wed 24 Sep 949 13:33           Aqu-Leo         Wed 24 Sep 977 08:18
+Gem-Tau        Sat 25 Jul 950 22:23           Aqu-Can         Wed 25 Mar 978 23:12
+Gem-Ari        Wed 26 May 951 07:14           Aqu-Gem         Thu 24 Sep 978 14:07
+Gem-Pis        Sat 25 Mar 952 16:05           Aqu-Tau         Fri 26 Mar 979 05:01
+Gem-Aqu        Wed 24 Jan 953 00:55           Aqu-Ari         Fri 24 Sep 979 19:55
+Gem-Cap        Sat 24 Nov 953 09:46           Aqu-Pis         Sat 25 Mar 980 10:50
+Gem-Sag        Tue 24 Sep 954 18:37           Cap-Cap         Sun 24 Sep 980 01:44
+Gem-Sco        Sat 26 Jul 955 03:27           Cap-Sag         Wed 25 Jul 981 10:35
+Gem-Lib        Tue 25 May 956 12:18           Cap-Sco         Sat 25 May 982 19:25
+Gem-Vir        Fri 25 Mar 957 21:08           Cap-Lib         Wed 26 Mar 983 04:16
+Gem-Leo        Tue 24 Jan 958 05:59           Cap-Vir         Sat 24 Jan 984 13:07
+Gem-Can        Fri 24 Nov 958 14:50           Cap-Leo         Tue 23 Nov 984 21:57
+Tau-Tau        Mon 24 Sep 959 23:40           Cap-Can         Sat 24 Sep 985 06:48
+Tau-Ari        Tue 24 Jun 960 22:02           Cap-Gem         Tue 25 Jul 986 15:38
+Tau-Pis        Wed 25 Mar 961 20:23           Cap-Tau         Sat 26 May 987 00:29
+Tau-Aqu        Thu 24 Dec 961 18:45           Cap-Ari         Tue 25 Mar 988 09:20
+Tau-Cap        Fri 24 Sep 962 17:07           Cap-Pis         Fri 23 Jan 989 18:10
+Tau-Sag        Sat 25 Jun 963 15:28           Cap-Aqu         Tue 24 Nov 989 03:01
+Tau-Sco        Sun 25 Mar 964 13:50           Sag-Sag         Fri 24 Sep 990 11:52
+Tau-Lib        Mon 24 Dec 964 12:11           Sag-Sco         Wed 24 Nov 990 08:50
+Tau-Vir        Tue 24 Sep 965 10:33           Sag-Lib         Mon 24 Jan 991 05:48
+Tau-Leo        Wed 25 Jun 966 08:54           Sag-Vir         Sat 26 Mar 991 02:46
+Tau-Can        Thu 26 Mar 967 07:16           Sag-Leo         Wed 25 May 991 23:44
+Tau-Gem        Fri 25 Dec 967 05:37           Sag-Can         Mon 25 Jul 991 20:42
+Ari-Ari        Sat 24 Sep 968 03:59           Sag-Gem         Sat 24 Sep 991 17:40
+Ari-Pis        Sat 24 Dec 968 11:26           Sag-Tau         Thu 24 Nov 991 14:38
+Ari-Aqu        Sat 25 Mar 969 18:53           Sag-Ari         Tue 24 Jan 992 11:37
+Ari-Cap        Sun 25 Jun 969 02:21           Sag-Pis         Sun 25 Mar 992 08:35
+Ari-Sag        Sun 24 Sep 969 09:48           Sag-Aqu         Fri 25 May 992 05:33
+Ari-Sco        Sun 24 Dec 969 17:15           Sag-Cap         Wed 25 Jul 992 02:31
+Ari-Lib        Mon 26 Mar 970 00:42           Sco-Sco         Sun 23 Sep 992 23:29
+Ari-Vir        Mon 25 Jun 970 08:09           Sco-Lib         Mon 25 Mar 993 14:23
+Ari-Leo        Mon 24 Sep 970 15:37           Sco-Vir         Tue 24 Sep 993 05:18
+Ari-Can        Mon 24 Dec 970 23:04           Sco-Leo         Tue 25 Mar 994 20:12
+Ari-Gem        Tue 26 Mar 971 06:31           Sco-Can         Wed 24 Sep 994 11:07
+Ari-Tau        Tue 25 Jun 971 13:58           Sco-Gem         Thu 26 Mar 995 02:01
+Pis-Pis        Tue 24 Sep 971 21:25           Sco-Tau         Thu 24 Sep 995 16:55
+Pis-Aqu        Wed 25 Dec 971 04:52           Sco-Ari         Fri 25 Mar 996 07:50
+Pis-Cap        Wed 25 Mar 972 12:20           Sco-Pis         Fri 23 Sep 996 22:44
+Pis-Sag        Wed 24 Jun 972 19:47           Sco-Aqu         Sat 25 Mar 997 13:38
+Pis-Sco        Thu 24 Sep 972 03:14           Sco-Cap         Sun 24 Sep 997 04:33
+Pis-Lib        Thu 24 Dec 972 10:41           Sco-Sag         Sun 25 Mar 998 19:27
+

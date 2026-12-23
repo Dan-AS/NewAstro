@@ -1,0 +1,11 @@
+/target
+*.swp
+.DS_Store
+# Reference books are copyrighted; keep them local only.
+*.pdf
+# Personal birth data saved from the app.
+charts/
+# Android release signing key (never commit; back it up).
+android-signing/
+# The logo's source (large); the app uses the rendered icons in assets/icon.
+assets/source/NewAstro_logo.svg

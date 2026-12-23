@@ -1,0 +1,58 @@
+Russia Ancient                                                                        Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Tau-Tau        Tue 25 Sep 1979 00:25          Cap-Can         Sat 24 Sep 2005 07:33
+Tau-Ari        Tue 24 Jun 1980 22:47          Cap-Gem         Tue 25 Jul 2006 16:23
+Tau-Pis        Wed 25 Mar 1981 21:08          Cap-Tau         Sat 26 May 2007 01:14
+Tau-Aqu        Thu 24 Dec 1981 19:30          Cap-Ari         Tue 25 Mar 2008 10:05
+Tau-Cap        Fri 24 Sep 1982 17:52          Cap-Pis         Fri 23 Jan 2009 18:55
+Tau-Sag        Sat 25 Jun 1983 16:13          Cap-Aqu         Tue 24 Nov 2009 03:46
+Tau-Sco        Sun 25 Mar 1984 14:35          Sag-Sag         Fri 24 Sep 2010 12:37
+Tau-Lib        Mon 24 Dec 1984 12:56          Sag-Sco         Wed 24 Nov 2010 09:35
+Tau-Vir        Tue 24 Sep 1985 11:18          Sag-Lib         Mon 24 Jan 2011 06:33
+Tau-Leo        Wed 25 Jun 1986 09:39          Sag-Vir         Sat 26 Mar 2011 03:31
+Tau-Can        Thu 26 Mar 1987 08:01          Sag-Leo         Thu 26 May 2011 00:29
+Tau-Gem        Fri 25 Dec 1987 06:22          Sag-Can         Mon 25 Jul 2011 21:27
+Ari-Ari        Sat 24 Sep 1988 04:44          Sag-Gem         Sat 24 Sep 2011 18:25
+Ari-Pis        Sat 24 Dec 1988 12:11          Sag-Tau         Thu 24 Nov 2011 15:23
+Ari-Aqu        Sat 25 Mar 1989 19:38          Sag-Ari         Tue 24 Jan 2012 12:22
+Ari-Cap        Sun 25 Jun 1989 03:06          Sag-Pis         Sun 25 Mar 2012 09:20
+Ari-Sag        Sun 24 Sep 1989 10:33          Sag-Aqu         Fri 25 May 2012 06:18
+Ari-Sco        Sun 24 Dec 1989 18:00          Sag-Cap         Wed 25 Jul 2012 03:16
+Ari-Lib        Mon 26 Mar 1990 01:27          Sco-Sco         Mon 24 Sep 2012 00:14
+Ari-Vir        Mon 25 Jun 1990 08:54          Sco-Lib         Mon 25 Mar 2013 15:08
+Ari-Leo        Mon 24 Sep 1990 16:22          Sco-Vir         Tue 24 Sep 2013 06:03
+Ari-Can        Mon 24 Dec 1990 23:49          Sco-Leo         Tue 25 Mar 2014 20:57
+Ari-Gem        Tue 26 Mar 1991 07:16          Sco-Can         Wed 24 Sep 2014 11:52
+Ari-Tau        Tue 25 Jun 1991 14:43          Sco-Gem         Thu 26 Mar 2015 02:46
+Pis-Pis        Tue 24 Sep 1991 22:10          Sco-Tau         Thu 24 Sep 2015 17:40
+Pis-Aqu        Wed 25 Dec 1991 05:37          Sco-Ari         Fri 25 Mar 2016 08:35
+Pis-Cap        Wed 25 Mar 1992 13:05          Sco-Pis         Fri 23 Sep 2016 23:29
+Pis-Sag        Wed 24 Jun 1992 20:32          Sco-Aqu         Sat 25 Mar 2017 14:23
+Pis-Sco        Thu 24 Sep 1992 03:59          Sco-Cap         Sun 24 Sep 2017 05:18
+Pis-Lib        Thu 24 Dec 1992 11:26          Sco-Sag         Sun 25 Mar 2018 20:12
+Pis-Vir        Thu 25 Mar 1993 18:53          Lib-Lib         Mon 24 Sep 2018 11:07
+Pis-Leo        Fri 25 Jun 1993 02:21          Lib-Vir         Tue 24 Sep 2019 16:55
+Pis-Can        Fri 24 Sep 1993 09:48          Lib-Leo         Wed 23 Sep 2020 22:44
+Pis-Gem        Fri 24 Dec 1993 17:15          Lib-Can         Fri 24 Sep 2021 04:33
+Pis-Tau        Sat 26 Mar 1994 00:42          Lib-Gem         Sat 24 Sep 2022 10:22
+Pis-Ari        Sat 25 Jun 1994 08:09          Lib-Tau         Sun 24 Sep 2023 16:10
+Aqu-Aqu        Sat 24 Sep 1994 15:37          Lib-Ari         Mon 23 Sep 2024 21:59
+Aqu-Cap        Sun 26 Mar 1995 06:31          Lib-Pis         Wed 24 Sep 2025 03:48
+Aqu-Sag        Sun 24 Sep 1995 21:25          Lib-Aqu         Thu 24 Sep 2026 09:37
+Aqu-Sco        Mon 25 Mar 1996 12:20          Lib-Cap         Fri 24 Sep 2027 15:25
+Aqu-Lib        Tue 24 Sep 1996 03:14          Lib-Sag         Sat 23 Sep 2028 21:14
+Aqu-Vir        Tue 25 Mar 1997 18:08          Lib-Sco         Mon 24 Sep 2029 03:03
+Aqu-Leo        Wed 24 Sep 1997 09:03          Vir-Vir         Tue 24 Sep 2030 08:52
+Aqu-Can        Wed 25 Mar 1998 23:57          Vir-Leo         Fri 25 Jul 2031 17:42
+Aqu-Gem        Thu 24 Sep 1998 14:52          Vir-Can         Tue 25 May 2032 02:33
+Aqu-Tau        Fri 26 Mar 1999 05:46          Vir-Gem         Fri 25 Mar 2033 11:23
+Aqu-Ari        Fri 24 Sep 1999 20:40          Vir-Tau         Mon 23 Jan 2034 20:14
+Aqu-Pis        Sat 25 Mar 2000 11:35          Vir-Ari         Fri 24 Nov 2034 05:05
+Cap-Cap        Sun 24 Sep 2000 02:29          Vir-Pis         Mon 24 Sep 2035 13:55
+Cap-Sag        Wed 25 Jul 2001 11:20          Vir-Aqu         Thu 24 Jul 2036 22:46
+Cap-Sco        Sat 25 May 2002 20:10          Vir-Cap         Mon 25 May 2037 07:37
+Cap-Lib        Wed 26 Mar 2003 05:01          Vir-Sag         Thu 25 Mar 2038 16:27
+Cap-Vir        Sat 24 Jan 2004 13:52          Vir-Sco         Mon 24 Jan 2039 01:18
+Cap-Leo        Tue 23 Nov 2004 22:42          Vir-Lib         Thu 24 Nov 2039 10:08
+

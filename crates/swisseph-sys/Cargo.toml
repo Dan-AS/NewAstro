@@ -1,0 +1,11 @@
+[package]
+name = "swisseph-sys"
+description = "Raw FFI bindings to the vendored Swiss Ephemeris C library"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+links = "swe"
+build = "build.rs"
+
+[build-dependencies]
+cc = "1"

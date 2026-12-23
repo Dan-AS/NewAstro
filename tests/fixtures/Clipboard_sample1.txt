@@ -1,0 +1,11 @@
+Name 	
+Blair, Tony 	Gender: M
+Birthname 	Anthony Charles Lynton Blair
+born on 	6 May 1953 at 06:10 (= 06:10 AM )
+Place 	Edinburgh, Scotland, 55n57, 3w12
+Timezone 	GDT h1e (is daylight saving time)
+Data source 	
+Quoted BC/BR 	
+Rodden Rating AA
+Collector: Gerard
+Astrology data 	s_su.18.svg s_taucol.18.svg 15°22' s_mo.18.svg s_aqucol.18.svg 11°30 Asc.s_gemcol.18.svg 04°50'

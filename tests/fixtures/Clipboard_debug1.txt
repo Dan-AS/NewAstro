@@ -1,0 +1,6 @@
+Name 	
+Trump, Donald 	Gender: M
+Birthname 	Donald John Trump
+born on 	14 June 1946 at 10:54 (= 10:54 AM )
+Place 	Jamaica Hospital Queens (Queens County), New York, 40n42, 73w4859
+Timezone 	EDT h4w (is daylight saving time) 

@@ -1,0 +1,248 @@
+# Rules written by hand for the yogas whose definitions scripts/gen_yogas.py
+# cannot read (or reads wrongly). The language is in
+# crates/jyotish/src/yogas/rule.rs; "yoga #105" refers to another yoga of the
+# same chapter, "yoga Garga 1 #74" to one elsewhere; "skip" leaves a yoga out.
+#
+# Key: source, chapter (the Main Yogas' sections are numbered from 1) and the
+# number in the table. Longer rules go on indented lines below.
+
+# --- Main Yogas: Core Parashari raja yogas ---------------------------------
+# Lords are linked (hlink) by conjunction, mutual aspect, or an exchange of
+# the two houses' own signs: an exchange through their other signs links other
+# lordships.
+#
+# Two different planets, a kendra lord and a trikona lord (the lagna lord is
+# both).
+Main 1 #1: hlink 1,4,7,10 1,5,9
+# The lagna lord rules a kendra and a trikona too, but is not a yogakaraka.
+Main 1 #2: some X seven (rules X 4,7,10 & rules X 5,9)
+Main 1 #3: hlink 9 10
+Main 1 #4: some X seven (debil X & (in LX 1,4,7,10 / from LX 1,4,7,10 Mo / in EX 1,4,7,10 / from EX 1,4,7,10 Mo))
+Main 1 #5: from Ju 1,4,7,10 Mo
+Main 1 #6: same Ju,Ma | from Ju 7 Ma
+
+# --- Main Yogas: Dhana yogas -------------------------------------------------
+# All three from the ascendant, or all three from the Moon.
+Main 2 #1: in Me,Ju,Ve 3,6,10,11 | from Me,Ju,Ve 3,6,10,11 Mo
+Main 2 #2: in L1,LMo 1,4,7,10
+Main 2 #3: own Ve & in Ve 5 & in Ma 11
+Main 2 #4: own Me & in Me 5 & in Mo,Ma,Ju 11
+Main 2 #5: sign Su 4 & in Su 5 & in Sa,Mo,Ju 11
+Main 2 #6: own Sa & in Sa 5 & in Su,Mo 11
+Main 2 #7: own Ju & in Ju 5 & in Me 11
+Main 2 #8: own Ma & in Ma 5 & in Ve 11
+Main 2 #9: sign Mo 3 & in Mo 5 & in Sa 11
+Main 2 #10: sign Su 4 & in Su 1 & jasp Su Ma,Ju
+Main 2 #11: sign Mo 3 & in Mo 1 & jasp Mo Me,Ju
+Main 2 #12: own Ma & in Ma 1 & jasp Ma Me,Ve,Sa
+Main 2 #13: own Me & in Me 1 & jasp Me Sa,Ju
+Main 2 #14: own Ju & in Ju 1 & jasp Ju Me,Ma
+Main 2 #15: own Ve & in Ve 1 & jasp Ve Sa,Me
+Main 2 #16: own Sa & in Sa 1 & jasp Sa Ma,Ju
+# Either of the 2nd and 11th lords with either of the 5th and 9th lords.
+Main 2 #17: hlink 2,11 5,9
+Main 2 #18: strong L1 & own L9 / exalt L9 & in L9 1,4,5,7,9,10
+
+# --- Main Yogas: Viparita raja yogas ---------------------------------------
+# Two of the 6th, 8th and 12th lords linked, neither of them linked with a
+# planet ruling none of those houses (an exchange only through the dusthana's
+# sign: that planet in the 6th, 8th or 12th).
+Main 3 #1: in L6 8,12 / in L8 6,12 / in L12 6,8
+    | hlink 6 8 & !some Z seven-L6-L8-L12 (same Z,L6 / same Z,L8 / masp Z L6 / masp Z L8
+        / (xchg Z L6 & in Z 6,8,12) / (xchg Z L8 & in Z 6,8,12))
+    | hlink 6 12 & !some Z seven-L6-L8-L12 (same Z,L6 / same Z,L12 / masp Z L6 / masp Z L12
+        / (xchg Z L6 & in Z 6,8,12) / (xchg Z L12 & in Z 6,8,12))
+    | hlink 8 12 & !some Z seven-L6-L8-L12 (same Z,L8 / same Z,L12 / masp Z L8 / masp Z L12
+        / (xchg Z L8 & in Z 6,8,12) / (xchg Z L12 & in Z 6,8,12))
+Main 3 #2: in L6 6,8,12
+Main 3 #3: in L8 6,8,12
+Main 3 #4: in L12 6,8,12
+
+# --- Main Yogas: Intelligence and learning ---------------------------------
+Main 4 #1: same Su,Me
+Main 4 #2: in Ju,Ve,Me 1,2,4,5,7,9,10 & own Ju / exalt Ju / friend Ju
+Main 4 #3: in Ju 2,5 & jasp Ju Me,Ve | in Ju 2,5 & sign Ju 1,2,5,6
+
+# --- Main Yogas: Pancha Mahapurusha yogas -------------------------------
+# Own sign or exaltation in a kendra is strong already.
+Main 5 #1: in Ve 1,4,7,10 & own Ve / exalt Ve
+Main 5 #2: in Ma 1,4,7,10 & own Ma / exalt Ma
+Main 5 #3: in Sa 1,4,7,10 & own Sa / exalt Sa
+Main 5 #4: in Ju 1,4,7,10 & own Ju / exalt Ju
+Main 5 #5: in Me 1,4,7,10 & own Me / exalt Me
+
+# --- Saravali ch 13: Moon yogas (Mars to Saturn count) ----------------------
+# Sunapha and Anapha only when the other side is empty: with planets on both
+# sides the yoga is Durudhara.
+Saravali 13 #1: cfrom five 2 Mo & !cfrom five 12 Mo
+Saravali 13 #2: cfrom five 12 Mo & !cfrom five 2 Mo
+Saravali 13 #3: cfrom five 2 Mo & cfrom five 12 Mo
+Saravali 13 #4: !cfrom five 2,12 Mo & !cfrom seven 1,4,7,10 Mo & !cin seven-Mo 1,4,7,10 1 & !casp seven Mo
+    & is Mo seven
+Saravali 13 #15: from Ma 2 Mo & from Me 12 Mo | from Me 2 Mo & from Ma 12 Mo
+Saravali 13 #16: from Ma 2 Mo & from Ju 12 Mo | from Ju 2 Mo & from Ma 12 Mo
+Saravali 13 #17: from Ma 2 Mo & from Ve 12 Mo | from Ve 2 Mo & from Ma 12 Mo
+Saravali 13 #18: from Ma 2 Mo & from Sa 12 Mo | from Sa 2 Mo & from Ma 12 Mo
+Saravali 13 #19: from Me 2 Mo & from Ju 12 Mo | from Ju 2 Mo & from Me 12 Mo
+Saravali 13 #20: from Me 2 Mo & from Ve 12 Mo | from Ve 2 Mo & from Me 12 Mo
+Saravali 13 #21: from Me 2 Mo & from Sa 12 Mo | from Sa 2 Mo & from Me 12 Mo
+Saravali 13 #22: from Ju 2 Mo & from Ve 12 Mo | from Ve 2 Mo & from Ju 12 Mo
+Saravali 13 #23: from Ju 2 Mo & from Sa 12 Mo | from Sa 2 Mo & from Ju 12 Mo
+Saravali 13 #24: from Ve 2 Mo & from Sa 12 Mo | from Sa 2 Mo & from Ve 12 Mo
+Saravali 13 #25: from Mo 4,7,10 Su
+Saravali 13 #28: in Me,Ju,Ve 3,6,10,11 | from Me,Ju,Ve 3,6,10,11 Mo
+
+# --- Saravali ch 14: Sun yogas (Mars to Saturn count) -----------------------
+Saravali 14 #30: cfrom five 2 Su & !cfrom five 12 Su
+Saravali 14 #31: cfrom five 12 Su & !cfrom five 2 Su
+Saravali 14 #32: cfrom five 2 Su & cfrom five 12 Su
+
+# --- Saravali ch 16, 19 ------------------------------------------------------
+Saravali 19 #124: csame seven 5
+
+# --- Saravali ch 21: Nabhasa yogas (the seven planets) ----------------------
+Saravali 21 #79: yoga #105 / yoga #106 / yoga #107
+Saravali 21 #80: yoga #83 / yoga #84 / yoga #85 / yoga #86 / yoga #87 / yoga #88 / yoga #89 / yoga #90
+    / yoga #91 / yoga #92 / yoga #93 / yoga #94 / yoga #95 / yoga #96 / yoga #97 / yoga #98 / yoga #99
+    / yoga #100 / yoga #101 / yoga #102
+Saravali 21 #81: yoga #108 / yoga #109 / yoga #110 / yoga #111 / yoga #112 / yoga #113 / yoga #114
+Saravali 21 #82: yoga #103 / yoga #104
+# Seven planets in seven houses: one in each.
+Saravali 21 #83: in seven 1,2,3,4,5,6,7 & occ seven 1,2,3,4,5,6,7
+Saravali 21 #84: in seven 4,5,6,7,8,9,10 & occ seven 4,5,6,7,8,9,10
+Saravali 21 #85: in seven 7,8,9,10,11,12,1 & occ seven 7,8,9,10,11,12,1
+Saravali 21 #86: in seven 10,11,12,1,2,3,4 & occ seven 10,11,12,1,2,3,4
+Saravali 21 #87: in seven 2,3,4,5,6,7,8 & occ seven 2,3,4,5,6,7,8
+    | in seven 3,4,5,6,7,8,9 & occ seven 3,4,5,6,7,8,9
+    | in seven 5,6,7,8,9,10,11 & occ seven 5,6,7,8,9,10,11
+    | in seven 6,7,8,9,10,11,12 & occ seven 6,7,8,9,10,11,12
+    | in seven 8,9,10,11,12,1,2 & occ seven 8,9,10,11,12,1,2
+    | in seven 9,10,11,12,1,2,3 & occ seven 9,10,11,12,1,2,3
+    | in seven 11,12,1,2,3,4,5 & occ seven 11,12,1,2,3,4,5
+    | in seven 12,1,2,3,4,5,6 & occ seven 12,1,2,3,4,5,6
+# Each of the four houses holds its kind, and every planet of the kind is there.
+Saravali 21 #88: every X ben (in X 1,7) & every X mal-Ra-Ke (in X 4,10) & occ ben 1,7 & occ mal-Ra-Ke 4,10
+Saravali 21 #89: every X mal-Ra-Ke (in X 1,7) & every X ben (in X 4,10) & occ mal-Ra-Ke 1,7 & occ ben 4,10
+Saravali 21 #90: in seven 1,4,7,10 & occ seven 1,4,7,10
+# All in the panapharas, or all in the apoklimas.
+Saravali 21 #91: in seven 2,5,8,11 | in seven 3,6,9,12
+Saravali 21 #92: in seven 1,7
+Saravali 21 #93: in seven 4,10
+Saravali 21 #94: in seven 1,4 | in seven 4,7 | in seven 7,10 | in seven 10,1
+Saravali 21 #96: in seven 2,6,10 | in seven 3,7,11 | in seven 4,8,12
+Saravali 21 #97: in seven 1,3,5,7,9,11
+Saravali 21 #98: in seven 2,4,6,8,10,12
+Saravali 21 #99: in seven 1,2,3,4 & occ seven 1,2,3,4
+Saravali 21 #100: in seven 4,5,6,7 & occ seven 4,5,6,7
+Saravali 21 #101: in seven 7,8,9,10 & occ seven 7,8,9,10
+Saravali 21 #102: in seven 10,11,12,1 & occ seven 10,11,12,1
+Saravali 21 #103: every X ben (in X 1,4,7,10)
+Saravali 21 #104: every X mal-Ra-Ke (in X 1,4,7,10)
+# The chapter's note: with an Akriti or Dala yoga the Ashraya yoga gives way;
+# with an Ashraya yoga the Sankhya yoga does; Nau overrides Veena.
+Saravali 21 #105: sign seven 0,3,6,9 & !yoga #80 & !yoga #82
+Saravali 21 #106: sign seven 1,4,7,10 & !yoga #80 & !yoga #82
+Saravali 21 #107: sign seven 2,5,8,11 & !yoga #80 & !yoga #82
+Saravali 21 #108: nsigns seven 1 & !yoga #79
+Saravali 21 #109: nsigns seven 2 & !yoga #79
+Saravali 21 #110: nsigns seven 3 & !yoga #79
+Saravali 21 #111: nsigns seven 4 & !yoga #79
+Saravali 21 #112: nsigns seven 5 & !yoga #79
+Saravali 21 #113: nsigns seven 6 & !yoga #79
+Saravali 21 #114: nsigns seven 7 & !yoga #79 & !yoga #83
+
+# --- Saravali ch 32: the 9th house -------------------------------------------
+Saravali 32 #173: sees L9 9
+Saravali 32 #174: some X seven (strong X & in X 1,3,5 & asph X 9)
+Saravali 32 #197: in Ju 9 & asponly Ju L9
+Saravali 32 #198: in Ju 9 & asp Ju Su,Mo,Ma,Me,Ve,Sa
+Saravali 32 #199: some X ben (strong X & rules X 1,5,9 & !rules X 6,8,12 & in X 9)
+# An eclipsed planet is with a node, itself a malefic in the 9th.
+Saravali 32 #200: some X nine (in X 9 & (debil X / combust X / enemy X / is X mal)) & !casph ben 9 1
+Saravali 32 #201: some X mal (own X & in X 9 & casp ben X)
+# "Full": the bright Moon.
+Saravali 32 #202: in Mo 9 & bright & some X Ma,Sa,Me (same X,Mo & strong X)
+Saravali 32 #203: cexalt nine 9
+Saravali 32 #285: in Me 9 & cin nine 9 4
+Saravali 32 #286: cin nine-Me-Ju 9 1 & !in Me 9 & !in Ju 9
+
+# --- Saravali ch 34: other houses --------------------------------------------
+Saravali 34 #376: !casph seven 1 1
+Saravali 34 #377: casph seven 1 2
+Saravali 34 #378: asph seven 1
+Saravali 34 #379: in Me,Ju,Ve 1 | cin mal 1 1
+Saravali 34 #380: in Me,Ju,Ve 6,7,8 & every X Me,Ju,Ve (!cwith mal X & !casp mal X)
+Saravali 34 #382: sees Su,Sa,Ma 2
+Saravali 34 #383: in Su 2 & asp Su Ma / asp Su Sa / asp Su Me
+Saravali 34 #384: in Su 2 & asponly Su Sa
+Saravali 34 #386: in Mo 2 & dark & asp Mo Me
+Saravali 34 #388: in Mo 2 & asp Mo Ma | in Ju 2 & asp Ju Ve | in Ju 2 & asp Ju Me | in Ve 2 & asp Ve Me
+Saravali 34 #389: samenak L2,L1,L11 & in L2,L1,L11 1,2,5,9,11
+Saravali 34 #390: in L10,L6,L2 1,4,5,7,9,10 & link 10,9 & link 6,9 & link 2,9
+Saravali 34 #391: cin mal 3 1 & is L3 mal
+Saravali 34 #396: is L5 ben & some X ben (in X 5 & casp ben X)
+Saravali 34 #400: own Sa & in Sa 5 & asp Sa Mo | own Me & in Me 5 & asp Me Mo
+Saravali 34 #401: in Sa 5 & alone Sa & !casp nine Sa & @7 (sign Sa 0,7)
+Saravali 34 #402: hsign 5 4,9,10 & asph Ma 5 | in Su,Sa 5 & asph Ma 5
+Saravali 34 #406: same Mo,Su & in Mo 7 | in Mo 5 & jasp Mo Su
+Saravali 34 #408: is L5 mal & some X mal (in X 5 & strong X) & !casph ben 5 1
+    | !strong Ju & !strong L5 & !strong L7 & !strong L1
+Saravali 34 #423: in Su 12 & in Mo 6,8 | in Mo 12 & in Su 6,8
+Saravali 34 #424: in Sa 1 & in Ve 7 & gandanta Ve & !cin ben 5 1 & !casph ben 5 1
+Saravali 34 #425: cin mal 1 1 & cin mal 12 1 & cin mal 7 1 & in Mo 5 & dark
+Saravali 34 #428: in Mo 7 & same Mo,Ve / same Mo,Ju / same Mo,Me
+# "Ruling divisions of the 11th": the 11th's lord in the chart searched.
+Saravali 34 #429: sees Su 11
+Saravali 34 #430: sees Mo 11 / rules Mo 11
+Saravali 34 #431: sees Ma 11
+Saravali 34 #432: sees Me 11 / rules Me 11
+Saravali 34 #433: sees Ju 11 / rules Ju 11
+Saravali 34 #434: sees Ve 11 / rules Ve 11
+Saravali 34 #435: sees Sa 11 / rules Sa 11
+Saravali 34 #437: sees seven 11
+Saravali 34 #440: in Su 12 | in Mo 12 & dark | in Ma 12 & asp Ma Me | in Ju,Mo,Ve 12 & bright
+Saravali 34 #441: @3 (hsign 1 2,5) & in Mo 7
+Saravali 34 #442: hsign 1 6 & in Ve 12 & debil Ve & nav Ve 9,10 & in Su,Mo 7 & asp Su Sa & asp Mo Sa
+Saravali 34 #443: from Sa 2 Su & in Mo 10 & in Ma 7
+Saravali 34 #444: cfrom mal 2 Mo & cfrom mal 12 Mo & in Sa 7
+Saravali 34 #445: @9 (xchg Su Mo) | same Su,Mo
+Saravali 34 #447: cin mal 9 1 & cin mal 11 1 & cin mal 3 1 & cin mal 5 1
+    & !casph ben 9 1 & !casph ben 11 1 & !casph ben 3 1 & !casph ben 5 1
+Saravali 34 #448: in Sa 1 & in Ma 1,5,9 | in Sa,Mo 12 & dark
+
+# --- Saravali ch 37: Pancha Mahapurusha yogas -------------------------------
+# Own sign or exaltation in a kendra is strong already.
+Saravali 37 #138: in Ve 1,4,7,10 & own Ve / exalt Ve
+Saravali 37 #139: in Ma 1,4,7,10 & own Ma / exalt Ma
+Saravali 37 #140: in Sa 1,4,7,10 & own Sa / exalt Sa
+Saravali 37 #141: in Ju 1,4,7,10 & own Ju / exalt Ju
+Saravali 37 #142: in Me 1,4,7,10 & own Me / exalt Me
+
+# --- Garga Hora ch 1 ---------------------------------------------------------
+Garga 1 #3: is L1 mal & in L1 7 & in Ju,Su 8
+Garga 1 #14: in Ra 1 & in Mo 6 | in Ra,Mo 6
+Garga 1 #18: in Ra 1,8 & asp Mo Ra
+Garga 1 #19: in Ju,Ve 1,4,7,10 & !same Ju,Ve & in Su 12 & in Me 1
+Garga 1 #20: in Ju 1,4,5,7,9,10
+# Positional strength: Jupiter and Mercury in the 1st, Venus in the 4th.
+Garga 1 #21: in Ju 1 / in Me 1 / in Ve 4
+Garga 1 #24: in Su 6,11 & sign Su 0,4 & asp Su Mo / asp Su Ma / asp Su Ju
+Garga 1 #25: in Ra 1 & sign Ra 0,1,3 & casp ben Ra
+Garga 1 #28: in Ra 10 & own Ra & same Ra,Ma,Me,Ve
+Garga 1 #31: in Ma,Sa 2 & cin mal 2 3 & in Ra 3
+Garga 1 #32: in seven 1,2,7,12
+Garga 1 #39: sign Ma 0,7 & asph Ma 10 & cwith mal Me
+# Jupiter in Capricorn is debilitated; the Moon has no enemies.
+Garga 1 #50: sign Mo 9 & same Mo,Ju & asp Mo Sa
+Garga 1 #57–58: hsign 1 6 & sign Sa 6 & sign Ju 1 & sign Mo 2 & sign Ma 9 & sign Ve 4 & sign Me,Su 5
+Garga 1 #59: yoga #57–58
+Garga 1 #60: hsign 2 6 / hsign 1 6 / hsign 4 6 / hsign 7 6 / hsign 10 6 & csign mal-Sa 6
+Garga 1 #64–65: in Ju 1 & !yoga #63
+Garga 1 #66: sign Sa 3 & sign Ra 1
+Garga 1 #68: in Ma 8 & debil Su & in Su 5,9 & in Ju 9 & fast Ju
+Garga 1 #73: in Ve 1 & !casp nine Ve & in Mo 2 & in Ju 3
+Garga 1 #75: yoga #74
+Garga 1 #76: is L1 mal & in L1 1 & (is L4 mal & in L4 4 / is L7 mal & in L7 7 / is L10 mal & in L10 10)
+Garga 1 #77: yoga #76
+Garga 1 #78: sign Su 4 & csign mal 5 & is LRa Su,Ma,Sa
+Garga 6 #547: in Su,Mo,Ma,Me,Ju,Sa 5

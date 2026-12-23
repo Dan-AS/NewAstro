@@ -1,0 +1,18 @@
+[workspace]
+resolver = "2"
+members = ["crates/swisseph-sys", "crates/jyotish", "crates/places", "crates/app"]
+
+[workspace.package]
+version = "0.64.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+# winit with Android modifier keys reported (physical keyboard shortcuts);
+# see vendor/winit/PATCHED.md. smithay-clipboard (egui's Wayland clipboard)
+# receiving files dropped on the window; see vendor/smithay-clipboard/PATCHED.md.
+[patch.crates-io]
+winit = { path = "vendor/winit" }
+smithay-clipboard = { path = "vendor/smithay-clipboard" }

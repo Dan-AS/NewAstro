@@ -1,0 +1,88 @@
+[package]
+name = "newastro"
+description = "Vedic astrology desktop application"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+# The app is a library (shared by the desktop executable and the Android
+# build, which loads it as a shared library) plus a small executable.
+[lib]
+name = "newastro_app"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "newastro"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.36.2", default-features = false, features = ["default_fonts", "glow", "persistence"] }
+jyotish = { path = "../jyotish" }
+places = { path = "../places" }
+image = { version = "0.25", default-features = false, features = ["png"], optional = true }
+# PDF reports (File ▸ Print): font subsetting, compression and the date printed.
+ttf-parser = "0.25"
+miniz_oxide = "0.8"
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+eframe = { version = "0.36.2", default-features = false, features = ["wayland", "x11"] }
+# Files dropped on the window under Wayland (patched; see vendor/smithay-clipboard).
+smithay-clipboard = "0.7.3"
+
+# Windows: Direct3D 12 through wgpu (with OpenGL as the fallback), as OpenGL
+# alone fails on many Windows machines (VMs, Windows on ARM, basic drivers).
+[target.'cfg(windows)'.dependencies]
+eframe = { version = "0.36.2", default-features = false, features = ["wgpu"] }
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+# Accessibility (screen readers); eframe supports it on Android only with game-activity.
+eframe = { version = "0.36.2", default-features = false, features = ["accesskit"] }
+rfd = "0.17.2"
+# Reading birth data from the clipboard (egui only receives pasted text).
+arboard = { version = "3.6", default-features = false }
+
+[target.'cfg(target_os = "android")'.dependencies]
+eframe = { version = "0.36.2", default-features = false, features = ["android-native-activity"] }
+winit = { version = "0.30", features = ["android-native-activity"] }
+# Asking Android for its status bar height.
+jni = "0.21"
+
+# Android packaging (cargo-apk).
+[package.metadata.android]
+package = "com.github.dan_as.newastro"
+build_targets = ["aarch64-linux-android"]
+
+# The Swiss Ephemeris files, copied to app storage on first start.
+assets = "../../ephe"
+# Launcher icon (res/mipmap-*/ic_launcher.png, from assets/icon).
+resources = "res"
+
+[package.metadata.android.sdk]
+min_sdk_version = 26
+target_sdk_version = 34
+
+[package.metadata.android.application]
+label = "NewAstro"
+icon = "@mipmap/ic_launcher"
+
+# The app handles every configuration change itself (egui just redraws at the
+# new size). Without this, rotating a tablet (which also changes screenLayout,
+# e.g. xlarge → large long) makes Android destroy and recreate the activity,
+# and NativeActivity hangs in onDestroy until the system kills the app.
+[package.metadata.android.application.activity]
+config_changes = "orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection|mcc|mnc|touchscreen|colorMode"
+
+# Charts are kept in Documents/NewAstro: "All files access" on Android 11+,
+# the storage permission on 8–9 (10 keeps them in the app's own storage).
+[[package.metadata.android.uses_permission]]
+name = "android.permission.MANAGE_EXTERNAL_STORAGE"
+
+[[package.metadata.android.uses_permission]]
+name = "android.permission.WRITE_EXTERNAL_STORAGE"
+max_sdk_version = 28
+
+[features]
+# Development aid: `NEWASTRO_SCREENSHOT=out.png cargo run -p newastro --features screenshot`
+# renders a few frames, saves a PNG of the window and exits.
+screenshot = ["dep:image"]

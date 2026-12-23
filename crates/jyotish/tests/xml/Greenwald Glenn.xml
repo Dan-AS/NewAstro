@@ -1,0 +1,44 @@
+<!DOCTYPE BirthData>
+<BirthData>
+  <BirthInfo>
+    <FirstName>Glenn</FirstName>
+    <LastName>Greenwald</LastName>
+    <Sounds></Sounds>
+    <Gender>0</Gender>
+    <BirthDate>2439555.7084491</BirthDate>
+    <Longitude>74.0061111</Longitude>
+    <Latitude>40.7141667</Latitude>
+    <TimeZone>5.0000000</TimeZone>
+    <DST>0.0000000</DST>
+    <City>New York</City>
+    <State>New York</State>
+    <Country>USA</Country>
+    <BDLookupMode>A</BDLookupMode>
+    <RoddenRating>2</RoddenRating>
+  </BirthInfo>
+  <Events>
+  </Events>
+  <DetailedNotes>rectified 10 seconds ahead, putting D10 lagna in Pisces, where it sits with Ketu and Jupiter. Much better fit for his profession and life.
+
+husband died on May 9th 2023, his birthday was on May 10th.</DetailedNotes>
+  <BirthdataPicklist/>
+  <AnimatedPicklist/>
+  <MuhurtaPicklist/>
+  <FamilyInfo>
+    <GrandFather></GrandFather>
+    <Father></Father>
+    <Mother></Mother>
+    <Caste></Caste>
+    <Gotra></Gotra>
+    <Address1></Address1>
+    <Address2></Address2>
+    <Address3></Address3>
+    <Email></Email>
+    <Phone></Phone>
+    <Tags></Tags>
+    <Unused1></Unused1>
+    <Unused2></Unused2>
+    <Unused3></Unused3>
+  </FamilyInfo>
+  <MuhurtaSessions/>
+</BirthData>

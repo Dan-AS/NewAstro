@@ -1,0 +1,36 @@
+Name 	
+Adams, Abigail 	Gender: F
+Birthname 	Abigail Smith
+born on 	11 November 1744 Jul.Cal. (22 Nov 1744 greg.)
+Place 	Weymouth, Massachusetts, 42n13, 70w56
+Timezone 	LMT m70w56 (is local mean time)
+Data source 	
+Date w/o time 	
+Rodden Rating X
+Collector: Astrodienst
+Astrology data 	s_su.18.svg s_sagcol.18.svg 00°48' s_mo.18.svg s_cancol.18.svg or s_gemcol.18.svg
+
+---
+Name 	
+Cradock, Joseph 	Gender: M
+born on 	9 January 1741 Jul.Cal. (20 Jan 1741 greg.) at 23:59 (= 11:59 PM )
+Place 	Leicester, England, 52n38, 1w05
+Timezone 	LMT m1w05 (is local mean time)
+Data source 	
+Accuracy in question 	
+Rodden Rating C
+Collector: Scholfield
+Astrology data 	s_su.18.svg s_aqucol.18.svg 01°08' s_mo.18.svg s_piscol.18.svg 19°43 Asc.s_libcol.18.svg 20°54'
+
+---
+Name 	
+Elizabeth, Princess (1740) 	Gender: F
+Birthname 	Elizabeth Caroline
+born on 	30 December 1740 Jul.Cal. (10 Jan 1741 greg.) at 07:30 (= 07:30 AM )
+Place 	London, England, 51n30, 0w10
+Timezone 	LMT m0w10 (is local mean time)
+Data source 	
+News report 	
+Rodden Rating A
+Collector: Scholfield
+Astrology data 	s_su.18.svg s_capcol.18.svg 20°15' s_mo.18.svg s_libcol.18.svg 22°18 Asc.s_capcol.18.svg 09°01'

@@ -1,0 +1,9 @@
+[package]
+name = "jyotish"
+description = "Vedic astrology calculations (based on P.V.R. Narasimha Rao, 'Vedic Astrology: An Integrated Approach') on top of the Swiss Ephemeris"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+swisseph-sys = { path = "../swisseph-sys" }

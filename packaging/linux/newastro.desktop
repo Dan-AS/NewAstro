@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=NewAstro
+Comment=Vedic astrology charts and calculations
+Exec=newastro %F
+Icon=newastro
+Terminal=false
+Categories=Science;Astronomy;
+StartupWMClass=newastro

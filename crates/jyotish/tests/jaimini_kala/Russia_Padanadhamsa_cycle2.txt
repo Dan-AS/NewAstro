@@ -1,0 +1,58 @@
+Russia 1917                                                                          Dashas
+
+Dasha System Padanadhamsa (As) Dasha calculation method:by degree
+Cap-Cap        Fri 6 Nov 2020 05:40           Vir-Pis         Sun 7 May 2056 08:00
+Cap-Sag        Sat 6 Nov 2021 11:29           Vir-Aqu         Fri 6 Oct 2056 12:26
+Cap-Sco        Sun 6 Nov 2022 17:17           Vir-Cap         Wed 7 Mar 2057 16:51
+Cap-Lib        Mon 6 Nov 2023 23:06           Vir-Sag         Mon 6 Aug 2057 21:16
+Cap-Vir        Wed 6 Nov 2024 04:55           Vir-Sco         Sun 6 Jan 2058 01:42
+Cap-Leo        Thu 6 Nov 2025 10:44           Vir-Lib         Fri 7 Jun 2058 06:07
+Cap-Can        Fri 6 Nov 2026 16:32           Leo-Leo         Wed 6 Nov 2058 10:32
+Cap-Gem        Sat 6 Nov 2027 22:21           Leo-Can         Thu 7 Aug 2059 08:54
+Cap-Tau        Mon 6 Nov 2028 04:10           Leo-Gem         Fri 7 May 2060 07:15
+Cap-Ari        Tue 6 Nov 2029 09:59           Leo-Tau         Sat 5 Feb 2061 05:37
+Cap-Pis        Wed 6 Nov 2030 15:47           Leo-Ari         Sun 6 Nov 2061 03:59
+Cap-Aqu        Thu 6 Nov 2031 21:36           Leo-Pis         Mon 7 Aug 2062 02:20
+Sag-Sag        Sat 6 Nov 2032 03:25           Leo-Aqu         Tue 8 May 2063 00:42
+Sag-Sco        Sat 7 May 2033 18:19           Leo-Cap         Tue 5 Feb 2064 23:03
+Sag-Lib        Sun 6 Nov 2033 09:14           Leo-Sag         Wed 5 Nov 2064 21:25
+Sag-Vir        Mon 8 May 2034 00:08           Leo-Sco         Thu 6 Aug 2065 19:46
+Sag-Leo        Mon 6 Nov 2034 15:02           Leo-Lib         Fri 7 May 2066 18:08
+Sag-Can        Tue 8 May 2035 05:57           Leo-Vir         Sat 5 Feb 2067 16:29
+Sag-Gem        Tue 6 Nov 2035 20:51           Can-Can         Sun 6 Nov 2067 14:51
+Sag-Tau        Wed 7 May 2036 11:45           Can-Gem         Mon 7 May 2068 05:45
+Sag-Ari        Thu 6 Nov 2036 02:40           Can-Tau         Mon 5 Nov 2068 20:40
+Sag-Pis        Thu 7 May 2037 17:34           Can-Ari         Tue 7 May 2069 11:34
+Sag-Aqu        Fri 6 Nov 2037 08:29           Can-Pis         Wed 6 Nov 2069 02:29
+Sag-Cap        Fri 7 May 2038 23:23           Can-Aqu         Wed 7 May 2070 17:23
+Sco-Sco        Sat 6 Nov 2038 14:17           Can-Cap         Thu 6 Nov 2070 08:17
+Sco-Lib        Sun 8 May 2039 05:12           Can-Sag         Thu 7 May 2071 23:12
+Sco-Vir        Sun 6 Nov 2039 20:06           Can-Sco         Fri 6 Nov 2071 14:06
+Sco-Leo        Mon 7 May 2040 11:00           Can-Lib         Sat 7 May 2072 05:00
+Sco-Can        Tue 6 Nov 2040 01:55           Can-Vir         Sat 5 Nov 2072 19:55
+Sco-Gem        Tue 7 May 2041 16:49           Can-Leo         Sun 7 May 2073 10:49
+Sco-Tau        Wed 6 Nov 2041 07:44           Gem-Gem         Mon 6 Nov 2073 01:44
+Sco-Ari        Wed 7 May 2042 22:38           Gem-Tau         Tue 6 Nov 2074 07:32
+Sco-Pis        Thu 6 Nov 2042 13:32           Gem-Ari         Wed 6 Nov 2075 13:21
+Sco-Aqu        Fri 8 May 2043 04:27           Gem-Pis         Thu 5 Nov 2076 19:10
+Sco-Cap        Fri 6 Nov 2043 19:21           Gem-Aqu         Sat 6 Nov 2077 00:59
+Sco-Sag        Sat 7 May 2044 10:15           Gem-Cap         Sun 6 Nov 2078 06:47
+Lib-Lib        Sun 6 Nov 2044 01:10           Gem-Sag         Mon 6 Nov 2079 12:36
+Lib-Vir        Sun 6 Aug 2045 23:31           Gem-Sco         Tue 5 Nov 2080 18:25
+Lib-Leo        Mon 7 May 2046 21:53           Gem-Lib         Thu 6 Nov 2081 00:14
+Lib-Can        Tue 5 Feb 2047 20:14           Gem-Vir         Fri 6 Nov 2082 06:02
+Lib-Gem        Wed 6 Nov 2047 18:36           Gem-Leo         Sat 6 Nov 2083 11:51
+Lib-Tau        Thu 6 Aug 2048 16:58           Gem-Can         Sun 5 Nov 2084 17:40
+Lib-Ari        Fri 7 May 2049 15:19           Tau-Tau         Mon 5 Nov 2085 23:29
+Lib-Pis        Sat 5 Feb 2050 13:41           Tau-Ari         Wed 6 Nov 2086 05:17
+Lib-Aqu        Sun 6 Nov 2050 12:02           Tau-Pis         Thu 6 Nov 2087 11:06
+Lib-Cap        Mon 7 Aug 2051 10:24           Tau-Aqu         Fri 5 Nov 2088 16:55
+Lib-Sag        Tue 7 May 2052 08:45           Tau-Cap         Sat 5 Nov 2089 22:44
+Lib-Sco        Wed 5 Feb 2053 07:07           Tau-Sag         Mon 6 Nov 2090 04:32
+Vir-Vir        Thu 6 Nov 2053 05:29           Tau-Sco         Tue 6 Nov 2091 10:21
+Vir-Leo        Tue 7 Apr 2054 09:54           Tau-Lib         Wed 5 Nov 2092 16:10
+Vir-Can        Sun 6 Sep 2054 14:19           Tau-Vir         Thu 5 Nov 2093 21:59
+Vir-Gem        Fri 5 Feb 2055 18:44           Tau-Leo         Sat 6 Nov 2094 03:47
+Vir-Tau        Wed 7 Jul 2055 23:10           Tau-Can         Sun 6 Nov 2095 09:36
+Vir-Ari        Tue 7 Dec 2055 03:35           Tau-Gem         Mon 5 Nov 2096 15:25
+

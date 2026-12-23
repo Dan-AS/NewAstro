@@ -1,0 +1,179 @@
+Blair D-5
+Lagna                   28 Vi 18' 05.23"   Chit      2    Vi   Vi
+Sun - MK                20 Ge 49' 49.71"   Puna      1    Ge   Ar
+Moon - DK                1 Cp 25' 33.97"   USha      2    Cp   Cp
+Mars - BK               21 Vi 14' 08.02"   Hast      4    Vi   Cn
+Mercury - GK            15 Ar 53' 59.28"   Bhar      1    Ar   Le
+Jupiter - AK            29 Ta 57' 51.87"   Mrig      2    Ta   Vi
+Venus - PiK             19 Cp 04' 27.00"   Srav      3    Cp   Ge
+Saturn (R) - AmK        25 Sc 41' 45.96"   Jye       3    Sc   Aq
+Rahu - PK               11 Pi 11' 56.66"   UBha      3    Pi   Li
+Ketu                    11 Pi 11' 56.66"   UBha      3    Pi   Li
+Uranus                  20 Ge 22' 09.51"   Puna      1    Ge   Ar
+Neptune (R)             23 Sc 27' 42.15"   Jye       3    Sc   Aq
+Pluto                   17 Sc 57' 22.01"   Jye       1    Sc   Sg
+
+Blair D-6
+Lagna                        9 Sg 57' 42.28"   Mool      3    Sg   Ge
+Sun - MK                    12 Le 59' 47.66"   Magh      4    Le   Cn
+Moon - AmK                  19 Cp 42' 40.77"   Srav      3    Cp   Ge
+Mars - DK                    1 Sg 28' 57.62"   Mool      1    Sg   Ar
+Mercury - BK                19 Ar 04' 47.13"   Bhar      2    Ar   Vi
+Jupiter - PK                 5 Sc 57' 26.24"   Anu       1    Sc   Le
+Venus - PiK                 10 Aq 53' 20.40"   Sata      2    Aq   Cp
+Saturn (R) - AK             24 Pi 50' 07.15"   Reva      3    Pi   Aq
+Rahu - GK                   25 Sg 26' 19.99"   PSha      4    Sg   Sc
+Ketu                        25 Sg 26' 19.99"   PSha      4    Sg   Sc
+Uranus                      12 Le 26' 35.41"   Magh      4    Le   Cn
+Neptune (R)                 22 Pi 09' 14.58"   Reva      2    Pi   Cp
+Pluto                       15 Pi 32' 50.41"   UBha      4    Pi   Sc
+
+Blair D-8
+Lagna                        3 Pi 16' 56.37"   PBha      4    Pi   Cn
+Sun - AK                    27 Vi 19' 43.54"   Chit      2    Vi   Vi
+Moon - AmK                  26 Le 16' 54.35"   PPha      4    Le   Sc
+Mars - PK                   21 Aq 58' 36.82"   PBha      1    Aq   Ar
+Mercury - BK                25 Ar 26' 22.84"   Bhar      4    Ar   Sc
+Jupiter - GK                17 Cp 56' 34.99"   Srav      3    Cp   Ge
+Venus - MK                  24 Cp 31' 07.21"   Dhan      1    Cp   Le
+Saturn (R) - PiK            23 Pi 06' 49.53"   Reva      2    Pi   Cp
+Rahu - DK                   23 Cn 55' 06.66"   Asre      3    Cn   Aq
+Ketu                        23 Cn 55' 06.66"   Asre      3    Cn   Aq
+Uranus                      26 Cp 35' 27.21"   Dhan      1    Cp   Le
+Neptune (R)                 19 Pi 32' 19.44"   Reva      1    Pi   Sg
+Pluto                       10 Sc 43' 47.21"   Anu       3    Sc   Li
+
+Blair D-11
+Lagna                        8 Cn 15' 47.51"    Push      2    Cn   Vi
+Sun - DK                     3 Sg 49' 37.37"    Mool      2    Sg   Ta
+Moon - MK                   21 Cp 08' 14.74"    Srav      4    Cp   Cn
+Mars - BK                   22 Ge 43' 05.63"    Puna      1    Ge   Ar
+Mercury - GK                 4 Ta 58' 46.41"    Krit      3    Ta   Aq
+Jupiter - PK                 5 Ta 55' 18.11"    Krit      3    Ta   Aq
+Venus - AK                  29 Sg 57' 47.41"    USha      1    Sg   Sg
+Saturn (R) - PiK            20 Vi 31' 53.11"    Hast      4    Vi   Cn
+Rahu - AmK                   6 Sg 38' 16.66"    Mool      2    Sg   Ta
+Ketu                         6 Ge 38' 16.66"    Mrig      4    Ge   Sc
+Uranus                       2 Li 48' 44.91"    Chit      3    Li   Li
+Neptune (R)                 15 Vi 36' 56.72"    Hast      2    Vi   Ta
+Pluto                        3 Sc 30' 12.42"    Anu       1    Sc   Le
+
+Merkel D-5
+Lagna                   20 Cp 38' 38.29"   Srav      4    Cp   Cn
+Sun - MK                 6 Ta 39' 22.27"   Krit      3    Ta   Aq
+Moon - DK               20 Cp 51' 49.38"   Srav      4    Cp   Cn
+Mars (R) - BK           16 Ar 44' 49.34"   Bhar      2    Ar   Vi
+Mercury - GK            20 Sg 19' 37.51"   PSha      3    Sg   Li
+Jupiter - AK             4 Ge 55' 08.40"   Mrig      4    Ge   Sc
+Venus - PiK             28 Aq 46' 48.00"   PBha      3    Aq   Ge
+Saturn - AmK            17 Aq 34' 55.21"   Sata      4    Aq   Pi
+Rahu - PK               15 Ge 16' 54.82"   Ardr      3    Ge   Aq
+Ketu                    15 Ge 16' 54.82"   Ardr      3    Ge   Aq
+Uranus                   1 Ta 02' 24.52"   Krit      2    Ta   Cp
+Neptune                  0 Ar 29' 59.66"   Aswi      1    Ar   Ar
+Pluto                    2 Ar 25' 23.35"   Aswi      1    Ar   Ar
+
+Merkel D-6
+Lagna                       12 Aq 46' 21.95"   Sata      2    Aq   Cp
+Sun - MK                     7 Li 59' 14.72"   Swat      1    Li   Sg
+Moon - AmK                  13 Aq 02' 11.26"   Sata      2    Aq   Cp
+Mars (R) - DK               20 Ar 05' 47.21"   Bhar      3    Ar   Li
+Mercury - BK                 6 Cn 23' 33.01"   Push      1    Cn   Le
+Jupiter - PK                23 Cn 54' 10.08"   Asre      3    Cn   Aq
+Venus - PiK                 10 Ge 32' 09.60"   Ardr      2    Ge   Cp
+Saturn - AK                 27 Ta 05' 54.25"   Mrig      2    Ta   Vi
+Rahu - GK                    6 Le 20' 17.78"   Magh      2    Le   Ta
+Ketu                         6 Le 20' 17.78"   Magh      2    Le   Ta
+Uranus                       1 Li 14' 53.42"   Chit      3    Li   Li
+Neptune                      0 Ar 35' 59.59"   Aswi      1    Ar   Ar
+Pluto                        2 Ar 54' 28.02"   Aswi      1    Ar   Ar
+
+Merkel D-8
+Lagna                       27 Ta 01' 49.27"   Mrig      2    Ta   Vi
+Sun - AK                    10 Ar 38' 59.63"   Aswi      4    Ar   Cn
+Moon - AmK                  27 Vi 22' 55.01"   Chit      2    Vi   Vi
+Mars (R) - PK               26 Le 47' 42.94"   UPha      1    Le   Sg
+Mercury - BK                 8 Sg 31' 24.01"   Mool      3    Sg   Ge
+Jupiter - GK                 1 Cp 52' 13.43"   USha      2    Cp   Cp
+Venus - MK                   4 Pi 02' 52.80"   UBha      1    Pi   Le
+Saturn - PiK                16 Ge 07' 52.33"   Ardr      3    Ge   Aq
+Rahu - DK                   18 Cp 27' 03.71"   Srav      3    Cp   Ge
+Ketu                        18 Cp 27' 03.71"   Srav      3    Cp   Ge
+Uranus                       1 Ar 39' 51.23"   Aswi      1    Ar   Ar
+Neptune                      0 Ar 47' 59.45"   Aswi      1    Ar   Ar
+Pluto                        3 Sg 52' 37.35"   Mool      2    Sg   Ta
+
+Merkel D-11
+Lagna                        3 Ta 25' 00.24"    Krit      3    Ta   Aq
+Sun - DK                    14 Cp 38' 36.99"    Srav      2    Cp   Ta
+Moon - MK                    3 Pi 54' 00.65"    UBha      1    Pi   Le
+Mars (R) - BK                6 Vi 50' 36.55"    UPha      4    Vi   Pi
+Mercury - GK                26 Cn 43' 10.51"    Asre      4    Cn   Pi
+Jupiter - PK                28 Le 49' 18.47"    UPha      1    Le   Sg
+Venus - AK                   9 Ar 18' 57.60"    Aswi      3    Ar   Ge
+Saturn - PiK                14 Cp 40' 49.46"    Srav      2    Cp   Ta
+Rahu - AmK                  21 Pi 37' 12.60"    Reva      2    Pi   Cp
+Ketu                        21 Vi 37' 12.60"    Hast      4    Vi   Cn
+Uranus                       2 Cp 17' 17.94"    USha      2    Cp   Cp
+Neptune                      1 Li 05' 59.24"    Chit      3    Li   Li
+Pluto                        5 Sg 19' 51.36"    Mool      2    Sg   Ta
+
+Parton D-5
+Lagna                   18 Ge 03' 18.65"   Ardr      4    Ge   Pi
+Sun - MK                 1 Vi 40' 46.64"   UPha      2    Vi   Cp
+Moon - DK                9 Aq 20' 14.30"   Sata      1    Aq   Sg
+Mars (R) - BK           18 Li 56' 13.06"   Swat      4    Li   Pi
+Mercury - GK            22 Ge 00' 35.15"   Puna      1    Ge   Ar
+Jupiter - AK            17 Ar 29' 33.80"   Bhar      2    Ar   Vi
+Venus - PiK             16 Ta 41' 23.03"   Rohi      3    Ta   Ge
+Saturn (R) - AmK        18 Li 27' 40.82"   Swat      4    Li   Pi
+Rahu - PK               26 Ar 49' 07.38"   Krit      1    Ar   Sg
+Ketu                    26 Ar 49' 07.38"   Krit      1    Ar   Sg
+Uranus (R)              13 Cp 39' 46.27"   Srav      2    Cp   Ta
+Neptune (R)             17 Pi 27' 52.81"   Reva      1    Pi   Sg
+Pluto (R)               28 Pi 57' 43.57"   Reva      4    Pi   Pi
+
+Parton D-6
+Lagna                        9 Le 39' 58.38"   Magh      3    Le   Ge
+Sun - MK                     8 Sc 00' 55.97"   Anu       2    Sc   Vi
+Moon - AmK                  17 Ta 12' 17.15"   Rohi      3    Ta   Ge
+Mars (R) - DK               16 Vi 43' 27.68"   Hast      3    Vi   Ge
+Mercury - BK                14 Le 24' 42.18"   PPha      1    Le   Le
+Jupiter - PK                20 Ar 59' 28.56"   Bhar      3    Ar   Li
+Venus - PiK                 20 Li 01' 39.63"   Visa      1    Li   Ar
+Saturn (R) - AK             16 Vi 09' 12.99"   Hast      2    Vi   Ta
+Rahu - GK                    2 Ta 10' 56.85"   Krit      2    Ta   Cp
+Ketu                         2 Ta 10' 56.85"   Krit      2    Ta   Cp
+Uranus (R)                   4 Aq 23' 43.53"   Dhan      4    Aq   Sc
+Neptune (R)                  2 Cp 57' 27.38"   USha      2    Cp   Cp
+Pluto (R)                   16 Cp 45' 16.29"   Srav      3    Cp   Ge
+
+Parton D-8
+Lagna                       22 Ta 53' 17.84"   Rohi      4    Ta   Cn
+Sun - AK                    20 Ta 41' 14.62"   Rohi      4    Ta   Cn
+Moon - AmK                   2 Aq 56' 22.87"   Dhan      3    Aq   Li
+Mars (R) - PK               12 Pi 17' 56.90"   UBha      3    Pi   Li
+Mercury - BK                29 Cp 12' 56.24"   Dhan      2    Cp   Vi
+Jupiter - GK                27 Ar 59' 18.08"   Krit      1    Ar   Sg
+Venus - MK                  26 Ar 42' 12.84"   Krit      1    Ar   Sg
+Saturn (R) - PiK            11 Pi 32' 17.32"   UBha      3    Pi   Li
+Rahu - DK                   12 Vi 54' 35.81"   Hast      1    Vi   Ar
+Ketu                        12 Vi 54' 35.81"   Hast      1    Vi   Ar
+Uranus (R)                  15 Ta 51' 38.04"   Rohi      2    Ta   Ta
+Neptune (R)                  3 Sg 56' 36.50"   Mool      2    Sg   Ta
+Pluto (R)                   22 Le 20' 21.71"   PPha      3    Le   Li
+
+Parton D-11
+Lagna                       27 Cn 43' 17.03"    Asre      4    Cn   Pi
+Sun - DK                     9 Vi 41' 42.61"    UPha      4    Vi   Pi
+Moon - MK                   26 Aq 32' 31.45"    PBha      2    Aq   Ta
+Mars (R) - BK                5 Sg 39' 40.74"    Mool      2    Sg   Ta
+Mercury - GK                 6 Ar 25' 17.34"    Aswi      2    Ar   Ta
+Jupiter - PK                 8 Sc 29' 02.36"    Anu       2    Sc   Vi
+Venus - AK                   6 Le 43' 02.66"    Magh      3    Le   Ge
+Saturn (R) - PiK             4 Sg 36' 53.81"    Mool      2    Sg   Ta
+Rahu - AmK                  29 Pi 00' 04.23"    Reva      4    Pi   Pi
+Ketu                        29 Vi 00' 04.23"    Chit      2    Vi   Vi
+Uranus (R)                  18 Li 03' 29.80"    Swat      4    Li   Pi
+Neptune (R)                 20 Ar 25' 20.19"    Bhar      3    Ar   Li
+Pluto (R)                   15 Cn 42' 59.86"    Push      4    Cn   Sc
