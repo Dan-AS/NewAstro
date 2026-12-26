@@ -70,6 +70,7 @@ JH runs on a Swiss Ephemeris 2.00-era library. NewAstro bundles Swiss Ephemeris
 | Sign Change: Mars and Jupiter entering Taurus and Gemini | 3 of 4 to the second, Mars→Gemini 1 s (JH's crossing ~0.8 s later); Jupiter→Gemini given as 05:12:22, ours 05:15:22 (likely typo) | — |
 | Planet Return: Blair's Mars, 05/07/2026 03:47:08 and 14/06/2028 02:56:06 | both to the second | — |
 | Ashtakavarga: SAV, lagna BAV and 7 planet BAVs (`Ashtakavarga_ref_blair.png`) | all 108 values | — |
+| Ashtakavarga of the 2026 TP and Varshaphala charts, D-1 (`TP_Varsha_Check/Blair2026_*.png`) | all 216 values | — |
 
 ## Open items
 

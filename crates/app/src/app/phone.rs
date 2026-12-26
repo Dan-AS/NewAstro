@@ -61,7 +61,7 @@ impl Default for PhoneState {
             swipe_from: None,
             no_swipe: Vec::new(),
             table_opts: TableOptions::compact(),
-            av: crate::tools::AshtakavargaTool { open: false, varga: 1 },
+            av: Default::default(),
             western: false,
             western_grid: false,
             wheel_zoom: 1.0,

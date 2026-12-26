@@ -744,9 +744,9 @@ pub struct NewAstroApp {
     recent: Vec<PathBuf>,
     table_opts: TableOptions,
     av_tool: AshtakavargaTool,
-    shadbala_open: bool,
-    vimsopaka_open: bool,
-    bhavabala_open: bool,
+    shadbala_tool: crate::tools::ShadbalaTool,
+    vimsopaka_tool: crate::tools::VimsopakaTool,
+    bhavabala_tool: crate::tools::ShadbalaTool,
     time_tool: TimeTool,
     sign_change: crate::tools::SignChangeTool,
     planet_return: crate::tools::PlanetReturnTool,
@@ -946,10 +946,10 @@ impl NewAstroApp {
             panel_layout,
             recent: storage.and_then(|st| st.get_string(PREF_RECENT)).map(|s| recent_from_pref(&s)).unwrap_or_default(),
             table_opts,
-            av_tool: AshtakavargaTool { open: false, varga: 1 },
-            shadbala_open: false,
-            vimsopaka_open: false,
-            bhavabala_open: false,
+            av_tool: Default::default(),
+            shadbala_tool: Default::default(),
+            vimsopaka_tool: Default::default(),
+            bhavabala_tool: Default::default(),
             time_tool: TimeTool::default(),
             sign_change: Default::default(),
             planet_return: Default::default(),
@@ -1971,17 +1971,17 @@ impl NewAstroApp {
     /// Open tool `k` of [`TOOLS`].
     fn open_tool(&mut self, k: usize) {
         match k {
-            0 => self.shadbala_open = true,
+            0 => self.shadbala_tool.open = true,
             1 => self.yogas.open_natal(),
             2 => self.av_tool.open = true,
-            3 => self.vimsopaka_open = true,
+            3 => self.vimsopaka_tool.open = true,
             4 => self.sahams.open = true,
             5 => self.deities.open = true,
             6 => self.avasthas.open = true,
             7 => self.upagrahas.open = true,
             8 => self.nakshatra_table.open = true,
             9 => self.panchanga.open = true,
-            10 => self.bhavabala_open = true,
+            10 => self.bhavabala_tool.open = true,
             // The Western page's aspect table, expanded (its "Expand").
             _ => self.aspects_open = true,
         }
@@ -2347,22 +2347,25 @@ impl NewAstroApp {
         }
         let mut yuddha_changed = false;
         if let Some(tab) = self.tabs.get(self.current) {
+            let (tp_year, varsha_year) = (tab.doc.tp_year, tab.doc.varsha_year);
             if self.av_tool.open {
-                crate::tools::ashtakavarga_window(ctx, &mut self.av_tool, &tab.doc.chart);
+                crate::tools::ashtakavarga_window(ctx, &mut self.av_tool, &tab.doc.chart, tp_year, varsha_year);
             }
-            if self.shadbala_open {
+            if self.shadbala_tool.open {
                 yuddha_changed = crate::tools::shadbala_window(
                     ctx,
-                    &mut self.shadbala_open,
-                    &tab.doc.shadbala,
+                    &mut self.shadbala_tool,
+                    &tab.doc.chart,
+                    tp_year,
+                    varsha_year,
                     &mut self.settings.shadbala2_yuddha,
                 );
             }
-            if self.bhavabala_open {
-                crate::tools::bhavabala_window(ctx, &mut self.bhavabala_open, &tab.doc.chart, &tab.doc.shadbala);
+            if self.bhavabala_tool.open {
+                crate::tools::bhavabala_window(ctx, &mut self.bhavabala_tool, &tab.doc.chart, tp_year, varsha_year);
             }
-            if self.vimsopaka_open {
-                crate::tools::vimsopaka_window(ctx, &mut self.vimsopaka_open, &tab.doc.chart);
+            if self.vimsopaka_tool.open {
+                crate::tools::vimsopaka_window(ctx, &mut self.vimsopaka_tool, &tab.doc.chart, tp_year, varsha_year);
             }
             if self.sign_change.open {
                 crate::tools::sign_change_window(ctx, &mut self.sign_change, &tab.doc.chart);
@@ -2441,10 +2444,9 @@ impl NewAstroApp {
             }
         }
         if self.yogas.open {
-            if let Some(tab) = self.tabs.get_mut(self.current) {
-                let source = tab.doc.refresh(self.yogas.source);
-                let note = tab.doc.source_note(source);
-                crate::tools::yogas_window(ctx, &mut self.yogas, &tab.doc.of(source).chart, &note);
+            if let Some(tab) = self.tabs.get(self.current) {
+                let (tp_year, varsha_year) = (tab.doc.tp_year, tab.doc.varsha_year);
+                crate::tools::yogas_window(ctx, &mut self.yogas, &tab.doc.chart, tp_year, varsha_year);
             }
         }
         if self.nakshatra_table.open {
@@ -2868,9 +2870,9 @@ impl NewAstroApp {
             (self.shortcuts_open, "Keyboard Shortcuts"),
             (self.error.is_some(), "Error"),
             (self.av_tool.open, "Ashtakavarga"),
-            (self.shadbala_open, "Shadbala"),
-            (self.vimsopaka_open, "Vimsopaka Bala"),
-            (self.bhavabala_open, "Bhava Bala"),
+            (self.shadbala_tool.open, "Shadbala"),
+            (self.vimsopaka_tool.open, "Vimsopaka Bala"),
+            (self.bhavabala_tool.open, "Bhava Bala"),
             (self.time_tool.open, "Time Change"),
             (self.sign_change.open, "Sign Change"),
             (self.planet_return.open, "Planet Return"),
@@ -2926,9 +2928,9 @@ impl NewAstroApp {
             Some("Keyboard Shortcuts") => self.shortcuts_open = false,
             Some("Error") => self.error = None,
             Some("Ashtakavarga") => self.av_tool.open = false,
-            Some("Shadbala") => self.shadbala_open = false,
-            Some("Vimsopaka Bala") => self.vimsopaka_open = false,
-            Some("Bhava Bala") => self.bhavabala_open = false,
+            Some("Shadbala") => self.shadbala_tool.open = false,
+            Some("Vimsopaka Bala") => self.vimsopaka_tool.open = false,
+            Some("Bhava Bala") => self.bhavabala_tool.open = false,
             Some("Time Change") => self.time_tool.open = false,
             Some("Sign Change") => self.sign_change.open = false,
             Some("Planet Return") => self.planet_return.open = false,

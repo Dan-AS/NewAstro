@@ -389,9 +389,9 @@ pub(super) fn after_charts(app: &mut NewAstroApp) {
     }
     if let Ok(t) = std::env::var("NEWASTRO_TOOLS") {
         app.av_tool.open = t.split(',').any(|x| x == "av");
-        app.shadbala_open = t.contains("sb");
-        app.vimsopaka_open = t.contains("vb");
-        app.bhavabala_open = t.contains("bhava");
+        app.shadbala_tool.open = t.contains("sb");
+        app.vimsopaka_tool.open = t.contains("vb");
+        app.bhavabala_tool.open = t.contains("bhava");
         app.panchanga.open = t.contains("pan");
         app.shortcuts_open = t.contains("keys");
         app.time_tool.open = t.contains("time");
@@ -464,6 +464,22 @@ pub(super) fn after_charts(app: &mut NewAstroApp) {
                     app.nakshatra_table.from = jyotish::chart::Body::Planet(p);
                 }
             }
+        }
+        // `NEWASTRO_TOOLS_CHART=tp` or `varsha` shows the annual chart in
+        // Ashtakavarga, Shadbala, Bhava Bala, Vimsopaka and Yogas.
+        let source = match std::env::var("NEWASTRO_TOOLS_CHART").as_deref() {
+            Ok("tp") => crate::planet_info::Source::Tp,
+            Ok("varsha") => crate::planet_info::Source::Varsha,
+            _ => crate::planet_info::Source::Natal,
+        };
+        for picker in [
+            &mut app.av_tool.chart,
+            &mut app.shadbala_tool.chart,
+            &mut app.bhavabala_tool.chart,
+            &mut app.vimsopaka_tool.chart,
+            &mut app.yogas.chart,
+        ] {
+            picker.source = source;
         }
         // "yogas" or "yogas:9" opens Yogas (for a varga).
         if let Some(rest) = t.split(',').find_map(|x| x.strip_prefix("yogas")) {

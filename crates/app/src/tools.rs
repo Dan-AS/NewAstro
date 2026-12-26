@@ -16,6 +16,52 @@ use crate::theme;
 pub struct AshtakavargaTool {
     pub open: bool,
     pub varga: u32,
+    /// The window's Natal / TP / Varshaphala choice (a phone's section
+    /// follows its screen instead).
+    pub chart: AnnualPicker,
+}
+
+impl Default for AshtakavargaTool {
+    fn default() -> Self {
+        AshtakavargaTool { open: false, varga: 1, chart: Default::default() }
+    }
+}
+
+/// The Shadbala or Bhava Bala window: the natal, Tithi Pravesha or
+/// Varshaphala chart's.
+#[derive(Default)]
+pub struct ShadbalaTool {
+    pub open: bool,
+    pub chart: AnnualPicker,
+    /// Shadbala of the chart last shown.
+    cache: Option<(ChartKey, [Shadbala; 7])>,
+}
+
+impl ShadbalaTool {
+    fn shadbala(&mut self, chart: &Chart) -> [Shadbala; 7] {
+        let key = chart_key(chart);
+        let sb = match self.cache {
+            Some((k, sb)) if k == key => sb,
+            _ => jyotish::shadbala::shadbala(chart),
+        };
+        self.cache = Some((key, sb));
+        sb
+    }
+}
+
+/// The Vimsopaka Bala window: the natal, Tithi Pravesha or Varshaphala chart's.
+#[derive(Default)]
+pub struct VimsopakaTool {
+    pub open: bool,
+    pub chart: AnnualPicker,
+}
+
+/// What a chart is computed from: its moment, place and time zone, and settings.
+type ChartKey = ([u64; 4], jyotish::Settings);
+
+fn chart_key(chart: &Chart) -> ChartKey {
+    let b = &chart.birth;
+    ([chart.jd_ut, b.latitude, b.longitude, b.utc_offset()].map(f64::to_bits), chart.settings)
 }
 
 /// One South Indian grid of bindus with a label in the middle.
@@ -53,13 +99,23 @@ pub(crate) fn mini_chart(
     );
 }
 
-pub fn ashtakavarga_window(ctx: &egui::Context, tool: &mut AshtakavargaTool, chart: &Chart) {
+/// `tp_year` and `varsha_year` are the tab's, used until a year is chosen here.
+pub fn ashtakavarga_window(
+    ctx: &egui::Context,
+    tool: &mut AshtakavargaTool,
+    natal: &Chart,
+    tp_year: i32,
+    varsha_year: i32,
+) {
     let mut open = tool.open;
-    crate::widgets::window(ctx, "Ashtakavarga")
-        .open(&mut open)
-        .default_size([620.0, 720.0])
-        .resizable(true)
-        .show(ctx, |ui| ashtakavarga_contents(ui, tool, chart));
+    crate::widgets::window(ctx, "Ashtakavarga").open(&mut open).default_size([620.0, 720.0]).resizable(true).show(
+        ctx,
+        |ui| {
+            if let Some((chart, _)) = tool.chart.ui(ui, natal, tp_year, varsha_year) {
+                ashtakavarga_contents(ui, tool, &chart);
+            }
+        },
+    );
     tool.open = open;
 }
 
@@ -106,15 +162,30 @@ pub fn ashtakavarga_contents(ui: &mut egui::Ui, tool: &mut AshtakavargaTool, cha
     }
 }
 
+/// `tp_year` and `varsha_year` are the tab's, used until a year is chosen here.
 /// Returns true when "Consider Yuddha" (`yuddha`) was changed.
-pub fn shadbala_window(ctx: &egui::Context, open: &mut bool, sb: &[Shadbala; 7], yuddha: &mut bool) -> bool {
-    crate::widgets::window(ctx, "Shadbala")
-        .open(open)
+pub fn shadbala_window(
+    ctx: &egui::Context,
+    tool: &mut ShadbalaTool,
+    natal: &Chart,
+    tp_year: i32,
+    varsha_year: i32,
+    yuddha: &mut bool,
+) -> bool {
+    let mut open = tool.open;
+    let changed = crate::widgets::window(ctx, "Shadbala")
+        .open(&mut open)
         .resizable(true)
         .default_size([760.0, 860.0])
-        .show(ctx, |ui| shadbala_contents(ui, sb, yuddha))
+        .show(ctx, |ui| {
+            let Some((chart, _)) = tool.chart.ui(ui, natal, tp_year, varsha_year) else { return false };
+            let sb = tool.shadbala(&chart);
+            shadbala_contents(ui, &sb, yuddha)
+        })
         .and_then(|r| r.inner)
-        .unwrap_or(false)
+        .unwrap_or(false);
+    tool.open = open;
+    changed
 }
 
 /// The Shadbala table's rows: name, whether it is a total (shown strong),
@@ -219,12 +290,16 @@ pub fn shadbala_contents(ui: &mut egui::Ui, sb: &[Shadbala; 7], yuddha: &mut boo
     changed
 }
 
-pub fn bhavabala_window(ctx: &egui::Context, open: &mut bool, chart: &Chart, sb: &[Shadbala; 7]) {
-    crate::widgets::window(ctx, "Bhava Bala")
-        .open(open)
-        .resizable(true)
-        .default_width(860.0)
-        .show(ctx, |ui| bhavabala_contents(ui, chart, sb));
+/// `tp_year` and `varsha_year` are the tab's, used until a year is chosen here.
+pub fn bhavabala_window(ctx: &egui::Context, tool: &mut ShadbalaTool, natal: &Chart, tp_year: i32, varsha_year: i32) {
+    let mut open = tool.open;
+    crate::widgets::window(ctx, "Bhava Bala").open(&mut open).resizable(true).default_width(860.0).show(ctx, |ui| {
+        if let Some((chart, _)) = tool.chart.ui(ui, natal, tp_year, varsha_year) {
+            let sb = tool.shadbala(&chart);
+            bhavabala_contents(ui, &chart, &sb);
+        }
+    });
+    tool.open = open;
 }
 
 /// The Bhava Bala table's rows: name, whether it is shown strong, and the
@@ -279,13 +354,19 @@ pub fn bhavabala_contents(ui: &mut egui::Ui, chart: &Chart, sb: &[Shadbala; 7]) 
 }
 
 /// Vimsopaka bala of the nine grahas in all four varga groups, laid out like
-/// Jagannatha Hora's table: value out of 20 and percentage.
-pub fn vimsopaka_window(ctx: &egui::Context, open: &mut bool, chart: &Chart) {
-    crate::widgets::window(ctx, "Vimsopaka Bala")
-        .open(open)
-        .resizable(true)
-        .default_width(720.0)
-        .show(ctx, |ui| vimsopaka_contents(ui, chart));
+/// Jagannatha Hora's table: value out of 20 and percentage. `tp_year` and
+/// `varsha_year` are the tab's, used until a year is chosen here.
+pub fn vimsopaka_window(ctx: &egui::Context, tool: &mut VimsopakaTool, natal: &Chart, tp_year: i32, varsha_year: i32) {
+    let mut open = tool.open;
+    crate::widgets::window(ctx, "Vimsopaka Bala").open(&mut open).resizable(true).default_width(720.0).show(
+        ctx,
+        |ui| {
+            if let Some((chart, _)) = tool.chart.ui(ui, natal, tp_year, varsha_year) {
+                vimsopaka_contents(ui, &chart);
+            }
+        },
+    );
+    tool.open = open;
 }
 
 /// The Vimsopaka table (window and phone section).
@@ -1298,21 +1379,17 @@ pub fn sahams_window(ctx: &egui::Context, tool: &mut SahamsTool, natal: &Chart, 
     tool.open = open;
 }
 
-/// Chart moment, settings, varga and karaka scheme the yogas are for.
-type YogasKey = (u64, jyotish::Settings, u32);
-
 /// Yogas window (chapter 11): the yogas of a divisional chart.
 pub struct YogasTool {
     pub open: bool,
     pub varga: u32,
-    /// The natal chart, or the tab's TP or Varshaphala chart.
-    pub source: crate::planet_info::Source,
+    pub chart: AnnualPicker,
     /// Search: yoga names or planets among the givers.
     pub query: String,
     /// Only the yogas of one source (Main Yogas, Saravali, Garga Hora).
     pub from: Option<jyotish::yogas::YogaSource>,
-    /// Yogas for (chart moment, settings, varga).
-    cache: Option<(YogasKey, Vec<jyotish::yogas::Yoga>)>,
+    /// Yogas for a chart and varga.
+    cache: Option<((ChartKey, u32), Vec<jyotish::yogas::Yoga>)>,
 }
 
 /// Whether a yoga matches every word of `query`. A planet's abbreviation or
@@ -1350,7 +1427,7 @@ pub(crate) fn yoga_results(y: &jyotish::yogas::Yoga) -> String {
 
 impl Default for YogasTool {
     fn default() -> Self {
-        YogasTool { open: false, varga: 1, source: Default::default(), query: String::new(), from: None, cache: None }
+        YogasTool { open: false, varga: 1, chart: Default::default(), query: String::new(), from: None, cache: None }
     }
 }
 
@@ -1358,18 +1435,21 @@ impl YogasTool {
     /// Open on the natal chart (Tools menu, Alt+2).
     pub fn open_natal(&mut self) {
         self.open = true;
-        self.source = crate::planet_info::Source::Natal;
+        self.chart.source = crate::planet_info::Source::Natal;
+        self.chart.year = None;
     }
 
-    /// Open on a chart panel's chart (its menu's "Search Yogas").
+    /// Open on a chart panel's chart (its menu's "Search Yogas"), in the tab's
+    /// TP / Varshaphala year for an annual chart.
     pub fn show(&mut self, varga: u32, source: crate::planet_info::Source) {
         self.open = true;
         self.varga = varga;
-        self.source = source;
+        self.chart.source = source;
+        self.chart.year = None;
     }
 
     fn list(&mut self, chart: &Chart) -> &[jyotish::yogas::Yoga] {
-        let key = (chart.jd_ut.to_bits(), chart.settings, self.varga);
+        let key = (chart_key(chart), self.varga);
         if self.cache.as_ref().map(|c| c.0) != Some(key) {
             self.cache = Some((key, jyotish::yogas::yogas(chart, self.varga)));
         }
@@ -1377,8 +1457,8 @@ impl YogasTool {
     }
 }
 
-/// `note` names an annual chart ("TP 2026"), empty for the natal chart.
-pub fn yogas_window(ctx: &egui::Context, tool: &mut YogasTool, chart: &Chart, note: &str) {
+/// `tp_year` and `varsha_year` are the tab's, used until a year is chosen here.
+pub fn yogas_window(ctx: &egui::Context, tool: &mut YogasTool, natal: &Chart, tp_year: i32, varsha_year: i32) {
     let mut open = tool.open;
     // The four-column table needs 860 points: narrower screens (phones,
     // portrait tablets) get one card per yoga.
@@ -1392,6 +1472,7 @@ pub fn yogas_window(ctx: &egui::Context, tool: &mut YogasTool, chart: &Chart, no
         } else {
             ui.set_width(TABLE_W);
         }
+        let Some((chart, note)) = tool.chart.ui(ui, natal, tp_year, varsha_year) else { return };
         // On a phone each choice has a row of its own, the chart's name
         // shortened to fit; elsewhere both share one row.
         let varga_combo = |ui: &mut egui::Ui, varga: &mut u32| {
@@ -1442,13 +1523,12 @@ pub fn yogas_window(ctx: &egui::Context, tool: &mut YogasTool, chart: &Chart, no
         let dn = varga::short_name(tool.varga).replacen('D', "D-", 1);
         let query = tool.query.clone();
         let from = tool.from;
-        let all: Vec<_> = tool.list(chart).iter().filter(|y| from.is_none_or(|s| y.source == s)).cloned().collect();
+        let all: Vec<_> = tool.list(&chart).iter().filter(|y| from.is_none_or(|s| y.source == s)).cloned().collect();
         let yogas: Vec<_> = all.iter().filter(|y| yoga_matches(y, &query)).cloned().collect();
-        let of = if note.is_empty() { String::new() } else { format!(" · {note}") };
         if query.trim().is_empty() {
-            ui.small(trf!("{count} yogas in {dn}", count = yogas.len(), dn = dn) + &of);
+            ui.small(trf!("{count} yogas in {dn}", count = yogas.len(), dn = dn) + &note);
         } else {
-            ui.small(trf!("{count} of {total} yogas in {dn}", count = yogas.len(), total = all.len(), dn = dn) + &of);
+            ui.small(trf!("{count} of {total} yogas in {dn}", count = yogas.len(), total = all.len(), dn = dn) + &note);
         }
         ui.separator();
         let max_h = ctx.content_rect().height() * if narrow { 0.6 } else { 0.65 };
@@ -1495,7 +1575,7 @@ pub fn yogas_window(ctx: &egui::Context, tool: &mut YogasTool, chart: &Chart, no
                     format!("{:<26}{:<6}{:<32}{:<52}{}", tr(y.name), dn, y.givers, yoga_results(y), tr(y.definition))
                 })
                 .collect();
-            ui.ctx().copy_text(format!("Yogas ({dn})\n{}\n", rows.join("\n")));
+            ui.ctx().copy_text(format!("Yogas ({dn}{note})\n{}\n", rows.join("\n")));
         }
     });
     tool.open = open;
@@ -1689,21 +1769,24 @@ impl Default for UpagrahasTool {
     }
 }
 
+/// Natal chart and year of an annual chart, and whether it is the TP one.
+type AnnualKey = (ChartKey, i32, bool);
+
 /// A Natal / TP / Varshaphala switch with a year, for tool windows.
 #[derive(Default)]
 pub struct AnnualPicker {
     pub source: crate::planet_info::Source,
     /// The annual chart's year; the tab's TP / Varshaphala year until chosen here.
     pub year: Option<i32>,
-    /// Annual chart for (natal moment, settings, year), and whether it is the TP one.
-    cache: Option<(TpYearKey, bool, Result<Chart, String>)>,
+    /// The annual chart last computed.
+    cache: Option<(AnnualKey, Result<Chart, String>)>,
 }
 
 impl AnnualPicker {
     fn annual(&mut self, natal: &Chart, tp: bool, year: i32) -> Result<Chart, String> {
-        let key = (natal.jd_ut.to_bits(), natal.settings, year);
-        if let Some((k, t, r)) = &self.cache {
-            if *k == key && *t == tp {
+        let key = (chart_key(natal), year, tp);
+        if let Some((k, r)) = &self.cache {
+            if *k == key {
                 return r.clone();
             }
         }
@@ -1712,7 +1795,7 @@ impl AnnualPicker {
         } else {
             jyotish::tajaka::annual_chart(natal, year).map(|(c, _)| c)
         };
-        self.cache = Some((key, tp, r.clone()));
+        self.cache = Some((key, r.clone()));
         r
     }
 
@@ -1731,7 +1814,8 @@ impl AnnualPicker {
                 self.year = None;
             }
             if self.source != Source::Natal {
-                let mut year = self.year.unwrap_or(if self.source == Source::Tp { tp_year } else { varsha_year });
+                let shown = self.year.unwrap_or(if self.source == Source::Tp { tp_year } else { varsha_year });
+                let mut year = shown;
                 if step_button(ui, HeaderButton::Minus).on_hover_text(tr("Previous year")).clicked() {
                     year -= 1;
                 }
@@ -1739,10 +1823,13 @@ impl AnnualPicker {
                 if step_button(ui, HeaderButton::Plus).on_hover_text(tr("Next year")).clicked() {
                     year += 1;
                 }
-                self.year = Some(year);
+                // Until a year is chosen, the tab's is followed.
+                if year != shown {
+                    self.year = Some(year);
+                }
             }
         });
-        let year = self.year.unwrap_or(varsha_year);
+        let year = self.year.unwrap_or(if self.source == Source::Tp { tp_year } else { varsha_year });
         let chart = match self.source {
             Source::Natal => Ok(natal.clone()),
             Source::Tp => self.annual(natal, true, year),
@@ -2299,4 +2386,54 @@ pub fn compression_window(ctx: &egui::Context, tool: &mut CompressionTool, years
         });
     });
     tool.open = open;
+}
+
+#[cfg(test)]
+mod annual_picker_tests {
+    use super::*;
+    use crate::planet_info::Source;
+
+    fn blair() -> Chart {
+        let file = concat!(env!("CARGO_MANIFEST_DIR"), "/../../tests/fixtures/TonyBlair.jhd");
+        let birth = jyotish::fileio::load(std::path::Path::new(file)).unwrap();
+        Chart::compute(&birth, Default::default()).unwrap()
+    }
+
+    /// The picker's chart and note after one frame.
+    fn pick(picker: &mut AnnualPicker, natal: &Chart, tp_year: i32, varsha_year: i32) -> (Chart, String) {
+        let mut out = None;
+        let mut frame = egui::Context::default().run_ui(Default::default(), |ui| {
+            out = picker.ui(ui, natal, tp_year, varsha_year);
+        });
+        frame.textures_delta.clear();
+        out.unwrap()
+    }
+
+    #[test]
+    fn follows_the_tab_until_a_year_is_chosen() {
+        let natal = blair();
+        let mut p = AnnualPicker::default();
+        assert_eq!(pick(&mut p, &natal, 2000, 2001).0.jd_ut, natal.jd_ut);
+        p.source = Source::Tp;
+        assert_eq!(pick(&mut p, &natal, 2000, 2001).1, " · TP 2000");
+        assert_eq!(pick(&mut p, &natal, 2003, 2001).1, " · TP 2003");
+        p.source = Source::Varsha;
+        let (chart, note) = pick(&mut p, &natal, 2003, 2001);
+        assert_eq!(note, " · Varshaphala 2001");
+        assert_eq!(chart.jd_ut, jyotish::tajaka::annual_moment(&natal, 2001).unwrap());
+        p.year = Some(2010);
+        assert_eq!(pick(&mut p, &natal, 2003, 2001).1, " · Varshaphala 2010");
+    }
+
+    #[test]
+    fn a_change_of_place_alone_gives_another_chart() {
+        let natal = blair();
+        let mut birth = natal.birth.clone();
+        birth.latitude = -birth.latitude;
+        let moved = Chart::compute(&birth, natal.settings).unwrap();
+        assert_eq!(moved.jd_ut, natal.jd_ut);
+        let mut p = AnnualPicker { source: Source::Varsha, ..Default::default() };
+        let first = pick(&mut p, &natal, 2001, 2001).0;
+        assert_ne!(pick(&mut p, &moved, 2001, 2001).0.lagna, first.lagna);
+    }
 }

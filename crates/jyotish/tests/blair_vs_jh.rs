@@ -279,6 +279,51 @@ fn ashtakavarga_grids() {
     }
 }
 
+/// JH's Ashtakavarga of the 2026 annual charts' D-1 (`TP_Varsha_Check/
+/// Blair2026_TP.png` and `Blair2026_Varsha.png`), in South Indian grid order:
+/// SAV, lagna, then the Sun to Saturn.
+#[test]
+fn ashtakavarga_grids_annual() {
+    use jyotish::ashtakavarga::Ashtakavarga;
+    let natal = chart();
+    let tp = jyotish::tp::tp_chart(&natal, 2026).unwrap().0;
+    let varsha = jyotish::tajaka::annual_chart(&natal, 2026).unwrap().0;
+    #[rustfmt::skip]
+    let tp_grids: [[u8; 12]; 9] = [
+        [29, 27, 25, 33, 26, 19, 39, 25, 26, 33, 28, 27],
+        [5, 2, 5, 6, 3, 4, 6, 3, 5, 3, 3, 4],
+        [4, 5, 2, 5, 3, 2, 5, 1, 4, 7, 7, 3],
+        [3, 3, 4, 5, 3, 5, 8, 4, 2, 5, 4, 3],
+        [5, 3, 2, 6, 2, 0, 4, 3, 3, 3, 4, 4],
+        [6, 5, 3, 6, 3, 1, 6, 5, 5, 5, 3, 6],
+        [3, 5, 5, 5, 6, 5, 6, 4, 5, 3, 3, 6],
+        [5, 3, 4, 4, 6, 3, 5, 5, 5, 5, 3, 4],
+        [3, 3, 5, 2, 3, 3, 5, 3, 2, 5, 4, 1],
+    ];
+    #[rustfmt::skip]
+    let varsha_grids: [[u8; 12]; 9] = [
+        [26, 31, 23, 25, 32, 20, 39, 26, 28, 27, 28, 32],
+        [4, 3, 5, 4, 4, 4, 6, 4, 4, 3, 2, 6],
+        [3, 6, 2, 3, 5, 1, 5, 2, 4, 5, 7, 5],
+        [2, 4, 4, 4, 4, 4, 7, 5, 3, 4, 3, 5],
+        [4, 4, 2, 4, 3, 0, 4, 3, 3, 3, 4, 5],
+        [6, 5, 3, 5, 3, 2, 6, 4, 6, 4, 3, 7],
+        [4, 6, 4, 5, 5, 5, 6, 5, 5, 2, 4, 5],
+        [5, 2, 3, 4, 7, 5, 6, 4, 5, 5, 3, 3],
+        [2, 4, 5, 0, 5, 3, 5, 3, 2, 4, 4, 2],
+    ];
+    // The sign (Aries = 0) of each place in the grid.
+    const GRID: [usize; 12] = [11, 0, 1, 2, 10, 3, 9, 4, 8, 7, 6, 5];
+    for (name, c, lagna, grids) in [("TP", tp, Rasi(4), tp_grids), ("Varshaphala", varsha, Rasi(7), varsha_grids)] {
+        assert_eq!(c.lagna_rasi(), lagna, "{name} lagna");
+        let av = Ashtakavarga::compute(|p| c.rasi(p), c.lagna_rasi());
+        let ours = [av.sav, av.lagna_bav].into_iter().chain(Planet::SEVEN.map(|p| av.bav[p.idx()]));
+        for (i, (ours, jh)) in ours.zip(grids).enumerate() {
+            assert_eq!(GRID.map(|r| ours[r]), jh, "{name}, grid {i}");
+        }
+    }
+}
+
 /// From JH's Shadbala table (`shadbala_blair.png`). Ishta phala =
 /// √(uchcha·chesta) and Kashta phala = √((60−uchcha)(60−chesta)) give JH's
 /// uchcha and chesta bala exactly. Uchcha matches for all planets; chesta only
