@@ -3600,6 +3600,18 @@ msgid "Shadbala Rank"
 msgstr ""
 
 #: app/src/planet_info.rs
+msgid "Wins against {planet}"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Loses to {planet}"
+msgstr ""
+
+#: app/src/planet_info.rs
+msgid "Yuddha (War)"
+msgstr ""
+
+#: app/src/planet_info.rs
 msgid "Stronger Lord {sign} ({dn})"
 msgstr ""
 

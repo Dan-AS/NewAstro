@@ -3,7 +3,7 @@
 //! place on the same day of the next twelve months and on three dates with
 //! only the waning Moon in Mercury's sign.
 
-use jyotish::shadbala::{shadbala, Shadbala};
+use jyotish::shadbala::{shadbala, wars, Shadbala};
 use jyotish::*;
 
 #[test]
@@ -116,4 +116,27 @@ fn yuddha_is_counted_when_asked() {
         assert!((b.total() - a.total() - a.yuddha).abs() < 1e-9, "{p}");
     }
     assert!(off[Planet::Mars.idx()].yuddha > 0.0);
+}
+
+/// The wars' winners gain yuddha bala and the losers lose it, by either method,
+/// counted or not; Blair has no war.
+#[test]
+fn wars_agree_with_yuddha_bala() {
+    let dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("tests");
+    for (file, count) in [("DollyParton.jhd", 1), ("../../../tests/fixtures/TonyBlair.jhd", 0)] {
+        let birth = fileio::load(&dir.join(file)).unwrap();
+        for (shadbala_method2, shadbala2_yuddha) in [(false, false), (true, false), (true, true)] {
+            let c = Chart::compute(&birth, Settings { shadbala_method2, shadbala2_yuddha, ..Settings::default() });
+            let c = c.unwrap();
+            let sb = shadbala(&c);
+            let wars = wars(&c, &sb);
+            assert_eq!(wars.len(), count, "{file}");
+            for (won, lost) in wars {
+                assert!(sb[won.idx()].yuddha > 0.0 && sb[lost.idx()].yuddha < 0.0, "{won} {lost}");
+                if shadbala_method2 {
+                    assert_eq!((won, lost), (Planet::Mars, Planet::Saturn));
+                }
+            }
+        }
+    }
 }

@@ -5,7 +5,7 @@
 
 use crate::chart::Chart;
 use crate::ephemeris;
-use crate::shadbala::{arc, masa_or_abda_lord, normal_drishti, Shadbala};
+use crate::shadbala::{apply_wars, arc, masa_or_abda_lord, normal_drishti, Shadbala};
 use crate::types::Planet;
 
 /// Turns method 1's values into method 2's.
@@ -82,20 +82,9 @@ pub(crate) fn apply(chart: &Chart, out: &mut [Shadbala; 7]) {
         b.yuddha = 0.0;
     }
 
-    // Yuddha within 1°: the difference of the totals, to the more northerly
-    // planet. Part of kala bala and the total only with the setting.
-    let warriors = [Planet::Mars, Planet::Mercury, Planet::Jupiter, Planet::Venus, Planet::Saturn];
-    for (i, &a) in warriors.iter().enumerate() {
-        for &w in &warriors[i + 1..] {
-            if arc(lon(a), lon(w)) < 1.0 {
-                let diff = (out[a.idx()].total() - out[w.idx()].total()).abs();
-                let (won, lost) = if chart.pos(a).lat >= chart.pos(w).lat { (a, w) } else { (w, a) };
-                out[won.idx()].yuddha += diff;
-                out[lost.idx()].yuddha -= diff;
-            }
-        }
-    }
-    // Only now, so that each war compares the totals from before any war.
+    // Yuddha: to the more northerly planet. Part of kala bala and the total
+    // only with the setting.
+    apply_wars(chart, out);
     for b in out.iter_mut() {
         b.yuddha2 = chart.settings.shadbala2_yuddha;
     }

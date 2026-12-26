@@ -86,6 +86,10 @@ impl Shadbala {
             if !self.method2 && matches!(self.planet, Some(Planet::Sun | Planet::Moon)) { 0.0 } else { self.chesta };
         self.sthana() + self.dig + self.kala() + chesta + self.naisargika + self.drik
     }
+    /// The total without yuddha bala.
+    fn total_before_war(&self) -> f64 {
+        self.total() - if self.yuddha_counted() { self.yuddha } else { 0.0 }
+    }
     pub fn rupas(&self) -> f64 {
         self.total() / 60.0
     }
@@ -465,26 +469,39 @@ pub fn shadbala(chart: &Chart) -> [Shadbala; 7] {
         out[i].drik = sum / 4.0;
     }
 
-    // --- Yuddha (planetary war) between Mars … Saturn within 1° ---
-    let warriors = [Planet::Mars, Planet::Mercury, Planet::Jupiter, Planet::Venus, Planet::Saturn];
-    let base: Vec<f64> = out.iter().map(|b| b.total()).collect();
-    for (ai, &a) in warriors.iter().enumerate() {
-        for &w in &warriors[ai + 1..] {
-            if arc(chart.pos(a).lon, chart.pos(w).lon) < 1.0 {
-                let (ia, iw) = (a.idx(), w.idx());
-                let diff = (base[ia] - base[iw]).abs();
-                if base[ia] >= base[iw] {
-                    out[ia].yuddha += diff;
-                    out[iw].yuddha -= diff;
-                } else {
-                    out[iw].yuddha += diff;
-                    out[ia].yuddha -= diff;
-                }
-            }
-        }
-    }
+    // --- Yuddha (planetary war) ---
+    apply_wars(chart, &mut out);
     if chart.settings.shadbala_method2 {
         crate::shadbala2::apply(chart, &mut out);
     }
     out
+}
+
+/// The planetary wars (yuddha) of a chart as (winner, loser): two of Mars …
+/// Saturn within 1°. By the method of `sb`, the chart's Shadbala, the winner is
+/// the stronger planet (its total without the war), or in method 2 the more
+/// northerly one.
+pub fn wars(chart: &Chart, sb: &[Shadbala; 7]) -> Vec<(Planet, Planet)> {
+    const WARRIORS: [Planet; 5] = [Planet::Mars, Planet::Mercury, Planet::Jupiter, Planet::Venus, Planet::Saturn];
+    let rank = |p: Planet| if sb[p.idx()].method2 { chart.pos(p).lat } else { sb[p.idx()].total_before_war() };
+    let mut out = Vec::new();
+    for (i, &a) in WARRIORS.iter().enumerate() {
+        for &b in &WARRIORS[i + 1..] {
+            if arc(chart.pos(a).lon, chart.pos(b).lon) < 1.0 {
+                out.push(if rank(a) >= rank(b) { (a, b) } else { (b, a) });
+            }
+        }
+    }
+    out
+}
+
+/// Yuddha bala: the difference of the two totals before any war, gained by the
+/// winner and lost by the loser.
+pub(crate) fn apply_wars(chart: &Chart, out: &mut [Shadbala; 7]) {
+    let base = out.map(|b| b.total_before_war());
+    for (won, lost) in wars(chart, out) {
+        let diff = (base[won.idx()] - base[lost.idx()]).abs();
+        out[won.idx()].yuddha += diff;
+        out[lost.idx()].yuddha -= diff;
+    }
 }

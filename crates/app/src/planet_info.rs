@@ -227,6 +227,18 @@ pub(crate) fn rows(tool: &PlanetInfoTool, c: &InfoChart) -> (String, String, Vec
         (tr("Shadbala Rank").into(), rank.unwrap_or_else(dash)),
         ("Vimsopaka Bala (16)".into(), vb.unwrap_or_else(dash)),
     ];
+    // Planetary wars, won and lost as in the Shadbala table.
+    let wars: Vec<String> = jyotish::shadbala::wars(chart, c.shadbala)
+        .into_iter()
+        .filter_map(|(won, lost)| match p {
+            _ if p == won => Some(trf!("Wins against {planet}", planet = tr(lost.name()))),
+            _ if p == lost => Some(trf!("Loses to {planet}", planet = tr(won.name()))),
+            _ => None,
+        })
+        .collect();
+    if !wars.is_empty() {
+        out.push((tr("Yuddha (War)").into(), wars.join(", ")));
+    }
     // The stronger co-lord of the sign this planet co-rules (15.5.1): Mars and
     // Ketu for Scorpio, Saturn and Rahu for Aquarius.
     let co_ruled = [jyotish::Rasi(7), jyotish::Rasi(10)].into_iter().find(|r| r.lord() == p || r.co_lord() == Some(p));
@@ -455,6 +467,27 @@ mod tests {
 
     fn value<'a>(rows: &'a [(String, String)], label: &str) -> Option<&'a str> {
         rows.iter().find(|r| r.0 == label).map(|r| r.1.as_str())
+    }
+
+    /// Parton's Mars and Saturn are at war (Mars, the more northerly, wins by
+    /// method 2); no other planet has the row.
+    #[test]
+    fn planetary_war() {
+        let c = chart("DollyParton.jhd");
+        let settings = jyotish::Settings { shadbala_method2: true, ..c.settings };
+        let c = Chart::compute(&c.birth, settings).unwrap();
+        let sb = jyotish::shadbala::shadbala(&c);
+        let info = InfoChart { chart: &c, shadbala: &sb, karakas: &[], note: String::new() };
+        for planet in Planet::ALL {
+            let tool = PlanetInfoTool { open: true, planet, varga: 9, source: Source::Natal };
+            let (_, _, rows) = rows(&tool, &info);
+            let expected = match planet {
+                Planet::Mars => Some("Wins against Saturn"),
+                Planet::Saturn => Some("Loses to Mars"),
+                _ => None,
+            };
+            assert_eq!(value(&rows, "Yuddha (War)"), expected, "{planet}");
+        }
     }
 
     /// Mars, Saturn, Rahu and Ketu show the stronger lord of the sign they
