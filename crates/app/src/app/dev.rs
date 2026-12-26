@@ -368,11 +368,19 @@ pub(super) fn after_charts(app: &mut NewAstroApp) {
             }
         }
     }
-    // `NEWASTRO_VARNADAS` shows the varnadas in every chart panel.
+    // `NEWASTRO_SPECIALS` shows the special lagnas and upagrahas in every chart panel.
+    if std::env::var("NEWASTRO_SPECIALS").is_ok() {
+        for s in app.tabs.iter_mut().flat_map(|t| &mut t.slots) {
+            (s.show_special_lagnas, s.show_upagrahas) = (true, true);
+        }
+    }
+    // `NEWASTRO_VARNADAS` shows the varnadas in every chart panel (`=arudhas`:
+    // the arudhas too).
     if std::env::var("NEWASTRO_VARNADAS").is_ok() {
         for tab in &mut app.tabs {
             for s in &mut tab.slots {
                 s.show_varnadas = true;
+                s.show_arudhas |= std::env::var("NEWASTRO_VARNADAS").is_ok_and(|v| v == "arudhas");
             }
         }
     }

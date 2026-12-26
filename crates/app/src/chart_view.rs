@@ -419,7 +419,7 @@ pub fn draw(
 
     let mut extras: Vec<Vec<Item>> = (0..12).map(|_| Vec::new()).collect();
     // Special lagnas and upagrahas can be right-clicked (Lagna Info, Upagrahas).
-    let mut add_special = |sp: SpecialPoint| {
+    let mut add_special = |sp: SpecialPoint, color: Color32| {
         if let Some(lon) = special::longitude(chart, sp) {
             // A varga's own Varnada lagna (not the D-1 one taken there).
             let r = match special::varga_longitude(chart, sp, n) {
@@ -429,7 +429,7 @@ pub fn draw(
             extras[r.idx()].push(Item {
                 target: Some(Target::Special(sp)),
                 label: sp.abbr().into(),
-                color: theme::pal().special,
+                color,
                 degree: None,
                 order: 0.0,
                 sup: Vec::new(),
@@ -437,31 +437,35 @@ pub fn draw(
         }
     };
     if opts.show_special_lagnas {
-        SpecialPoint::LAGNAS.into_iter().for_each(&mut add_special);
+        // The Varnada lagna is among the varnadas when they are shown.
+        SpecialPoint::LAGNAS
+            .into_iter()
+            .filter(|&sp| !(opts.show_varnadas && sp == SpecialPoint::VarnadaLagna))
+            .for_each(|sp| add_special(sp, theme::pal().special));
     }
     if opts.show_upagrahas {
-        SpecialPoint::UPAGRAHAS.into_iter().for_each(&mut add_special);
+        SpecialPoint::UPAGRAHAS.into_iter().for_each(|sp| add_special(sp, theme::pal().upagraha));
     }
     // Varnadas: from this chart's own lagna and hora lagna, so in their own
     // signs, not the D-1 varnadas' signs here (JH); the bhava chalit does not
     // move them. The hora lagna is shown with them unless already shown.
     if opts.show_varnadas {
         if let Some((vs, hl)) = special::varga_varnadas(chart, n) {
-            let mut push = |lon: f64, label: String| {
+            let mut push = |lon: f64, label: String, color: Color32| {
                 extras[Rasi::of(lon).idx()].push(Item {
                     target: Some(Target::Varnada),
                     label,
-                    color: theme::pal().special,
+                    color,
                     degree: None,
                     order: 0.0,
                     sup: Vec::new(),
                 });
             };
             for (k, &v) in vs.iter().enumerate() {
-                push(v, special::varnada_label(k + 1));
+                push(v, special::varnada_label(k + 1), theme::pal().varnada);
             }
             if !opts.show_special_lagnas {
-                push(hl, SpecialPoint::HoraLagna.abbr().into());
+                push(hl, SpecialPoint::HoraLagna.abbr().into(), theme::pal().special);
             }
         }
     }
@@ -776,9 +780,14 @@ fn draw_extras(
     let bonus = if style == ChartStyle::Compact { COMPACT_EXTRA_BONUS } else { 0.0 };
     let size = base * 0.095 + bonus;
     let font = theme::serif(size);
-    let text = items.iter().map(|i| i.label.as_str()).collect::<Vec<_>>().join(" ");
-    let color = items[0].color;
-    let galley = painter.layout(text, font, color, cr.width() * 0.62);
+    // Each label in its own colour.
+    let mut job = eframe::egui::text::LayoutJob::default();
+    job.wrap.max_width = cr.width() * 0.62;
+    for (i, it) in items.iter().enumerate() {
+        let text = if i == 0 { it.label.clone() } else { format!(" {}", it.label) };
+        job.append(&text, 0.0, eframe::egui::TextFormat::simple(font.clone(), it.color));
+    }
+    let galley = painter.layout_job(job);
     let pos = Pos2::new(cr.left() + 2.0, cr.bottom() - galley.size().y);
     // Each label's rectangle, from its glyphs (the labels have no spaces, so
     // the non-space glyphs are the labels' characters in order).
@@ -797,7 +806,7 @@ fn draw_extras(
             hits.push((r, t));
         }
     }
-    painter.galley(pos, galley, color);
+    painter.galley(pos, galley, items[0].color);
     pos.y
 }
 
