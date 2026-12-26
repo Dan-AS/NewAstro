@@ -71,6 +71,7 @@ JH runs on a Swiss Ephemeris 2.00-era library. NewAstro bundles Swiss Ephemeris
 | Planet Return: Blair's Mars, 05/07/2026 03:47:08 and 14/06/2028 02:56:06 | both to the second | — |
 | Ashtakavarga: SAV, lagna BAV and 7 planet BAVs (`Ashtakavarga_ref_blair.png`) | all 108 values | — |
 | Ashtakavarga of the 2026 TP and Varshaphala charts, D-1 (`TP_Varsha_Check/Blair2026_*.png`) | all 216 values | — |
+| Ashtakavarga in North Indian charts, natal, TP and Varshaphala 2026 (`TP_Varsha_Check/northAsh_*.png`) | same houses, values and highlights | — |
 
 ## Open items
 

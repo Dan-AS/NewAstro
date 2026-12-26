@@ -287,7 +287,9 @@ impl NewAstroApp {
         let Some(chart) = self.phone_chart_data() else { return };
         egui::CollapsingHeader::new(egui::RichText::new("Ashtakavarga").strong().size(18.0))
             .id_salt("phone_av")
-            .show(ui, |ui| crate::tools::ashtakavarga_contents(ui, &mut self.phone.av, &chart));
+            .show(ui, |ui| {
+                crate::tools::ashtakavarga_contents(ui, &mut self.phone.av, &chart, self.prefs.chart_layout)
+            });
         egui::CollapsingHeader::new(egui::RichText::new("Vimsopaka Bala").strong().size(18.0))
             .id_salt("phone_vb")
             .show(ui, |ui| {

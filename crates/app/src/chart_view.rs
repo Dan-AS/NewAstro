@@ -803,7 +803,7 @@ fn draw_extras(
 
 /// Corners of house `h` (1-12) of a North Indian chart in unit coordinates:
 /// house 1 is the top diamond and the houses run anticlockwise.
-fn north_house(h: i32) -> Vec<Pos2> {
+pub(crate) fn north_house(h: i32) -> Vec<Pos2> {
     let p = |x: f32, y: f32| Pos2::new(x, y);
     let (tl, tr, br, bl) = (p(0.0, 0.0), p(1.0, 0.0), p(1.0, 1.0), p(0.0, 1.0));
     let (t, r, b, l, c) = (p(0.5, 0.0), p(1.0, 0.5), p(0.5, 1.0), p(0.0, 0.5), p(0.5, 0.5));
@@ -826,7 +826,7 @@ fn north_house(h: i32) -> Vec<Pos2> {
 
 /// The corner of house `h` nearest the chart's centre (where its sign number
 /// goes), as an index into `north_house(h)`.
-fn north_inner_corner(h: i32) -> usize {
+pub(crate) fn north_inner_corner(h: i32) -> usize {
     let c = Pos2::new(0.5, 0.5);
     let pts = north_house(h);
     (0..pts.len()).min_by(|&a, &b| pts[a].distance(c).total_cmp(&pts[b].distance(c))).unwrap_or(0)

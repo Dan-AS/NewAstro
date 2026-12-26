@@ -2349,7 +2349,14 @@ impl NewAstroApp {
         if let Some(tab) = self.tabs.get(self.current) {
             let (tp_year, varsha_year) = (tab.doc.tp_year, tab.doc.varsha_year);
             if self.av_tool.open {
-                crate::tools::ashtakavarga_window(ctx, &mut self.av_tool, &tab.doc.chart, tp_year, varsha_year);
+                crate::tools::ashtakavarga_window(
+                    ctx,
+                    &mut self.av_tool,
+                    &tab.doc.chart,
+                    tp_year,
+                    varsha_year,
+                    self.prefs.chart_layout,
+                );
             }
             if self.shadbala_tool.open {
                 yuddha_changed = crate::tools::shadbala_window(

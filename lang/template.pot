@@ -3752,6 +3752,10 @@ msgid "Follow system"
 msgstr ""
 
 #: app/src/tools.rs
+msgid "Bhinna ashtakavarga (BAV) with reference to {sign}. Positions in {chart} are highlighted; totals beside the names."
+msgstr ""
+
+#: app/src/tools.rs
 msgid "Divisional chart"
 msgstr ""
 

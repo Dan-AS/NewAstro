@@ -2,7 +2,7 @@
 //! and Planet Return.
 
 use crate::i18n::tr;
-use eframe::egui::{self, Align2, Color32, Rect, Sense, Stroke, StrokeKind, Vec2};
+use eframe::egui::{self, Align2, Color32, Pos2, Rect, Sense, Stroke, StrokeKind, Vec2};
 use jyotish::ashtakavarga::Ashtakavarga;
 use jyotish::chart::Body;
 use jyotish::ephemeris::NodeType;
@@ -10,7 +10,7 @@ use jyotish::shadbala::Shadbala;
 use jyotish::transit::{Returns, SignStay};
 use jyotish::{varga, Chart, Planet, Rasi};
 
-use crate::chart_view::cell_of;
+use crate::chart_view::{cell_of, Layout};
 use crate::theme;
 
 pub struct AshtakavargaTool {
@@ -64,15 +64,99 @@ fn chart_key(chart: &Chart) -> ChartKey {
     ([chart.jd_ut, b.latitude, b.longitude, b.utc_offset()].map(f64::to_bits), chart.settings)
 }
 
-/// One South Indian grid of bindus with a label in the middle.
-pub(crate) fn mini_chart(
-    ui: &egui::Ui,
-    rect: Rect,
-    values: &[u8; 12],
-    label: &str,
+/// The bindus of one ashtakavarga chart, by sign.
+pub(crate) struct Bindus {
+    values: [u8; 12],
+    label: &'static str,
     color: Color32,
-    highlight: Option<Rasi>,
-) {
+    /// The sign its planet (or the lagna) is in.
+    position: Option<Rasi>,
+}
+
+/// The charts of an ashtakavarga: SAV, the lagna's and the seven planets'.
+pub(crate) fn bindu_charts(av: &Ashtakavarga, rasi_of: impl Fn(Body) -> Rasi) -> Vec<Bindus> {
+    let pal = theme::pal();
+    let lagna = Some(rasi_of(Body::Lagna));
+    let mut charts = vec![
+        Bindus { values: av.sav, label: "SAV", color: pal.text, position: None },
+        Bindus { values: av.lagna_bav, label: "As", color: pal.lagna, position: lagna },
+    ];
+    charts.extend(Planet::SEVEN.map(|p| Bindus {
+        values: av.bav[p.idx()],
+        label: p.abbr(),
+        color: theme::planet_color(p),
+        position: Some(rasi_of(Body::Planet(p))),
+    }));
+    charts
+}
+
+/// The line above the charts in the North Indian layout.
+pub(crate) fn north_bindus_note(lagna: Rasi, n: u32) -> String {
+    trf!("Bhinna ashtakavarga (BAV) with reference to {sign}. Positions in {chart} are highlighted; totals beside the names.", sign = tr(lagna.name()), chart = varga::short_name(n).replace('D', "D-"))
+}
+
+/// One chart of bindus in the South or North Indian layout.
+pub(crate) fn draw_bindus(ui: &egui::Ui, rect: Rect, b: &Bindus, layout: Layout, lagna: Rasi) {
+    match layout {
+        Layout::South => south_bindus(ui, rect, b),
+        Layout::North => north_bindus(ui, rect, b, lagna),
+    }
+}
+
+/// Bindus by house from `lagna` (the 1st first).
+fn by_house(values: &[u8; 12], lagna: Rasi) -> [u8; 12] {
+    std::array::from_fn(|h| values[lagna.nth(h as i32 + 1).idx()])
+}
+
+/// A North Indian chart of bindus, the lagna's house at the top; its name and
+/// total above it. As in JH, the SAV has the lagna's sign number.
+fn north_bindus(ui: &egui::Ui, rect: Rect, b: &Bindus, lagna: Rasi) {
+    use crate::chart_view::{north_house, north_inner_corner};
+    let pal = theme::pal();
+    let p = ui.painter_at(rect.expand(1.0));
+    let title_h = rect.height() * 0.14;
+    let side = rect.height() - title_h;
+    let area = Rect::from_min_size(Pos2::new(rect.center().x - side / 2.0, rect.top() + title_h), Vec2::splat(side));
+    let at = |q: Pos2| area.min + q.to_vec2() * side;
+    let mid = area.min.y - title_h / 2.0;
+    p.text(Pos2::new(area.center().x, mid), Align2::CENTER_CENTER, b.label, theme::serif(title_h * 0.85), b.color);
+    let total: u32 = b.values.iter().map(|&v| v as u32).sum();
+    p.text(
+        Pos2::new(area.right(), mid),
+        Align2::RIGHT_CENTER,
+        total.to_string(),
+        theme::serif(title_h * 0.6),
+        pal.arudha,
+    );
+
+    p.rect_filled(area, 0.0, pal.panel_bg);
+    let house = |h: i32| north_house(h).into_iter().map(at).collect::<Vec<_>>();
+    if let Some(r) = b.position {
+        p.add(egui::Shape::convex_polygon(house(lagna.count_to(r)), pal.highlight, Stroke::NONE));
+    }
+    let stroke = Stroke::new(1.0, pal.grid);
+    p.rect_stroke(area, 0.0, stroke, StrokeKind::Inside);
+    p.line_segment([area.left_top(), area.right_bottom()], stroke);
+    p.line_segment([area.right_top(), area.left_bottom()], stroke);
+    let diamond = vec![area.center_top(), area.right_center(), area.center_bottom(), area.left_center()];
+    p.add(egui::Shape::closed_line(diamond, stroke));
+
+    for (h, v) in (1..).zip(by_house(&b.values, lagna)) {
+        let pts = house(h);
+        let centre = pts.iter().fold(Vec2::ZERO, |a, q| a + q.to_vec2()) / pts.len() as f32;
+        p.text(centre.to_pos2(), Align2::CENTER_CENTER, v.to_string(), theme::serif(side * 0.105), pal.text);
+    }
+    if b.position.is_none() {
+        let corner = house(1)[north_inner_corner(1)];
+        let number = (lagna.0 + 1).to_string();
+        let size = side * 0.075;
+        p.text(corner - Vec2::new(0.0, size * 0.95), Align2::CENTER_CENTER, number, theme::serif(size), pal.lagna);
+    }
+}
+
+/// A South Indian grid of bindus with its name and total in the middle.
+fn south_bindus(ui: &egui::Ui, rect: Rect, b: &Bindus) {
+    let Bindus { values, label, color, position } = *b;
     let p = ui.painter_at(rect.expand(1.0));
     let cell = rect.width() / 4.0;
     let stroke = Stroke::new(1.0, theme::pal().grid);
@@ -80,7 +164,7 @@ pub(crate) fn mini_chart(
     for r in Rasi::ALL {
         let (row, col) = cell_of(r);
         let cr = Rect::from_min_size(rect.min + Vec2::new(col as f32 * cell, row as f32 * cell), Vec2::splat(cell));
-        let fill = if highlight == Some(r) { theme::pal().highlight } else { theme::pal().panel_bg };
+        let fill = if position == Some(r) { theme::pal().highlight } else { theme::pal().panel_bg };
         p.rect_filled(cr, 0.0, fill);
         p.rect_stroke(cr, 0.0, stroke, StrokeKind::Inside);
         p.text(cr.center(), Align2::CENTER_CENTER, values[r.idx()].to_string(), font.clone(), theme::pal().text);
@@ -106,13 +190,14 @@ pub fn ashtakavarga_window(
     natal: &Chart,
     tp_year: i32,
     varsha_year: i32,
+    layout: Layout,
 ) {
     let mut open = tool.open;
     crate::widgets::window(ctx, "Ashtakavarga").open(&mut open).default_size([620.0, 720.0]).resizable(true).show(
         ctx,
         |ui| {
             if let Some((chart, _)) = tool.chart.ui(ui, natal, tp_year, varsha_year) {
-                ashtakavarga_contents(ui, tool, &chart);
+                ashtakavarga_contents(ui, tool, &chart, layout);
             }
         },
     );
@@ -120,7 +205,7 @@ pub fn ashtakavarga_window(
 }
 
 /// The Ashtakavarga grids (window and phone section).
-pub fn ashtakavarga_contents(ui: &mut egui::Ui, tool: &mut AshtakavargaTool, chart: &Chart) {
+pub fn ashtakavarga_contents(ui: &mut egui::Ui, tool: &mut AshtakavargaTool, chart: &Chart, layout: Layout) {
     let n = tool.varga;
     crate::widgets::row(ui, |ui| {
         ui.label(tr("Divisional chart"));
@@ -141,24 +226,22 @@ pub fn ashtakavarga_contents(ui: &mut egui::Ui, tool: &mut AshtakavargaTool, cha
     let rasi_of = |b: Body| chart.varga_rasi(b, n);
     let lagna = rasi_of(Body::Lagna);
     let av = Ashtakavarga::compute(|p| rasi_of(Body::Planet(p)), lagna);
-    ui.label(trf!("Bhinna ashtakavarga (BAV) with reference to {sign}. Positions in {chart} are highlighted; totals in the center.", sign = tr(lagna.name()), chart = varga::short_name(n).replace('D', "D-")));
+    let note = match layout {
+        Layout::South => trf!("Bhinna ashtakavarga (BAV) with reference to {sign}. Positions in {chart} are highlighted; totals in the center.", sign = tr(lagna.name()), chart = varga::short_name(n).replace('D', "D-")),
+        Layout::North => north_bindus_note(lagna, n),
+    };
+    ui.label(note);
     ui.add_space(6.0);
 
-    let mut grids: Vec<([u8; 12], String, Color32, Option<Rasi>)> = vec![
-        (av.sav, "SAV".into(), theme::pal().text, None),
-        (av.lagna_bav, "As".into(), theme::pal().lagna, Some(lagna)),
-    ];
-    for p in Planet::SEVEN {
-        grids.push((av.bav[p.idx()], p.abbr().into(), theme::planet_color(p), Some(rasi_of(Body::Planet(p)))));
-    }
+    let grids = bindu_charts(&av, rasi_of);
     let gap = 14.0;
     let avail = ui.available_size();
     let size = ((avail.x - 2.0 * gap) / 3.0).min((avail.y - 2.0 * gap) / 3.0).max(90.0);
     let (area, _) = ui.allocate_exact_size(Vec2::new(size * 3.0 + gap * 2.0, size * 3.0 + gap * 2.0), Sense::hover());
-    for (i, (values, label, color, hl)) in grids.iter().enumerate() {
+    for (i, bindus) in grids.iter().enumerate() {
         let (row, col) = (i / 3, i % 3);
         let r = Rect::from_min_size(area.min + Vec2::new(col as f32, row as f32) * (size + gap), Vec2::splat(size));
-        mini_chart(ui, r, values, label, *color, *hl);
+        draw_bindus(ui, r, bindus, layout, lagna);
     }
 }
 
@@ -2435,5 +2518,32 @@ mod annual_picker_tests {
         let mut p = AnnualPicker { source: Source::Varsha, ..Default::default() };
         let first = pick(&mut p, &natal, 2001, 2001).0;
         assert_ne!(pick(&mut p, &moved, 2001, 2001).0.lagna, first.lagna);
+    }
+}
+
+#[cfg(test)]
+mod bindu_tests {
+    use super::*;
+    use crate::planet_info::Source;
+
+    /// JH's North Indian SAV of Blair's natal, TP and Varshaphala charts
+    /// (`TP_Varsha_Check/northAsh_*.png`), by house from the lagna.
+    #[test]
+    fn north_sav_as_jh() {
+        let file = concat!(env!("CARGO_MANIFEST_DIR"), "/../../tests/fixtures/TonyBlair.jhd");
+        let birth = jyotish::fileio::load(std::path::Path::new(file)).unwrap();
+        let natal = Chart::compute(&birth, Default::default()).unwrap();
+        for (source, jh) in [
+            (Source::Natal, [24, 29, 26, 26, 24, 26, 29, 26, 30, 39, 36, 22]),
+            (Source::Tp, [25, 27, 28, 33, 26, 39, 26, 29, 27, 25, 33, 19]),
+            (Source::Varsha, [27, 28, 39, 32, 26, 31, 23, 25, 20, 26, 32, 28]),
+        ] {
+            let c = match source {
+                Source::Natal => natal.clone(),
+                _ => AnnualPicker::default().annual(&natal, source == Source::Tp, 2026).unwrap(),
+            };
+            let av = Ashtakavarga::compute(|p| c.rasi(p), c.lagna_rasi());
+            assert_eq!(by_house(&av.sav, c.lagna_rasi()), jh, "{source:?}");
+        }
     }
 }

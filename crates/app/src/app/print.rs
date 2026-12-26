@@ -716,7 +716,9 @@ impl NewAstroApp {
                 Item::BirthInfo => pages.extend(flow_pages(ui, body, &title, self.birth_blocks(tab, source))),
                 Item::Shadbala => pages.extend(flow_pages(ui, body, &title, shadbala_blocks(tab.doc.of(source)))),
                 Item::BhavaBala => pages.extend(flow_pages(ui, body, &title, bhavabala_blocks(tab.doc.of(source)))),
-                Item::Ashtakavarga => pages.push(ashtakavarga_page(&tab.doc.of(source).chart, title)),
+                Item::Ashtakavarga => {
+                    pages.push(ashtakavarga_page(&tab.doc.of(source).chart, title, self.prefs.chart_layout))
+                }
                 Item::Vimsopaka => {
                     pages.extend(flow_pages(ui, body, &title, vimsopaka_blocks(&tab.doc.of(source).chart)))
                 }
@@ -1279,31 +1281,30 @@ fn dasa_box(ui: &egui::Ui, rect: Rect, title: &str, rows: &[BoxRow], size: f32) 
 }
 
 /// The Ashtakavarga grids (as in the tool) and every bindu in a table.
-fn ashtakavarga_page<'a>(chart: &'a Chart, title: String) -> PageSpec<'a> {
+fn ashtakavarga_page<'a>(chart: &'a Chart, title: String, layout: chart_view::Layout) -> PageSpec<'a> {
     let draw = move |ui: &mut egui::Ui, body: Rect| {
         use jyotish::ashtakavarga::Ashtakavarga;
         let lagna = chart.varga_rasi(Body::Lagna, 1);
         let av = Ashtakavarga::compute(|p| chart.rasi(p), lagna);
         let pal = theme::pal();
         let p = ui.painter();
-        let caption = trf!(
-            "Bhinna ashtakavarga (BAV) with reference to {sign}; positions highlighted, totals in the centre.",
-            sign = tr(lagna.name())
-        );
+        let caption = match layout {
+            chart_view::Layout::South => trf!(
+                "Bhinna ashtakavarga (BAV) with reference to {sign}; positions highlighted, totals in the centre.",
+                sign = tr(lagna.name())
+            ),
+            chart_view::Layout::North => crate::tools::north_bindus_note(lagna, 1),
+        };
         let r = p.text(body.left_top(), Align2::LEFT_TOP, caption, theme::serif(NOTE), pal.text);
-        let mut grids: Vec<([u8; 12], String, Color32, Option<jyotish::Rasi>)> =
-            vec![(av.sav, "SAV".into(), pal.text, None), (av.lagna_bav, "As".into(), pal.lagna, Some(lagna))];
-        for pl in Planet::SEVEN {
-            grids.push((av.bav[pl.idx()], pl.abbr().into(), theme::planet_color(pl), Some(chart.rasi(pl))));
-        }
+        let grids = crate::tools::bindu_charts(&av, |b| chart.varga_rasi(b, 1));
         let top = r.bottom() + 12.0;
         let size = ((body.width() - 2.0 * GAP) / 3.0).min((body.height() * 0.68 - (top - body.top())) / 3.0);
         let left = body.center().x - (3.0 * size + 2.0 * GAP) / 2.0;
-        for (i, (values, label, color, hl)) in grids.iter().enumerate() {
+        for (i, bindus) in grids.iter().enumerate() {
             let (row, col) = ((i / 3) as f32, (i % 3) as f32);
             let rect =
                 Rect::from_min_size(Pos2::new(left + col * (size + GAP), top + row * (size + GAP)), Vec2::splat(size));
-            crate::tools::mini_chart(ui, rect, values, label, *color, *hl);
+            crate::tools::draw_bindus(ui, rect, bindus, layout, lagna);
         }
         // Bindus per sign.
         let mut cols = vec![Col::new("")];
@@ -2346,6 +2347,7 @@ mod tests {
     /// Development aid: `NEWASTRO_PDF=out.pdf cargo test -p newastro --lib
     /// sample_report -- --ignored` prints every page for the sample chart
     /// (`NEWASTRO_LANG=pt-BR` in a language, `NEWASTRO_PDF_SOURCE=tp|varsha`, `NEWASTRO_PDF_MONO=1` for the others,
+    /// `NEWASTRO_LAYOUT=north` for North Indian charts,
     /// `NEWASTRO_PDF_DEITIES_ALL=1` for the deities of every varga,
     /// `NEWASTRO_PDF_LORDS=1,9` and `NEWASTRO_PDF_PLANETS=1,9` for the House
     /// Lords and Planet Descriptions charts).
@@ -2365,6 +2367,9 @@ mod tests {
             _ => Source::Natal,
         };
         app.print.mono = std::env::var("NEWASTRO_PDF_MONO").is_ok();
+        if std::env::var("NEWASTRO_LAYOUT").as_deref() == Ok("north") {
+            app.prefs.chart_layout = chart_view::Layout::North;
+        }
         app.print.deities_all = std::env::var("NEWASTRO_PDF_DEITIES_ALL").is_ok();
         if let Ok(v) = std::env::var("NEWASTRO_PDF_LORDS") {
             app.print.lord_vargas = v.split(',').filter_map(|n| n.parse().ok()).collect();
