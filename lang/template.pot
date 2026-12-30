@@ -2820,6 +2820,18 @@ msgid "{dasa} — level {level} ({name})\n−/+ change level, ⇧/⇩ or wheel t
 msgstr ""
 
 #: app/src/dasa_view.rs
+msgid "Entry chart"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Open a chart for the moment this period starts, at the birth place"
+msgstr ""
+
+#: app/src/dasa_view.rs
+msgid "Entry {period}"
+msgstr ""
+
+#: app/src/dasa_view.rs
 msgid "This dasa panel as a PNG"
 msgstr ""
 

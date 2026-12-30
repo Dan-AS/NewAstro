@@ -341,6 +341,8 @@ pub struct DasaPanel {
     /// Where a nakshatra dasa starts (the Option window): the Moon's own
     /// star in the rasi chart unless changed.
     pub start: NakStart,
+    /// The period last right-clicked (desktop), for its Entry chart.
+    pub clicked: Option<Period>,
 }
 
 /// Age at `jd` of a native born at `birth` ("52y 4m"); None before birth.
@@ -390,6 +392,7 @@ impl DasaPanel {
             age: true,
             shown: None,
             start: NakStart::default(),
+            clicked: None,
         }
     }
 
@@ -538,6 +541,13 @@ pub fn draw(
         p = next_period(&*sys, &period, level);
         periods.push(period);
     }
+    // Kept while the menu is open; None below the last period.
+    if resp.secondary_clicked() {
+        state.clicked = resp
+            .interact_pointer_pos()
+            .filter(|p| p.y >= inner.top())
+            .and_then(|p| periods.get(((p.y - inner.top()) / line_h) as usize).cloned());
+    }
     let notes: Vec<Option<String>> = periods.iter().map(|p| sys.annotation(p)).collect();
     let starts: Vec<DateTime> = periods.iter().map(|p| DateTime::from_jd_ut(p.start, utc_offset)).collect();
     let ages: Vec<Option<String>> =
@@ -621,9 +631,50 @@ pub fn draw(
     })
 }
 
+/// "Entry chart" in a period's right-click menu; true when picked.
+pub fn entry_button(ui: &mut Ui) -> bool {
+    let picked = ui
+        .button(tr("Entry chart"))
+        .on_hover_text(tr("Open a chart for the moment this period starts, at the birth place"))
+        .clicked();
+    if picked {
+        ui.close();
+    }
+    picked
+}
+
+/// "Me-Rahu", "Sag-Cap"; a mahadasa in full: "Mercury", "Sagittarius".
+fn entry_name(p: &Period) -> String {
+    let mut parts: Vec<&str> = p.path.iter().map(|l| l.label()).collect();
+    if parts.len() == 1 || !matches!(p.lord(), DasaLord::Rasi(_)) {
+        *parts.last_mut().expect("period path is never empty") = lord_name(p.lord());
+    }
+    parts.join("-")
+}
+
+/// The chart of the moment `p` starts, at the birth place and in the birth's
+/// time zone, so its time is the one the dasa list shows.
+pub fn entry_chart(p: &Period, birth: &jyotish::BirthData) -> jyotish::BirthData {
+    jyotish::BirthData {
+        name: trf!("Entry {period}", period = entry_name(p)),
+        datetime: DateTime::from_jd_ut(p.start, birth.utc_offset()),
+        rodden: 0,
+        gender: None,
+        ..birth.clone()
+    }
+}
+
 /// Phone view: the mahadasas as a tree. Tapping a period shows its
-/// sub-periods (and so on down); tapping it again hides them.
-pub fn draw_tree(ui: &mut Ui, state: &mut DasaPanel, natal: &Chart, annual: Annual, utc_offset: f64, now: f64) {
+/// sub-periods (and so on down); tapping it again hides them. Returns the
+/// period whose Entry chart was picked (long press).
+pub fn draw_tree(
+    ui: &mut Ui,
+    state: &mut DasaPanel,
+    natal: &Chart,
+    annual: Annual,
+    utc_offset: f64,
+    now: f64,
+) -> Option<Period> {
     use eframe::egui;
     let (sys, chart) = (state.system(natal, annual), annual_chart(natal, annual));
     // A lifetime (or the annual chart's year): from birth to 120 years on,
@@ -636,6 +687,7 @@ pub fn draw_tree(ui: &mut Ui, state: &mut DasaPanel, natal: &Chart, annual: Annu
     let mds: Vec<Period> = sys.mahadasas().into_iter().filter(|p| p.end > chart.jd_ut && p.start < until).collect();
     let size = 17.0;
     let mut toggle = None;
+    let mut entry = None;
     #[allow(clippy::too_many_arguments)]
     fn rows(
         ui: &mut egui::Ui,
@@ -647,6 +699,7 @@ pub fn draw_tree(ui: &mut Ui, state: &mut DasaPanel, natal: &Chart, annual: Annu
         size: f32,
         age_from: Option<f64>,
         toggle: &mut Option<Vec<DasaLord>>,
+        entry: &mut Option<Period>,
     ) {
         for p in periods {
             let depth = p.path.len() - 1;
@@ -705,17 +758,24 @@ pub fn draw_tree(ui: &mut Ui, state: &mut DasaPanel, natal: &Chart, annual: Annu
                 let pos = Pos2::new((rect.right() - 4.0).max(d.right() + size * 0.6), mid);
                 painter.text(pos, Align2::RIGHT_CENTER, age, font, theme::pal().text.gamma_multiply(0.7));
             }
+            egui::Popup::context_menu(&r).show(|ui| {
+                crate::theme::menu(ui, |ui| {
+                    if entry_button(ui) {
+                        *entry = Some(p.clone());
+                    }
+                })
+            });
             if r.clicked() && depth < 5 {
                 *toggle = Some(p.path.clone());
             }
             if open && depth < 5 {
-                rows(ui, sys, &sys.subdivide(p), expanded, now, off, size, age_from, toggle);
+                rows(ui, sys, &sys.subdivide(p), expanded, now, off, size, age_from, toggle, entry);
             }
         }
     }
     ui.spacing_mut().item_spacing.y = 2.0;
     let age_from = state.age.then_some(natal.jd_ut);
-    rows(ui, &*sys, &mds, &state.expanded, now, utc_offset, size, age_from, &mut toggle);
+    rows(ui, &*sys, &mds, &state.expanded, now, utc_offset, size, age_from, &mut toggle, &mut entry);
     if let Some(path) = toggle {
         if let Some(i) = state.expanded.iter().position(|p| *p == path) {
             // Closing a period also closes everything under it.
@@ -725,6 +785,7 @@ pub fn draw_tree(ui: &mut Ui, state: &mut DasaPanel, natal: &Chart, annual: Annu
             state.expanded.push(path);
         }
     }
+    entry
 }
 
 #[cfg(test)]
@@ -967,6 +1028,29 @@ mod copy_tests {
         v.choice = DasaChoice::Narayana(1);
         assert_eq!(v.title(), "Narayana (D1)");
         assert_eq!(v.system(&c, Annual::Natal).mahadasas(), DasaChoice::Narayana(1).build(&c).mahadasas());
+    }
+
+    /// The Entry chart's name, and its moment to the second.
+    #[test]
+    fn entry_charts() {
+        use jyotish::{Planet, Rasi};
+        let (me, ra) = (DasaLord::Planet(Planet::Mercury), DasaLord::Planet(Planet::Rahu));
+        let (sag, cap) = (DasaLord::Rasi(Rasi(8)), DasaLord::Rasi(Rasi(9)));
+        let name = |path: &[DasaLord]| entry_name(&Period { path: path.to_vec(), start: 0.0, end: 1.0 });
+        assert_eq!(name(&[me]), "Mercury");
+        assert_eq!(name(&[me, ra]), "Me-Rahu");
+        assert_eq!(name(&[sag]), "Sagittarius");
+        assert_eq!(name(&[sag, cap]), "Sag-Cap");
+
+        let c = blair();
+        let p = DasaChoice::Vimshottari.build(&c).running(c.jd_ut + 9000.0, 2).pop().unwrap();
+        let b = entry_chart(&p, &c.birth);
+        assert!(b.name.starts_with("Entry "));
+        assert!((b.jd_ut() - p.start).abs() * 86400.0 < 0.51);
+        assert_eq!(
+            (b.latitude, b.longitude, b.utc_offset()),
+            (c.birth.latitude, c.birth.longitude, c.birth.utc_offset())
+        );
     }
 
     /// The start of the period running at `jd` at `level`.

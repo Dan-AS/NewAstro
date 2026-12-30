@@ -508,10 +508,16 @@ impl NewAstroApp {
         let body = dasa_view::draw(ui, resp.body, state, &tab.doc.chart, annual, offset, jyotish::time::now_jd_ut());
         let mut copy_image = false;
         let mut go_to_date = false;
+        let mut entry = None;
         let mut open_options = false;
         egui::Popup::context_menu(&body).show(|ui| {
             crate::theme::menu(ui, |ui| {
                 ui.set_min_width(180.0);
+                if let Some(p) = &state.clicked {
+                    if dasa_view::entry_button(ui) {
+                        entry = Some(dasa_view::entry_chart(p, &tab.doc.chart.birth));
+                    }
+                }
                 if ui
                     .button(tr("Go to date…"))
                     .on_hover_text(tr("Move the list to the period running on a date"))
@@ -582,6 +588,9 @@ impl NewAstroApp {
         }
         if go_to_date {
             self.go_to_date.show(idx);
+        }
+        if let Some(birth) = entry {
+            self.add_event_charts(vec![birth]);
         }
         if open_options {
             self.dasa_options.show(idx);

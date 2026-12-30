@@ -372,7 +372,7 @@ impl NewAstroApp {
         ui.weak(tr("Tap the title to change the dasa or copy it; tap a period for its sub-periods."));
         ui.add_space(4.0);
         let offset = natal.birth.utc_offset();
-        dasa_view::draw_tree(ui, state, &natal, which, offset, jyotish::time::now_jd_ut());
+        let entry = dasa_view::draw_tree(ui, state, &natal, which, offset, jyotish::time::now_jd_ut());
         ui.add_space(8.0);
         let mut yuddha_changed = false;
         egui::CollapsingHeader::new(egui::RichText::new("Shadbala").strong().size(18.0)).id_salt("phone_sb").show(
@@ -399,6 +399,9 @@ impl NewAstroApp {
         );
         if yuddha_changed {
             self.recompute_all();
+        }
+        if let Some(p) = entry {
+            self.add_event_charts(vec![dasa_view::entry_chart(&p, &natal.birth)]);
         }
     }
 
