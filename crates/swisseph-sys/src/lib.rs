@@ -44,8 +44,10 @@ pub const SEFLG_SIDEREAL: int32 = 64 * 1024;
 pub const SE_SIDM_FAGAN_BRADLEY: int32 = 0;
 pub const SE_SIDM_LAHIRI: int32 = 1;
 pub const SE_SIDM_RAMAN: int32 = 3;
+pub const SE_SIDM_USHASHASHI: int32 = 4;
 pub const SE_SIDM_KRISHNAMURTI: int32 = 5;
 pub const SE_SIDM_YUKTESHWAR: int32 = 7;
+pub const SE_SIDM_JN_BHASIN: int32 = 8;
 pub const SE_SIDM_TRUE_CITRA: int32 = 27;
 pub const SE_SIDM_TRUE_PUSHYA: int32 = 29;
 /// Galactic equator cutting the ecliptic mid-Mula and at the start of Ardra

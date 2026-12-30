@@ -45,6 +45,11 @@ pub enum Ayanamsa {
     Raman,
     Krishnamurti,
     Yukteshwar,
+    /// J.N. Bhasin's, as Swiss Ephemeris has it.
+    JnBhasin,
+    /// Usha and Shashi's ("Hindu Astrological Calculations", 1978), as Swiss
+    /// Ephemeris has it.
+    UshaShashi,
     FaganBradley,
     /// The galactic equator cuts the ecliptic in the middle of Mula and at
     /// the start of Ardra (Ernst Wilhelm, 2004).
@@ -62,7 +67,7 @@ pub enum Ayanamsa {
 }
 
 impl Ayanamsa {
-    pub const ALL: [Ayanamsa; 13] = [
+    pub const ALL: [Ayanamsa; 15] = [
         Ayanamsa::Lahiri,
         Ayanamsa::LahiriVp285,
         Ayanamsa::LahiriIcrc,
@@ -71,6 +76,8 @@ impl Ayanamsa {
         Ayanamsa::Raman,
         Ayanamsa::Krishnamurti,
         Ayanamsa::Yukteshwar,
+        Ayanamsa::JnBhasin,
+        Ayanamsa::UshaShashi,
         Ayanamsa::FaganBradley,
         Ayanamsa::ArdraGalacticPlane,
         Ayanamsa::DhruvaMula,
@@ -120,6 +127,8 @@ impl Ayanamsa {
             Ayanamsa::Raman => sys::SE_SIDM_RAMAN,
             Ayanamsa::Krishnamurti => sys::SE_SIDM_KRISHNAMURTI,
             Ayanamsa::Yukteshwar => sys::SE_SIDM_YUKTESHWAR,
+            Ayanamsa::JnBhasin => sys::SE_SIDM_JN_BHASIN,
+            Ayanamsa::UshaShashi => sys::SE_SIDM_USHASHASHI,
             Ayanamsa::FaganBradley => sys::SE_SIDM_FAGAN_BRADLEY,
             Ayanamsa::ArdraGalacticPlane => sys::SE_SIDM_GALEQU_MULA,
             Ayanamsa::DhruvaMula | Ayanamsa::DhruvaMula2 => sys::SE_SIDM_GALCENT_MULA_WILHELM,
@@ -144,6 +153,8 @@ impl Ayanamsa {
             Ayanamsa::Raman => "Raman",
             Ayanamsa::Krishnamurti => "KP",
             Ayanamsa::Yukteshwar => "Yukteshwar",
+            Ayanamsa::JnBhasin => "JN Bhasin",
+            Ayanamsa::UshaShashi => "Usha-Shashi",
             Ayanamsa::FaganBradley => "Fagan",
             Ayanamsa::ArdraGalacticPlane => "Ardra/Galactic Plane",
             Ayanamsa::DhruvaMula => "Dhruva/Mula (Wilhelm)",
@@ -726,6 +737,8 @@ mod ayanamsa_tests {
         assert!((v(Ayanamsa::ArdraGalacticPlane) - 23.4).abs() < 0.3, "{}", v(Ayanamsa::ArdraGalacticPlane));
         assert!((v(Ayanamsa::TrueMula) - 24.58).abs() < 0.05, "{}", v(Ayanamsa::TrueMula));
         assert!((v(Ayanamsa::DhruvaMula) - 20.2).abs() < 0.3, "{}", v(Ayanamsa::DhruvaMula));
+        assert!((v(Ayanamsa::JnBhasin) - 22.762).abs() < 0.002, "{}", v(Ayanamsa::JnBhasin));
+        assert!((v(Ayanamsa::UshaShashi) - 20.058).abs() < 0.002, "{}", v(Ayanamsa::UshaShashi));
     }
 
     /// Dhruva/Mula 2 against the values Ernst Wilhelm's program shows
