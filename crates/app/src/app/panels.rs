@@ -564,6 +564,14 @@ impl NewAstroApp {
                 if option_button(ui, state) {
                     open_options = true;
                 }
+                if ui
+                    .button(tr("Go to date…"))
+                    .on_hover_text(tr("Move the list to the period running on a date"))
+                    .clicked()
+                {
+                    go_to_date = true;
+                    ui.close();
+                }
                 if ui.button(tr("Go to current period")).clicked() {
                     state.go_to_now();
                 }
