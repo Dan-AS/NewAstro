@@ -22,6 +22,10 @@
 //! Petersburg". Dates before the Gregorian reform (15 October 1582) are
 //! taken as Julian, as are dates marked "O.S.".
 //!
+//! Or as Indian books caption their charts: "Chart 3. Male, born 6-8-1906 at
+//! 12-38 p.m. (LMT) at 17 N 46, 83 E 17.", also with "June 9, 1961", "6h.
+//! 00m.", a place ("at Delhi") or the zone in hours ("5h.30m. E").
+//!
 //! Or as the app itself writes birth data, copied out of its PDF report: the
 //! report's table ("NameSteve Jobs", "DateThu 24-02-1955", "Time zone-8 (DST
 //! 0)", labels run into the values), the South Indian chart's centre (name,
@@ -63,6 +67,8 @@ pub struct ClipChart {
     /// Astro-Databank's tropical Sun, Moon and ascendant ("Astrology data"),
     /// in degrees, to check the chart against.
     pub checks: Vec<(jyotish::chart::Body, f64)>,
+    /// What the user should know about how it was read, for the form.
+    pub notes: Vec<String>,
 }
 
 impl ClipChart {
@@ -97,6 +103,9 @@ pub fn parse(text: &str) -> ClipChart {
     let mut out = ClipChart::default();
     let lines: Vec<&str> = text.lines().map(|l| l.trim_end_matches('\r')).collect();
     if let Some(c) = parse_report(&lines) {
+        return c;
+    }
+    if let Some(c) = parse_captions(&lines) {
         return c;
     }
     for (i, line) in lines.iter().enumerate() {
@@ -576,6 +585,315 @@ fn parse_line(line: &str) -> ClipChart {
     out
 }
 
+/// "Chart 3." at the start of a book's caption: the words after it.
+fn after_chart_number(line: &str) -> Option<&str> {
+    let rest = line.trim_start().strip_prefix("Chart ")?.trim_start();
+    let (number, rest) = rest.split_once([' ', '\t'])?;
+    let digits = number.trim_end_matches(['.', ':']);
+    // "l" and "I" are a "1" misread when the book was scanned.
+    let ok = !digits.is_empty() && digits.chars().all(|c| c.is_ascii_digit() || matches!(c, 'l' | 'I'));
+    (ok && digits.len() < number.len()).then_some(rest)
+}
+
+fn has_born(line: &str) -> bool {
+    line.split_whitespace().any(|w| w.trim_end_matches([':', ',']).eq_ignore_ascii_case("born"))
+}
+
+/// Captions as Indian books print them, "Chart 3. Male, born 6-8-1906 at
+/// 12-38 p.m. (LMT) at 17 N 46, 83 E 17." (see the module notes). Of several
+/// the first is read, and a note says so.
+fn parse_captions(lines: &[&str]) -> Option<ClipChart> {
+    // A caption may run over a few lines.
+    let mut entries: Vec<Vec<&str>> = Vec::new();
+    for line in lines.iter().filter(|l| !l.trim().is_empty()) {
+        let next = after_chart_number(line).is_some()
+            || (has_born(line) && entries.last().is_some_and(|e| e.iter().any(|l| has_born(l))));
+        match entries.last_mut() {
+            Some(e) if !next => e.push(line),
+            _ => entries.push(vec![line]),
+        }
+    }
+    let mut charts = entries.iter().filter_map(|e| parse_caption(e));
+    let mut first = charts.next()?;
+    let others = charts.count();
+    if others > 0 {
+        first.notes.push(trf!("The clipboard has {n} charts: only the first was read.", n = others + 1));
+    }
+    Some(first)
+}
+
+fn parse_caption(lines: &[&str]) -> Option<ClipChart> {
+    let numbered = after_chart_number(lines.first()?);
+    let first = numbered.unwrap_or(lines[0]);
+    let text = std::iter::once(first).chain(lines[1..].iter().copied()).collect::<Vec<_>>().join(" ");
+    let text = text.replace(['(', ')', '[', ']'], " ").replace(['–', '—'], "-").replace([',', ';'], " , ");
+    let words: Vec<&str> = text.split_whitespace().map(|w| w.trim_end_matches(':')).filter(|w| !w.is_empty()).collect();
+    let born = words.iter().position(|w| w.eq_ignore_ascii_case("born"))?;
+    let mut out = ClipChart::default();
+
+    // "Male", "Female" or a name.
+    use jyotish::birth::Gender;
+    let who = words[..born].join(" ").replace(" ,", ",");
+    let who = who.trim().trim_end_matches(',');
+    out.gender = Gender::ALL.into_iter().find(|g| g.label().eq_ignore_ascii_case(who));
+    if out.gender.is_none() {
+        out.name = clean_name(who);
+    }
+
+    // The date: "6-8-1906", "May 7, 1861" or "16th August 1992"; "29/30" is
+    // the night between two days.
+    let mut at = born + 1;
+    if words.get(at).is_some_and(|w| w.eq_ignore_ascii_case("on")) {
+        at += 1;
+    }
+    let (date, night, numeric, after) = caption_date(&words, at)?;
+    // Without a chart number, only what no other format here looks like.
+    if numbered.is_none() && !(has_born(first) && (numeric || out.gender.is_some())) {
+        return None;
+    }
+
+    let words = &words[after..];
+    let lower: Vec<String> = words.iter().map(|w| w.trim_end_matches('.').to_lowercase()).collect();
+    let word = |i: usize| lower.get(i).map_or("", |w| w.as_str());
+    let mut place = String::new();
+    let mut time_end = None;
+    let mut i = 0;
+    while i < words.len() {
+        if out.time.is_none() {
+            if let Some((time, n)) = caption_time(&lower[i..]) {
+                out.time = Some(time);
+                i += n;
+                time_end = Some(i);
+                continue;
+            }
+        } else if let Some((offset, n)) = zone_hours(&lower[i..]) {
+            out.utc_offset = Some(offset);
+            i += n;
+            continue;
+        }
+        if let Some((v, is_lat, n)) = caption_coordinate(&lower[i..]) {
+            if is_lat {
+                out.latitude = Some(v);
+            } else {
+                out.longitude = Some(v);
+            }
+            i += n;
+            continue;
+        }
+        let w = words[i].trim_end_matches('.');
+        // IST, misread when the book was scanned.
+        let up = if matches!(w, "1ST" | "lST") { "IST" } else { w };
+        if up == "LMT" {
+            out.local_mean_time = true;
+        } else if let Some(&(_, hours, dst)) = ZONES.iter().find(|(z, ..)| *z == up) {
+            out.utc_offset.get_or_insert(hours);
+            out.dst = dst;
+        } else if time_end == Some(i) && (2..=4).contains(&w.len()) && w.chars().all(|c| c.is_ascii_uppercase()) {
+            // A zone not in the list ("ZST"): left to the place.
+        } else if words[i] == "," {
+            place.push(',');
+        } else if !matches!(word(i), "at" | "on" | "about" | "approximately" | "time" | "zone" | "war" | "")
+            // Text after the coordinates is no longer the caption's.
+            && (out.latitude.is_none() || out.longitude.is_none())
+        {
+            place.push(' ');
+            place.push_str(words[i]);
+        }
+        i += 1;
+    }
+    if out.local_mean_time {
+        out.utc_offset = out.longitude.map(|lon| lon / 15.0);
+    }
+
+    // The night of 29/30: after midnight it is the 30th.
+    let (mut y, mut m, mut d) = date;
+    let julian = date < (1582, 10, 15);
+    if julian {
+        (y, m, d) = jyotish::time::julian_to_gregorian(y, m, d);
+        out.julian = Some(date);
+    }
+    if night {
+        if out.time.is_some_and(|t| t.0 < 12) {
+            (y, m, d, _) = jyotish::time::revjul(jyotish::time::julday(y, m, d, 12.0) + 1.0);
+            out.julian = None;
+        }
+        out.notes.push(trf!(
+            "The date is given as a night between two days: {date} was taken, from the time.",
+            date = date_text((y, m, d))
+        ));
+    }
+    out.date = Some((y, m, d));
+
+    let mut parts: Vec<String> =
+        place.split(',').map(|p| p.trim().trim_end_matches('.').to_string()).filter(|p| !p.is_empty()).collect();
+    // "San Diego CA": the state apart.
+    if let Some((city, state)) = parts.first().and_then(|p| p.rsplit_once(' ')) {
+        if state.len() == 2 && state.chars().all(|c| c.is_ascii_uppercase()) {
+            let (city, state) = (city.to_string(), state.to_string());
+            parts.splice(..1, [city, state]);
+        }
+    }
+    out.city = parts.first().cloned();
+    if parts.len() > 1 {
+        out.region = Some(parts[1..].join(", "));
+    }
+    Some(out)
+}
+
+/// A caption's date at word `at`: year, month and day, whether it is a night
+/// between two days (then the first), whether it is all in numbers, and the
+/// word after it.
+#[allow(clippy::type_complexity)]
+fn caption_date(words: &[&str], at: usize) -> Option<((i32, u32, u32), bool, bool, usize)> {
+    // "12", "12th", "29/30".
+    let day = |w: &str| -> Option<(u32, bool)> {
+        let (a, b) = w.split_once('/').map_or((w, None), |(a, b)| (a, Some(b)));
+        let number = |s: &str| {
+            let s = s.trim_end_matches(|c: char| c.is_ascii_alphabetic() || c == '.');
+            s.parse::<u32>().ok().filter(|d| (1..=31).contains(d))
+        };
+        let night = match b {
+            Some(b) => number(b).map(|_| true)?,
+            None => false,
+        };
+        Some((number(a)?, night))
+    };
+    let valid = |y: i32, m: u32, d: u32| {
+        ((1..=12).contains(&m) && d <= jyotish::time::days_in_month(y, m)).then_some((y, m, d))
+    };
+    let first = words.get(at)?.trim_end_matches('.');
+    for sep in ['-', '/', '.'] {
+        let parts: Vec<&str> = first.split(sep).collect();
+        let [a, b, y] = parts.as_slice() else { continue };
+        let y: i32 = y.parse().ok().filter(|_| y.len() == 4)?;
+        let ((d, night), m) = (day(a)?, b.parse::<u32>().ok()?);
+        // Day first; month first only when it can be nothing else.
+        let date = valid(y, m, d).or_else(|| valid(y, d, m))?;
+        return Some((date, night, true, at + 1));
+    }
+    let (mut month, mut date_day, mut year) = (None, None, None);
+    let mut i = at;
+    while month.is_none() || date_day.is_none() || year.is_none() {
+        let w = words.get(i)?.trim_end_matches('.').to_lowercase();
+        i += 1;
+        if w == "," {
+            continue;
+        }
+        if let Some(m) = MONTHS.iter().position(|m| w.len() >= 3 && m.starts_with(&w)).filter(|_| month.is_none()) {
+            month = Some(m as u32 + 1);
+        } else if let Some(d) = day(&w).filter(|_| date_day.is_none()) {
+            date_day = Some(d);
+        } else {
+            year = Some(w.parse::<i32>().ok().filter(|_| year.is_none())?);
+        }
+    }
+    let (d, night) = date_day?;
+    Some((valid(year?, month?, d)?, night, false, i))
+}
+
+/// "12-38 p.m.", "12:21 p.m.", "1-03.48a.m.", "18:00", "7h.30m", "2h. 51m":
+/// the time and the number of words (lower case, no final dot) it takes.
+fn caption_time(words: &[String]) -> Option<((u32, u32, u32), usize)> {
+    let first = words.first()?;
+    if !first.starts_with(|c: char| c.is_ascii_digit()) {
+        return None;
+    }
+    let ampm = |w: &str| match w.replace('.', "").as_str() {
+        "am" => Some(false),
+        "pm" => Some(true),
+        _ => None,
+    };
+    let mut n = 1;
+    // Hours and minutes with letters: gather "2h." "51m", also "21 h. 30m".
+    let mut hm = first.clone();
+    if words.get(1).is_some_and(|w| w.starts_with('h')) && hm.chars().all(|c| c.is_ascii_digit()) {
+        hm += &words[1];
+        n = 2;
+    }
+    if let Some((h, rest)) = hm.split_once('h') {
+        let h: u32 = h.parse().ok()?;
+        let minutes = |s: &str| s.trim_matches('.').trim_end_matches(['m', '.']).parse::<u32>().ok();
+        let m = match rest.trim_matches('.') {
+            "" => {
+                let m = words.get(n).and_then(|w| minutes(w));
+                // "21h" alone, on the hour, unless a zone ("5h W").
+                n += m.is_some() as usize;
+                m.unwrap_or(0)
+            }
+            rest => minutes(rest)?,
+        };
+        return (h < 24 && m < 60).then_some(((h, m, 0), n));
+    }
+    let at = first.find(|c: char| c.is_ascii_alphabetic()).unwrap_or(first.len());
+    let (digits, suffix) = first.split_at(at);
+    let mut pm = ampm(suffix);
+    if pm.is_none() {
+        if !suffix.is_empty() {
+            return None;
+        }
+        pm = words.get(1).and_then(|w| ampm(w));
+        n += pm.is_some() as usize;
+    }
+    let parts: Vec<u32> = digits.split([':', '-', '.']).map(|p| p.parse().ok()).collect::<Option<_>>()?;
+    let (h, m, s) = match parts.as_slice() {
+        [h] if pm.is_some() => (*h, 0, 0),
+        [h, m] => (*h, *m, 0),
+        [h, m, s] => (*h, *m, *s),
+        _ => return None,
+    };
+    let h = match pm {
+        Some(true) if h < 12 => h + 12,
+        Some(false) if h == 12 => 0,
+        _ => h,
+    };
+    (h < 24 && m < 60 && s < 60).then_some(((h, m, s), n))
+}
+
+/// A zone in hours: "5h.w", "4hw", "5h.30m. e", "6h. 00m. west" (words in
+/// lower case, no final dot). Hours east, and the number of words it takes.
+fn zone_hours(words: &[String]) -> Option<(f64, usize)> {
+    let mut joined = String::new();
+    for (k, w) in words.iter().take(3).enumerate() {
+        joined += &w.replace('.', "");
+        let (h, rest) = joined.split_once('h')?;
+        let h: f64 = h.parse().ok()?;
+        let (m, side) = rest.split_once('m').unwrap_or(("0", rest));
+        let sign = match side.split('-').next()? {
+            "e" | "east" => 1.0,
+            "w" | "west" => -1.0,
+            _ => continue,
+        };
+        return Some((sign * (h + m.parse::<f64>().ok()? / 60.0), k + 1));
+    }
+    None
+}
+
+/// "17 n 46", "13 n", "18n", "50n43", "8e 40", "2 w00" (words in lower case,
+/// no final dot): degrees, whether it is a latitude, and the number of words.
+fn caption_coordinate(words: &[String]) -> Option<(f64, bool, usize)> {
+    let mut w = words.first()?.clone();
+    let mut n = 1;
+    let digits = |s: &str| !s.is_empty() && s.chars().all(|c| c.is_ascii_digit());
+    if digits(&w) {
+        let next = words.get(1)?;
+        let side = next.strip_prefix(['n', 's', 'e', 'w'])?;
+        if !side.is_empty() && !digits(side) {
+            return None;
+        }
+        w += next;
+        n = 2;
+    }
+    let (_, is_lat, whole) = coordinate_word(&w)?;
+    // The minutes in the next word, unless it starts the other coordinate.
+    if let Some(m) = words.get(n).filter(|m| whole && digits(m) && (m.len() <= 2 || m.len() == 4)) {
+        if !words.get(n + 1).is_some_and(|s| matches!(s.as_str(), "n" | "s" | "e" | "w")) {
+            w += m;
+            n += 1;
+        }
+    }
+    Some((coordinate_word(&w)?.0, is_lat, n))
+}
+
 /// A coordinate written as one word, as books print them: "23s30", "46w30'",
 /// "55n57'30", "39w" (whole degrees, the minutes maybe in the next word) or
 /// "46°30'w". Gives the degrees (north and east positive), whether it is a
@@ -945,6 +1263,73 @@ mod tests {
         let c = parse("X, 1st May 1950, 10:30 GMT, Rio, 22°54'S, 43°12' W");
         assert_eq!((c.date, c.city.as_deref()), (Some((1950, 5, 1)), Some("Rio")));
         assert!((c.latitude.unwrap() + 22.9).abs() < 1e-9 && (c.longitude.unwrap() + 43.2).abs() < 1e-9);
+    }
+
+    /// Captions of an Indian book (`tests/fixtures/clipboard/bookCaptions.txt`)
+    /// and the other ways the same book writes them.
+    #[test]
+    fn indian_book_captions() {
+        use jyotish::birth::Gender::{Female, Male};
+        let text = sample_named("clipboard/bookCaptions");
+        let dm = |d: f64, m: f64| Some(d + m / 60.0);
+        let lines: Vec<ClipChart> = text.lines().filter(|l| !l.trim().is_empty()).map(parse).collect();
+        // Date, time, latitude, longitude, zone (LMT: none).
+        type Want = ((i32, u32, u32), (u32, u32, u32), Option<f64>, Option<f64>, Option<f64>);
+        let want: [Want; 8] = [
+            ((1906, 8, 6), (12, 38, 0), dm(17.0, 46.0), dm(83.0, 17.0), None),
+            ((1953, 4, 10), (11, 32, 0), None, None, None),
+            ((1948, 4, 29), (9, 48, 0), dm(12.0, 52.0), dm(74.0, 53.0), Some(5.5)),
+            ((1972, 11, 2), (20, 0, 0), dm(16.0, 15.0), dm(81.0, 12.0), None),
+            ((1864, 6, 29), (3, 55, 0), dm(22.0, 35.0), dm(88.0, 0.0), None),
+            ((1893, 12, 17), (8, 2, 0), dm(13.0, 0.0), dm(77.0, 35.0), None),
+            ((1856, 2, 12), (12, 21, 0), dm(18.0, 0.0), dm(84.0, 0.0), None),
+            ((1887, 1, 31), (23, 1, 0), dm(50.0, 43.0), dm(-2.0, -25.0), Some(0.0)),
+        ];
+        assert_eq!(lines.len(), want.len());
+        for (i, (c, (date, time, lat, lon, zone))) in lines.iter().zip(want).enumerate() {
+            assert_eq!((c.date, c.time), (Some(date), Some(time)), "{i}");
+            assert_eq!((c.latitude, c.longitude), (lat, lon), "{i}");
+            assert_eq!(c.local_mean_time, zone.is_none() && lon.is_some(), "{i}");
+            assert_eq!(c.utc_offset, zone.or(lon.map(|l| l / 15.0)), "{i}");
+            assert_eq!(c.city.as_deref(), (i == 1).then_some("Delhi"), "{i}");
+            let name =
+                [None, None, None, None, Some("Ashutosh Mukherjee"), None, Some("Prof. B. Suryanarain Rao"), None];
+            assert_eq!((c.name.as_deref(), c.gender), (name[i], name[i].is_none().then_some(Male)), "{i}");
+            assert!(c.notes.is_empty(), "{i}");
+        }
+        // All at once: the first, with a note.
+        let all = parse(&text);
+        assert_eq!((all.date, all.notes.len()), (lines[0].date, 1));
+
+        // Month names, hours with letters, coordinates the other way round.
+        let c = parse("Chart 3. Male, born October 29, 1974 at 8h. 00m. (IST) at 80 E 22, 19 N 32.");
+        assert_eq!((c.date, c.time, c.utc_offset), (Some((1974, 10, 29)), Some((8, 0, 0)), Some(5.5)));
+        assert_eq!((c.latitude, c.longitude), (dm(19.0, 32.0), dm(80.0, 22.0)));
+        // A place with its state, over two lines; the zone in hours.
+        let c = parse("Chart 1. Female, born June 3, 1979 at 11h. 47m. EDT (4hW) at Tampa\nFL, USA at 27N56, 82W27.");
+        assert_eq!((c.gender, c.time, c.utc_offset, c.dst), (Some(Female), Some((11, 47, 0)), Some(-4.0), true));
+        assert_eq!((c.city.as_deref(), c.region.as_deref()), (Some("Tampa"), Some("FL, USA")));
+        let c = parse(
+            "Chart 4. Male, born May 9, 1979 at 21h. 27m. 1ST at Guntur, (80 E 27, 16 N 18. Time Zone 5h.30m. E).",
+        );
+        assert_eq!((c.city.as_deref(), c.region, c.utc_offset), (Some("Guntur"), None, Some(5.5)));
+        // A zone we do not know is not taken for the place.
+        let c = parse(
+            "Chart 11. Cath, born March 7, 1955 at 04h. 30m. (ZST) at Otorohanga, New Zealand (38 S 11, 175 E 12).",
+        );
+        assert_eq!(
+            (c.utc_offset, c.city.as_deref(), c.region.as_deref()),
+            (None, Some("Otorohanga"), Some("New Zealand"))
+        );
+        // The night between two days: after midnight, the second.
+        let c = parse("Chart 1. Ramana Maharshi, born 29/30-12-1879 at 1-00 a.m. (LMT) at 9 N 50, 78 E 15.");
+        assert_eq!((c.date, c.notes.len()), (Some((1879, 12, 30)), 1));
+        let c = parse("Chart 6. Male, born 13/14-1-1915 at 2-30 p.m. LMT at 17 N 58, 79 E 40.");
+        assert_eq!(c.date, Some((1915, 1, 13)));
+        // Before the Gregorian reform; no chart number.
+        let c = parse("Sri Chaitanya, born 18-2-1486 at 8-46 p.m. at 23 N 23, 88 E 25.");
+        assert_eq!((c.julian, c.date), (Some((1486, 2, 18)), Some((1486, 2, 27))));
+        assert_eq!(c.name.as_deref(), Some("Sri Chaitanya"));
     }
 
     #[test]

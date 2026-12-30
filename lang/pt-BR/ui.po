@@ -3155,6 +3155,14 @@ msgstr "Encontra o fuso horário, ou a hora média local para datas antigas, pel
 msgid "Entered manually"
 msgstr "Informado manualmente"
 
+#: app/src/import.rs
+msgid "The clipboard has {n} charts: only the first was read."
+msgstr "A área de transferência tem {n} mapas: só o primeiro foi lido."
+
+#: app/src/import.rs
+msgid "The date is given as a night between two days: {date} was taken, from the time."
+msgstr "A data é dada como a noite entre dois dias: foi usado {date}, conforme a hora."
+
 #: app/src/dialogs.rs
 msgid "Rodden rating"
 msgstr "Classificação Rodden"

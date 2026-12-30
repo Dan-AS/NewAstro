@@ -165,6 +165,7 @@ impl BirthForm {
     /// coordinates, and the pasted zone where it disagrees, take precedence.
     pub fn fill_from(&mut self, c: &crate::import::ClipChart) {
         let mut notes = vec![tr("Filled from the clipboard: check the data, then Create chart.").to_string()];
+        notes.extend(c.notes.iter().cloned());
         if let Some(n) = &c.name {
             self.name = n.clone();
         }
@@ -1262,6 +1263,36 @@ mod tests {
             let differ = crate::import::check_positions(&checks, |b| chart.lon(b));
             assert!(differ.is_empty(), "{city}: {differ:?}");
         }
+    }
+
+    /// Captions of an Indian book fill the form: the place, zone and gender.
+    #[test]
+    fn clipboard_from_indian_book() {
+        let path = concat!(env!("CARGO_MANIFEST_DIR"), "/../../tests/fixtures/clipboard/bookCaptions.txt");
+        let text = std::fs::read_to_string(path).unwrap();
+        let forms: Vec<BirthForm> = text
+            .lines()
+            .filter(|l| !l.trim().is_empty())
+            .map(|l| {
+                let mut f = BirthForm::from_birth(&BirthData::default());
+                f.fill_from(&crate::import::parse(l));
+                f
+            })
+            .collect();
+        // Only a place name: its coordinates and zone are looked up.
+        let delhi = &forms[1];
+        assert_eq!((delhi.city.as_str(), delhi.country.as_str()), ("Delhi", "India"));
+        assert_eq!((delhi.tz, delhi.dst, delhi.lat_deg, delhi.lon_deg), (5.5, 0.0, 28, 77));
+        assert_eq!(delhi.gender, Some(jyotish::birth::Gender::Male));
+        // Prof. B. Suryanarain Rao: LMT of 84 E.
+        let rao = forms[6].to_birth(&BirthData::default());
+        assert_eq!(rao.name, "Prof. B. Suryanarain Rao");
+        assert_eq!((rao.datetime.year, rao.datetime.month, rao.datetime.day), (1856, 2, 12));
+        assert_eq!((rao.datetime.hour, rao.datetime.minute), (12, 21));
+        assert!((rao.utc_offset() - 84.0 / 15.0).abs() < 1e-9);
+        assert_eq!((rao.latitude, rao.longitude, rao.country.as_str()), (18.0, 84.0, "India"));
+        // GMT in Dorset.
+        assert_eq!((forms[7].tz + forms[7].dst, forms[7].country.as_str()), (0.0, "United Kingdom"));
     }
 
     #[test]
