@@ -782,7 +782,12 @@ pub(super) fn chart_center(doc: &Doc, name: String) -> Vec<String> {
         trf!("Timezone: {zone} DST: {dst}", zone = fmt_offset(b.tz_hours), dst = fmt_offset(b.dst_hours)),
         trf!("Latitude: {latitude}", latitude = b.fmt_latitude()),
         trf!("Longitude: {longitude}", longitude = b.fmt_longitude()),
-        format!("Ayan. -{}", jyotish::fmt_dms(doc.chart.ayanamsa)),
+        // "(T)": the signs shown are tropical.
+        format!(
+            "Ayan. -{}{}",
+            jyotish::fmt_dms(doc.chart.ayanamsa),
+            if doc.chart.settings.tropical { " (T)" } else { "" }
+        ),
         // The name on a line of its own: some are long.
         doc.chart.settings.ayanamsa.label().to_string(),
     ]
