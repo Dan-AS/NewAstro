@@ -200,7 +200,8 @@ pub enum SunriseMode {
 }
 
 /// Default location of the bundled `.se1` files: `$NEWASTRO_EPHE`, an `ephe`
-/// directory next to the executable, or the repository's `ephe` directory.
+/// directory next to the executable, or (not in packages, see
+/// `scripts/hide-paths.sh`) the repository's `ephe` directory.
 pub fn default_ephe_path() -> Option<PathBuf> {
     if let Ok(p) = std::env::var("NEWASTRO_EPHE") {
         return Some(PathBuf::from(p));
@@ -213,7 +214,10 @@ pub fn default_ephe_path() -> Option<PathBuf> {
             candidates.push(dir.join("../Resources/ephe"));
         }
     }
-    candidates.push(Path::new(env!("CARGO_MANIFEST_DIR")).join("../../ephe"));
+    // Not in packages: the path would tell where they were built.
+    if option_env!("NEWASTRO_PACKAGED").is_none() {
+        candidates.push(Path::new(env!("CARGO_MANIFEST_DIR")).join("../../ephe"));
+    }
     candidates.into_iter().find(|p| p.join("sepl_18.se1").exists())
 }
 

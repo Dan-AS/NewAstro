@@ -62,6 +62,8 @@ if (( ! skip_tests )); then
 fi
 
 # --- Build ------------------------------------------------------------------
+source scripts/hide-paths.sh
+hide_paths
 for t in "${targets[@]}"; do
   echo "==> Building for $t"
   cargo build --release -p newastro --target "$t"
@@ -87,6 +89,8 @@ if (( ${#bins[@]} > 1 )); then
 else
   cp "${bins[0]}" "$app/Contents/MacOS/newastro"
 fi
+
+check_paths "$app/Contents/MacOS/newastro"
 
 # The executable has the ephemeris files built in, but without files beside it
 # it writes those to its data folder on first start; in the bundle

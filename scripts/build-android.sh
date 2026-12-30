@@ -38,9 +38,13 @@ CARGO_APK_RELEASE_KEYSTORE_PASSWORD="$(tr -d '\r\n' < "$password_file")"
 export CARGO_APK_RELEASE_KEYSTORE_PASSWORD
 
 echo "SDK: $ANDROID_HOME  NDK: $ANDROID_NDK_ROOT"
+source scripts/hide-paths.sh
+hide_paths
 cargo apk build -p newastro --lib --release
 
 apk="$root/target/release/apk/newastro_app.apk"
+# The APK is compressed: check the library that went into it.
+check_paths "$root/target/aarch64-linux-android/release/libnewastro_app.so"
 echo "APK: $apk"
 
 if [[ "${1:-}" == "--install" ]]; then

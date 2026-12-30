@@ -45,6 +45,8 @@ summary="Vedic astrology charts and calculations"
 url="https://github.com/Dan-AS/NewAstro"
 maintainer="Dan-AS <Dan-AS@users.noreply.github.com>"
 
+source scripts/hide-paths.sh
+hide_paths
 cargo build --release -p newastro --bin newastro
 
 # The installed files, the same in both packages.
@@ -54,6 +56,7 @@ rm -rf "$stage"
 mkdir -p "$out"
 install -Dm755 target/release/newastro "$stage/usr/bin/newastro"
 strip "$stage/usr/bin/newastro"
+check_paths "$stage/usr/bin/newastro"
 install -Dm644 packaging/linux/newastro.desktop "$stage/usr/share/applications/newastro.desktop"
 install -Dm644 assets/icon/NewAstro_256.png "$stage/usr/share/icons/hicolor/256x256/apps/newastro.png"
 doc="$stage/usr/share/doc/newastro"

@@ -56,10 +56,13 @@ RC
 
 export CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER=x86_64-w64-mingw32-gcc
 # Static C runtime pieces, so the exe needs no MinGW DLLs beside it.
-export CARGO_TARGET_X86_64_PC_WINDOWS_GNU_RUSTFLAGS="-C link-arg=$out/newastro-res.o -C link-arg=-static-libgcc -C link-arg=-static"
+# No symbols: MinGW names some after the build folder.
+source scripts/hide-paths.sh
+hide_paths "-Clink-arg=$out/newastro-res.o" -Clink-arg=-static-libgcc -Clink-arg=-static -Cstrip=symbols
 cargo build --release -p newastro --bin newastro --target "$target"
 
 exe="$root/target/$target/release/newastro.exe"
+check_paths "$exe"
 stage="$out/NewAstro"
 rm -rf "$stage"
 mkdir -p "$stage"
