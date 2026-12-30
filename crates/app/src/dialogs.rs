@@ -43,9 +43,14 @@ pub struct BirthForm {
     pub bi_wheel: bool,
     /// IANA zone of the chosen place; while set, time zone and DST follow the date.
     tz_id: Option<String>,
-    /// Date/time and zone the current tz/dst were resolved for.
-    zone_for: Option<(i32, u32, u32, u32, u32, u32, String)>,
+    /// Date/time, zone and longitude the current tz/dst were resolved for.
+    zone_for: Option<(i32, u32, u32, u32, u32, u32, String, f64)>,
     zone_note: String,
+    /// Timezone search: the latitude and longitude it was last done for. While
+    /// set, the zone follows the coordinates.
+    searched_at: Option<(f64, f64)>,
+    /// The place it took the zone from: "Potsdam, … (3 km)".
+    searched_place: String,
     matches: Vec<&'static Place>,
     show_matches: bool,
     /// Shown at the top when the form was filled from the clipboard.
@@ -85,6 +90,8 @@ impl BirthForm {
             tz_id: None,
             zone_for: None,
             zone_note: String::new(),
+            searched_at: None,
+            searched_place: String::new(),
             matches: Vec::new(),
             show_matches: false,
             import_note: Vec::new(),
@@ -92,8 +99,7 @@ impl BirthForm {
     }
 
     pub fn to_birth(&self, template: &BirthData) -> BirthData {
-        let lat = self.lat_deg as f64 + self.lat_min as f64 / 60.0 + self.lat_sec as f64 / 3600.0;
-        let lon = self.lon_deg as f64 + self.lon_min as f64 / 60.0 + self.lon_sec as f64 / 3600.0;
+        let (latitude, longitude) = self.coordinates();
         BirthData {
             name: self.name.clone(),
             datetime: DateTime {
@@ -106,13 +112,40 @@ impl BirthForm {
             },
             tz_hours: self.tz,
             dst_hours: self.dst,
-            latitude: if self.north { lat } else { -lat },
-            longitude: if self.east { lon } else { -lon },
+            latitude,
+            longitude,
             city: self.city.clone(),
             country: self.country.clone(),
             rodden: self.rodden,
             gender: self.gender,
             ..template.clone()
+        }
+    }
+
+    /// Latitude and longitude in degrees, north and east positive.
+    fn coordinates(&self) -> (f64, f64) {
+        let lat = self.lat_deg as f64 + self.lat_min as f64 / 60.0 + self.lat_sec as f64 / 3600.0;
+        let lon = self.lon_deg as f64 + self.lon_min as f64 / 60.0 + self.lon_sec as f64 / 3600.0;
+        (if self.north { lat } else { -lat }, if self.east { lon } else { -lon })
+    }
+
+    /// Timezone search: the zone of the known place nearest the coordinates,
+    /// for a birth place known only by them. The city and country stay as
+    /// they are.
+    pub fn search_zone(&mut self) {
+        const MAX_KM: f64 = 500.0;
+        let (lat, lon) = self.coordinates();
+        self.searched_at = Some((lat, lon));
+        self.zone_for = None;
+        match places::nearest_km(lat, lon, MAX_KM) {
+            Some((km, p)) => {
+                self.tz_id = Some(p.timezone.clone());
+                self.searched_place = format!("{} ({km:.0} km)", p.label());
+            }
+            None => {
+                self.tz_id = None;
+                self.zone_note = trf!("No known place within {km} km: enter the time zone.", km = MAX_KM);
+            }
         }
     }
 
@@ -159,6 +192,7 @@ impl BirthForm {
         }
         self.tz_id = None;
         self.zone_for = None;
+        self.searched_at = None;
         self.zone_note.clear();
         if let Some(city) = &c.city {
             // The place nearest the pasted coordinates (or the first match).
@@ -250,10 +284,7 @@ impl BirthForm {
         }
         self.refresh_zone();
         // Local mean time with only a place name: from the place's longitude.
-        let lmt = || {
-            let lon = self.lon_deg as f64 + self.lon_min as f64 / 60.0 + self.lon_sec as f64 / 3600.0;
-            (if self.east { lon } else { -lon }) / 15.0
-        };
+        let lmt = || self.coordinates().1 / 15.0;
         let utc_offset = c.utc_offset.or_else(|| (c.local_mean_time && self.tz_id.is_some()).then(lmt));
         if let Some(offset) = utc_offset {
             let looked_up = self.tz_id.is_some() && ((self.tz + self.dst) - offset).abs() < 1e-6;
@@ -295,13 +326,20 @@ impl BirthForm {
         self.east = p.longitude >= 0.0;
         self.tz_id = Some(p.timezone.clone());
         self.zone_for = None;
+        self.searched_at = None;
         self.show_matches = false;
     }
 
-    /// Resolve time zone and DST for the current date/time when a place is chosen.
+    /// Resolve time zone and DST for the current date/time when a place is
+    /// chosen or the zone was searched by coordinates.
     fn refresh_zone(&mut self) {
+        if self.searched_at.is_some_and(|at| at != self.coordinates()) {
+            self.search_zone();
+        }
         let Some(id) = self.tz_id.clone() else { return };
-        let key = (self.year, self.month, self.day, self.hour, self.minute, self.second, id.clone());
+        // The longitude too: local mean time comes from it.
+        let lon = self.coordinates().1;
+        let key = (self.year, self.month, self.day, self.hour, self.minute, self.second, id.clone(), lon);
         if self.zone_for.as_ref() == Some(&key) {
             return;
         }
@@ -309,8 +347,23 @@ impl BirthForm {
             Some(z) => {
                 self.tz = z.standard_hours;
                 self.dst = z.dst_hours;
+                // Before standard time, the mean time of the birth place
+                // itself rather than of the zone's own city.
+                if z.local_mean_time {
+                    self.tz = lon / 15.0;
+                }
                 let dst = if z.dst_hours != 0.0 { tr("daylight saving in effect") } else { tr("no daylight saving") };
                 self.zone_note = match z.status {
+                    _ if z.local_mean_time => {
+                        let (h, m, s) = split_dms(self.tz);
+                        let sign = if self.tz < 0.0 { '-' } else { '+' };
+                        let offset = format!("{sign}{h}:{m:02}:{s:02}");
+                        trf!(
+                            "{id}: before standard time; local mean time from the longitude ({offset})",
+                            id = id,
+                            offset = offset
+                        )
+                    }
                     ZoneStatus::Normal => format!("{id}: {dst}"),
                     ZoneStatus::Ambiguous => {
                         trf!(
@@ -325,6 +378,10 @@ impl BirthForm {
                 };
             }
             None => self.zone_note = trf!("{id}: no time zone data for this date", id = id),
+        }
+        if self.searched_at.is_some() {
+            self.zone_note += "\n";
+            self.zone_note += &trf!("Nearest known place: {place}", place = self.searched_place);
         }
         self.zone_for = Some(key);
     }
@@ -483,6 +540,7 @@ pub fn birth_form(ctx: &Context, form: &mut BirthForm) -> FormAction {
                     if tz.changed() || dst.changed() {
                         // Manual entry overrides the looked-up zone.
                         form.tz_id = None;
+                        form.searched_at = None;
                         form.zone_note = tr("Entered manually").into();
                     }
                 });
@@ -521,6 +579,24 @@ pub fn birth_form(ctx: &Context, form: &mut BirthForm) -> FormAction {
                     ui.selectable_value(&mut form.east, false, "W");
                 });
             });
+
+            if !n {
+                ui.label("");
+            }
+            let search = ui.horizontal(|ui| ui.button(tr("Timezone search"))).inner.on_hover_text(tr(
+                "Find the time zone, or the local mean time for old dates, from the latitude and longitude. \
+                 It is the zone of the nearest known place: near a border, check it.",
+            ));
+            if search.clicked() {
+                form.search_zone();
+                // This frame, as Create chart may come before the next one.
+                form.refresh_zone();
+            }
+            if n {
+                ui.add_space(6.0);
+            } else {
+                ui.end_row();
+            }
 
             if form.show_rodden {
                 use jyotish::birth::{RODDEN_MEANINGS, RODDEN_RATINGS};
@@ -1050,6 +1126,61 @@ mod tests {
     }
 
     use super::*;
+
+    /// Timezone search: zone, daylight saving and local mean time from the
+    /// coordinates alone.
+    #[test]
+    fn timezone_from_coordinates() {
+        let at = |latitude: f64, longitude: f64, year: i32, month: u32| {
+            let datetime = DateTime { year, month, day: 1, hour: 12, minute: 0, second: 0.0 };
+            let mut f = BirthForm::from_birth(&BirthData { latitude, longitude, datetime, ..Default::default() });
+            f.search_zone();
+            f.refresh_zone();
+            f
+        };
+        // Boston: daylight saving in July, none in January.
+        let mut f = at(42.35, -71.05, 1980, 7);
+        assert_eq!((f.tz, f.dst, f.city.as_str()), (-5.0, 1.0, ""));
+        f.month = 1;
+        f.refresh_zone();
+        assert_eq!((f.tz, f.dst), (-5.0, 0.0));
+        // Before standard time: Boston's own mean time, not New York's.
+        f.year = 1850;
+        f.refresh_zone();
+        assert!((f.tz - f.coordinates().1 / 15.0).abs() < 1e-9 && f.dst == 0.0, "{}", f.tz);
+        assert!(f.zone_note.contains("-4:44:12"), "{}", f.zone_note);
+        // Other coordinates typed afterwards: the zone follows them.
+        (f.year, f.lat_deg, f.lon_deg, f.east) = (1980, 28, 77, true);
+        f.refresh_zone();
+        assert_eq!(f.tz, 5.5);
+        // Choosing a city ends the search by coordinates.
+        f.choose(places::search("London", "United Kingdom", 1)[0]);
+        f.refresh_zone();
+        assert_eq!((f.tz, f.searched_at), (0.0, None));
+        // Mid-ocean: nothing is found and the zone stays as it was.
+        let f = at(-40.0, -120.0, 1980, 7);
+        assert!(f.tz_id.is_none() && f.tz == 0.0 && f.zone_note.contains("500"), "{}", f.zone_note);
+    }
+
+    /// A chosen city before standard time: its own mean time, not that of the
+    /// zone's main city, and following the longitude if it is corrected.
+    #[test]
+    fn city_local_mean_time() {
+        let datetime = DateTime { year: 1850, month: 1, day: 1, hour: 12, minute: 0, second: 0.0 };
+        let mut f = BirthForm::from_birth(&BirthData { datetime, ..Default::default() });
+        let boston = places::search("Boston", "United States", 1)[0];
+        f.choose(boston);
+        f.refresh_zone();
+        assert_eq!((f.tz_id.as_deref(), f.dst), (Some("America/New_York"), 0.0));
+        assert!((f.tz - boston.longitude / 15.0).abs() * 3600.0 < 0.1, "{}", f.tz);
+        (f.lon_deg, f.lon_min, f.lon_sec) = (71, 0, 0);
+        f.refresh_zone();
+        assert!((f.tz + 71.0 / 15.0).abs() < 1e-9, "{}", f.tz);
+        // Standard time as before.
+        f.year = 1900;
+        f.refresh_zone();
+        assert_eq!(f.tz, -5.0);
+    }
 
     /// Pasted Astro-Databank data for a place not in the list (a hospital in
     /// Queens) fills the pasted coordinates and a New York time zone, giving

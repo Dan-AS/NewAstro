@@ -3016,6 +3016,10 @@ msgid "Signs as on the Western wheel, houses by the cusps of its house system"
 msgstr ""
 
 #: app/src/dialogs.rs
+msgid "No known place within {km} km: enter the time zone."
+msgstr ""
+
+#: app/src/dialogs.rs
 msgid "Filled from the clipboard: check the data, then Create chart."
 msgstr ""
 
@@ -3064,6 +3068,10 @@ msgid "no daylight saving"
 msgstr ""
 
 #: app/src/dialogs.rs
+msgid "{id}: before standard time; local mean time from the longitude ({offset})"
+msgstr ""
+
+#: app/src/dialogs.rs
 msgid "{id}: this time occurred twice (clocks went back); using the first, {dst}"
 msgstr ""
 
@@ -3073,6 +3081,10 @@ msgstr ""
 
 #: app/src/dialogs.rs
 msgid "{id}: no time zone data for this date"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Nearest known place: {place}"
 msgstr ""
 
 #: app/src/dialogs.rs
@@ -3133,6 +3145,14 @@ msgstr ""
 
 #: app/src/dialogs.rs
 msgid "Entered manually"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Timezone search"
+msgstr ""
+
+#: app/src/dialogs.rs
+msgid "Find the time zone, or the local mean time for old dates, from the latitude and longitude. It is the zone of the nearest known place: near a border, check it."
 msgstr ""
 
 #: app/src/dialogs.rs

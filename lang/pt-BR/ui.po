@@ -3132,6 +3132,26 @@ msgid "DST "
 msgstr "Verão "
 
 #: app/src/dialogs.rs
+msgid "No known place within {km} km: enter the time zone."
+msgstr "Nenhum lugar conhecido a menos de {km} km: informe o fuso horário."
+
+#: app/src/dialogs.rs
+msgid "Nearest known place: {place}"
+msgstr "Lugar conhecido mais próximo: {place}"
+
+#: app/src/dialogs.rs
+msgid "{id}: before standard time; local mean time from the longitude ({offset})"
+msgstr "{id}: antes da hora padrão; hora média local pela longitude ({offset})"
+
+#: app/src/dialogs.rs
+msgid "Timezone search"
+msgstr "Buscar fuso horário"
+
+#: app/src/dialogs.rs
+msgid "Find the time zone, or the local mean time for old dates, from the latitude and longitude. It is the zone of the nearest known place: near a border, check it."
+msgstr "Encontra o fuso horário, ou a hora média local para datas antigas, pela latitude e longitude. É o fuso do lugar conhecido mais próximo: perto de uma fronteira, confira."
+
+#: app/src/dialogs.rs
 msgid "Entered manually"
 msgstr "Informado manualmente"
 

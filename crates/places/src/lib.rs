@@ -9,7 +9,7 @@ use std::io::Read;
 use std::sync::OnceLock;
 
 use chrono::{LocalResult, NaiveDate, TimeZone};
-use chrono_tz::{OffsetComponents, Tz};
+use chrono_tz::{OffsetComponents, OffsetName, Tz};
 
 const PLACES_GZ: &[u8] = include_bytes!("../../../data/places.tsv.gz");
 const COUNTRIES: &str = include_str!("../../../data/countries.tsv");
@@ -121,6 +121,11 @@ pub fn places() -> &'static [Place] {
 /// The place nearest to a point (degrees, east and north positive), within
 /// `max_km`, e.g. to find the time zone of coordinates with no known place name.
 pub fn nearest(latitude: f64, longitude: f64, max_km: f64) -> Option<&'static Place> {
+    nearest_km(latitude, longitude, max_km).map(|(_, p)| p)
+}
+
+/// [`nearest`], with the distance in km.
+pub fn nearest_km(latitude: f64, longitude: f64, max_km: f64) -> Option<(f64, &'static Place)> {
     let (lat, lon) = (latitude.to_radians(), longitude.to_radians());
     let km = |p: &Place| {
         // Haversine distance on a 6371 km sphere.
@@ -128,7 +133,7 @@ pub fn nearest(latitude: f64, longitude: f64, max_km: f64) -> Option<&'static Pl
         let a = ((plat - lat) / 2.0).sin().powi(2) + lat.cos() * plat.cos() * ((plon - lon) / 2.0).sin().powi(2);
         2.0 * 6371.0 * a.sqrt().asin()
     };
-    places().iter().map(|p| (km(p), p)).filter(|(d, _)| *d <= max_km).min_by(|a, b| a.0.total_cmp(&b.0)).map(|(_, p)| p)
+    places().iter().map(|p| (km(p), p)).filter(|(d, _)| *d <= max_km).min_by(|a, b| a.0.total_cmp(&b.0))
 }
 
 /// Search cities by name, optionally restricted to a country (matched against the
@@ -227,6 +232,9 @@ pub struct ZoneInfo {
     pub standard_hours: f64,
     /// Daylight saving in hours (0 when not in effect).
     pub dst_hours: f64,
+    /// Before any standard time: `standard_hours` is the local mean time of
+    /// the zone's own city (New York for all of `America/New_York`).
+    pub local_mean_time: bool,
     pub status: ZoneStatus,
 }
 
@@ -265,6 +273,7 @@ pub fn zone_at(tz: &str, year: i32, month: u32, day: u32, hour: u32, minute: u32
     Some(ZoneInfo {
         standard_hours: off.base_utc_offset().num_seconds() as f64 / 3600.0,
         dst_hours: off.dst_offset().num_seconds() as f64 / 3600.0,
+        local_mean_time: off.abbreviation() == Some("LMT"),
         status,
     })
 }
@@ -314,6 +323,12 @@ mod tests {
         // India Standard Time.
         let z = zone_at("Asia/Kolkata", 1970, 4, 4, 17, 50, 0).unwrap();
         assert_eq!((z.standard_hours, z.dst_hours), (5.5, 0.0));
+    }
+
+    #[test]
+    fn local_mean_time_before_standard_time() {
+        assert!(zone_at("America/New_York", 1850, 1, 1, 12, 0, 0).unwrap().local_mean_time);
+        assert!(!zone_at("America/New_York", 1900, 1, 1, 12, 0, 0).unwrap().local_mean_time);
     }
 
     #[test]
