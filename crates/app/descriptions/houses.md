@@ -146,7 +146,7 @@
 
 **Body:** lower abdomen, pelvis, reproductive organs, kidneys, bladder, lower back, loins, groin, urinary system, uterus, ovaries, prostate, sexual health, hips, lumbar region
 
-**Classical associations:** Kalatra Bhava (house of the spouse), Yuvati Bhava (house of the young woman), Jaya Bhava, Jamitra, Venus as karaka of the spouse, Jupiter as karaka of the husband (traditional), Kendra, Vishnu sthana, Kama house, Maraka sthana (death-inflicting house), west direction, sunset point, descendant, natural sign Libra, natural ruler Venus, directional strength of Saturn, opposite the self, 10th from the 10th (height of career status), 4th from the 4th (mother's happiness), 11th from the 9th (father's gains), 9th from the 11th, 3rd from the 5th (children's courage), 5th from the 3rd (siblings' children), 8th from the 12th, 12th from the 8th, timing of longevity crises, second half of life, Kalapurusha's lower abdomen
+**Classical associations:** Kalatra Bhava (house of the spouse), Yuvati Bhava (house of the young woman), Jaya Bhava, Jamitra, Venus as karaka of the spouse, Jupiter as karaka of the husband (traditional), Kendra, Vishnu sthana, Kama house, Maraka sthana (death-inflicting house), Badhaka sthana (house of obstruction) for dual signs, west direction, sunset point, descendant, natural sign Libra, natural ruler Venus, directional strength of Saturn, opposite the self, 10th from the 10th (height of career status), 4th from the 4th (mother's happiness), 11th from the 9th (father's gains), 9th from the 11th, 3rd from the 5th (children's courage), 5th from the 3rd (siblings' children), 8th from the 12th, 12th from the 8th, timing of longevity crises, second half of life, Kalapurusha's lower abdomen
 
 ## 8th house: Ayur Bhava (longevity, the hidden, transformation)
 
@@ -190,7 +190,7 @@
 
 **Body:** hips, thighs, femur, upper legs, arteries, liver, fatty tissue, sciatic nerve, hip joints, upper pelvis, buttocks, growth, fat metabolism, purity of blood, strength of the legs
 
-**Classical associations:** Dharma Bhava (house of righteousness), Bhagya Bhava (house of fortune), Pitru Bhava (house of the father), Guru Sthana (house of the teacher), Jupiter as karaka of fortune and guru, Sun as karaka of the father, Trikona (most auspicious house), Lakshmi sthana, Dharma house, Apoklima house, natural sign Sagittarius, natural ruler Jupiter, 5th from the 5th, 7th from the 3rd (siblings' spouses), 3rd from the 7th (spouse's siblings), 10th from the 12th, 12th from the 10th, 11th from the 11th, 4th from the 6th, 2nd from the 8th (wealth from inheritance), Dharma-Karma Adhipati Yoga with the 10th lord, Bhagyodaya (rise of fortune), house where past merit bears fruit, Kalapurusha's thighs
+**Classical associations:** Dharma Bhava (house of righteousness), Bhagya Bhava (house of fortune), Pitru Bhava (house of the father), Guru Sthana (house of the teacher), Jupiter as karaka of fortune and guru, Sun as karaka of the father, Trikona (most auspicious house), Lakshmi sthana, Dharma house, Apoklima house, Badhaka sthana (house of obstruction) for fixed signs, natural sign Sagittarius, natural ruler Jupiter, 5th from the 5th, 7th from the 3rd (siblings' spouses), 3rd from the 7th (spouse's siblings), 10th from the 12th, 12th from the 10th, 11th from the 11th, 4th from the 6th, 2nd from the 8th (wealth from inheritance), Dharma-Karma Adhipati Yoga with the 10th lord, Bhagyodaya (rise of fortune), house where past merit bears fruit, Kalapurusha's thighs
 
 ## 10th house: Karma Bhava (career, status, action)
 
